@@ -1,0 +1,2119 @@
+{
+  "scope": "Separate camera-reference calibration; held-out actor/time partial-label diagnostic",
+  "baseline_metrics_sha256": "324f6d12402be7fb95f7d021e04541cd83d2fb19b0af3ae3a9a48c0d42e90137",
+  "source_exhaustive": false,
+  "calibration_test_time_overlap": false,
+  "risk_labels_used_to_fit_vectors": false,
+  "threshold_search_performed": false,
+  "calibration": [
+    {
+      "scene": "RangelineS116thSt",
+      "calibration_windows": [
+        9,
+        10,
+        11
+      ],
+      "calibration_frame_slots": 1830,
+      "ranges_ms": [
+        [
+          1750768737353,
+          1750768797353
+        ],
+        [
+          1750768977403,
+          1750769037403
+        ],
+        [
+          1750769217449,
+          1750769277449
+        ]
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "calibration_windows": [
+        12,
+        13,
+        14
+      ],
+      "calibration_frame_slots": 1829,
+      "ranges_ms": [
+        [
+          1729717838437,
+          1729717898337
+        ],
+        [
+          1729736115283,
+          1729736175283
+        ],
+        [
+          1729754392137,
+          1729754452137
+        ]
+      ]
+    }
+  ],
+  "holdout_windows": 27,
+  "summary": {
+    "baseline_iou": {
+      "TP": 0,
+      "FP": 15,
+      "FN": 7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "reference_iou": {
+      "TP": 4,
+      "FP": 6,
+      "FN": 3,
+      "precision": 0.4,
+      "recall": 0.5714285714285714,
+      "f1": 0.47058823529411764
+    },
+    "baseline_overlap": {
+      "TP": 0,
+      "FP": 15,
+      "FN": 7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "reference_overlap": {
+      "TP": 4,
+      "FP": 6,
+      "FN": 3,
+      "precision": 0.4,
+      "recall": 0.5714285714285714,
+      "f1": 0.47058823529411764
+    }
+  },
+  "function": null,
+  "windows": [
+    {
+      "scene": "RangelineS116thSt",
+      "window": 0,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 136,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 1,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "c16a581d11233adf8f0edad967e88922"
+          ],
+          "start_seconds": 63.3,
+          "end_seconds": 64.7
+        }
+      ],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 134,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 2,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 137,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 3,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": [
+            "b4fb98f9f93c3003add91310ebf7cc83"
+          ]
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": [
+            "b4fb98f9f93c3003add91310ebf7cc83"
+          ]
+        }
+      },
+      "candidate_events": [
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "b4fb98f9f93c3003add91310ebf7cc83"
+          ],
+          "start_seconds": 30.9,
+          "end_seconds": 38.4
+        }
+      ],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 85,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 4,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 2,
+          "FN": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "27d69b1185d7310bbe77b42facb4cfa9"
+          ],
+          "start_seconds": 21.9,
+          "end_seconds": 22.8
+        },
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "27d69b1185d7310bbe77b42facb4cfa9"
+          ],
+          "start_seconds": 23.1,
+          "end_seconds": 25.0
+        }
+      ],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 55,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 5,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "ee48694e09b83348868d6f73f7917faf"
+          ],
+          "start_seconds": 15.1,
+          "end_seconds": 16.0
+        }
+      ],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 136,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 6,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "af24081da2893b1b8d9aadd33786823b"
+          ],
+          "start_seconds": 57.9,
+          "end_seconds": 59.6
+        }
+      ],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 138,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 7,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 130,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 8,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": [
+            "512c7b64b13b3c1da30afd3344ec606c"
+          ]
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": [
+            "512c7b64b13b3c1da30afd3344ec606c"
+          ]
+        }
+      },
+      "candidate_events": [
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "512c7b64b13b3c1da30afd3344ec606c"
+          ],
+          "start_seconds": 28.6,
+          "end_seconds": 33.8
+        }
+      ],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 57,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 12,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 136,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 13,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 137,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineS116thSt",
+      "window": 14,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "b3653e02df613fb6ae6675e20522be97"
+          ],
+          "start_seconds": 55.0,
+          "end_seconds": 56.1
+        }
+      ],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineS116thSt",
+          "Desteklenen yerel hücre": 137,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 0,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 72,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 1,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 68,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 2,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 73,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 3,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 73,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 4,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 72,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 5,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 71,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 6,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 1,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 69,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 7,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": [
+            "aea4b144ad863442b00e73b917b64bc7"
+          ]
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": [
+            "aea4b144ad863442b00e73b917b64bc7"
+          ]
+        }
+      },
+      "candidate_events": [
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "aea4b144ad863442b00e73b917b64bc7"
+          ],
+          "start_seconds": 32.0,
+          "end_seconds": 34.1
+        }
+      ],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 12,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 8,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 71,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 9,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": [
+            "5234713e7e6637fe9efdd36c87279498"
+          ]
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": [
+            "5234713e7e6637fe9efdd36c87279498"
+          ]
+        }
+      },
+      "candidate_events": [
+        {
+          "event_type": "wrong_way",
+          "track_ids": [
+            "5234713e7e6637fe9efdd36c87279498"
+          ],
+          "start_seconds": 32.0,
+          "end_seconds": 34.0
+        }
+      ],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 68,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 10,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 73,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 11,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 3,
+          "FN": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 73,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 15,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 68,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 16,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 69,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    },
+    {
+      "scene": "RangelineSMedicalDr",
+      "window": 17,
+      "scores": {
+        "baseline_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_iou": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "baseline_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        },
+        "reference_overlap": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "source_label_ids": [
+            22,
+            23
+          ],
+          "ignored_artifact_predictions": 0,
+          "matched_source_actors": []
+        }
+      },
+      "candidate_events": [],
+      "diagnostics": [
+        {
+          "Görüntü bölgesi": "Kamera yön referansı",
+          "Kamera": "RangelineSMedicalDr",
+          "Desteklenen yerel hücre": 71,
+          "Durum": "En az dört referans izi ve %70 uzlaşma; belirsiz bölgelerde karar verilmez"
+        }
+      ]
+    }
+  ],
+  "promoted": false,
+  "production_module": true,
+  "frame_height_invariance_checked": true
+}

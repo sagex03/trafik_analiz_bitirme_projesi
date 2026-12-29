@@ -1,0 +1,364 @@
+{
+  "metric_scope": "clip/event-window hit for C vs any alarm for A; not object-pair risk labels",
+  "selection_split": "risk_calibration_adaptive.json (20 C + 20 A)",
+  "heldout_split": "risk_validation_adaptive.json (disjoint 20 C + 20 A)",
+  "search_rule_count": 2016,
+  "features": [
+    "risk score",
+    "TTC",
+    "range/box-size ratio",
+    "confirmed frames"
+  ],
+  "selection_grid": {
+    "score_min": [
+      5,
+      15,
+      25,
+      35,
+      45,
+      55
+    ],
+    "ttc_max_seconds": [
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "range_ratio_max": [
+      0.03,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      1.0
+    ],
+    "confirmed_frames_min": [
+      3,
+      5,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48
+    ]
+  },
+  "baseline_train_selected_score_threshold_40": {
+    "rule": [
+      40,
+      3.0,
+      1.0,
+      3
+    ],
+    "train": {
+      "TP": 17,
+      "FP": 18,
+      "FN": 3,
+      "TN": 2,
+      "precision": 0.4857142857142857,
+      "recall": 0.85,
+      "f1": 0.6181818181818183
+    },
+    "validation": {
+      "TP": 13,
+      "FP": 17,
+      "FN": 7,
+      "TN": 3,
+      "precision": 0.43333333333333335,
+      "recall": 0.65,
+      "f1": 0.5199999999999999
+    }
+  },
+  "best_train_rule": {
+    "rule": [
+      45,
+      1.5,
+      0.2,
+      8
+    ],
+    "train": {
+      "TP": 14,
+      "FP": 10,
+      "FN": 6,
+      "TN": 10,
+      "precision": 0.5833333333333334,
+      "recall": 0.7,
+      "f1": 0.6363636363636365
+    },
+    "validation": {
+      "TP": 9,
+      "FP": 14,
+      "FN": 11,
+      "TN": 6,
+      "precision": 0.391304347826087,
+      "recall": 0.45,
+      "f1": 0.4186046511627907
+    }
+  },
+  "top_train_rules": [
+    {
+      "rule": [
+        45,
+        1.5,
+        0.2,
+        8
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 10,
+        "FN": 6,
+        "TN": 10,
+        "precision": 0.5833333333333334,
+        "recall": 0.7,
+        "f1": 0.6363636363636365
+      },
+      "validation": {
+        "TP": 9,
+        "FP": 14,
+        "FN": 11,
+        "TN": 6,
+        "precision": 0.391304347826087,
+        "recall": 0.45,
+        "f1": 0.4186046511627907
+      }
+    },
+    {
+      "rule": [
+        35,
+        1.5,
+        0.2,
+        8
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 10,
+        "FN": 6,
+        "TN": 10,
+        "precision": 0.5833333333333334,
+        "recall": 0.7,
+        "f1": 0.6363636363636365
+      },
+      "validation": {
+        "TP": 9,
+        "FP": 14,
+        "FN": 11,
+        "TN": 6,
+        "precision": 0.391304347826087,
+        "recall": 0.45,
+        "f1": 0.4186046511627907
+      }
+    },
+    {
+      "rule": [
+        25,
+        1.5,
+        0.2,
+        8
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 10,
+        "FN": 6,
+        "TN": 10,
+        "precision": 0.5833333333333334,
+        "recall": 0.7,
+        "f1": 0.6363636363636365
+      },
+      "validation": {
+        "TP": 9,
+        "FP": 14,
+        "FN": 11,
+        "TN": 6,
+        "precision": 0.391304347826087,
+        "recall": 0.45,
+        "f1": 0.4186046511627907
+      }
+    },
+    {
+      "rule": [
+        15,
+        1.5,
+        0.2,
+        8
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 10,
+        "FN": 6,
+        "TN": 10,
+        "precision": 0.5833333333333334,
+        "recall": 0.7,
+        "f1": 0.6363636363636365
+      },
+      "validation": {
+        "TP": 9,
+        "FP": 14,
+        "FN": 11,
+        "TN": 6,
+        "precision": 0.391304347826087,
+        "recall": 0.45,
+        "f1": 0.4186046511627907
+      }
+    },
+    {
+      "rule": [
+        5,
+        1.5,
+        0.2,
+        8
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 10,
+        "FN": 6,
+        "TN": 10,
+        "precision": 0.5833333333333334,
+        "recall": 0.7,
+        "f1": 0.6363636363636365
+      },
+      "validation": {
+        "TP": 9,
+        "FP": 14,
+        "FN": 11,
+        "TN": 6,
+        "precision": 0.391304347826087,
+        "recall": 0.45,
+        "f1": 0.4186046511627907
+      }
+    },
+    {
+      "rule": [
+        45,
+        3.0,
+        0.2,
+        8
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 11,
+        "FN": 6,
+        "TN": 9,
+        "precision": 0.56,
+        "recall": 0.7,
+        "f1": 0.6222222222222222
+      },
+      "validation": {
+        "TP": 10,
+        "FP": 15,
+        "FN": 10,
+        "TN": 5,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445
+      }
+    },
+    {
+      "rule": [
+        45,
+        2.0,
+        0.2,
+        8
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 11,
+        "FN": 6,
+        "TN": 9,
+        "precision": 0.56,
+        "recall": 0.7,
+        "f1": 0.6222222222222222
+      },
+      "validation": {
+        "TP": 10,
+        "FP": 15,
+        "FN": 10,
+        "TN": 5,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445
+      }
+    },
+    {
+      "rule": [
+        45,
+        1.5,
+        0.2,
+        5
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 11,
+        "FN": 6,
+        "TN": 9,
+        "precision": 0.56,
+        "recall": 0.7,
+        "f1": 0.6222222222222222
+      },
+      "validation": {
+        "TP": 10,
+        "FP": 15,
+        "FN": 10,
+        "TN": 5,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445
+      }
+    },
+    {
+      "rule": [
+        35,
+        1.5,
+        0.2,
+        5
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 11,
+        "FN": 6,
+        "TN": 9,
+        "precision": 0.56,
+        "recall": 0.7,
+        "f1": 0.6222222222222222
+      },
+      "validation": {
+        "TP": 10,
+        "FP": 15,
+        "FN": 10,
+        "TN": 5,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445
+      }
+    },
+    {
+      "rule": [
+        25,
+        1.5,
+        0.2,
+        5
+      ],
+      "train": {
+        "TP": 14,
+        "FP": 11,
+        "FN": 6,
+        "TN": 9,
+        "precision": 0.56,
+        "recall": 0.7,
+        "f1": 0.6222222222222222
+      },
+      "validation": {
+        "TP": 10,
+        "FP": 15,
+        "FN": 10,
+        "TN": 5,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445
+      }
+    }
+  ],
+  "decision": "Do not deploy from this search: the best training-selected rule has lower F1 on the disjoint holdout."
+}

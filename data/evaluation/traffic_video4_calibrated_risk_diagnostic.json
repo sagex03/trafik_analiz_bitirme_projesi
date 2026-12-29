@@ -1,0 +1,505 @@
+{
+  "video": "data/raw/traffic_video4.mp4",
+  "model": "YOLO26s + ByteTrack + app post-processing",
+  "device": "NVIDIA GeForce RTX 2050",
+  "processed_frames": 938,
+  "end_to_end_fps": 18.268,
+  "risk_threshold": 30,
+  "candidate_limit": 10000,
+  "calibration_note": "İki arter yönünü ayırmak için görsel olarak seçilmiş yaklaşık dörtgenlerdir. Yol genişliği/uzunluğu ölçülmüş değildir; yalnızca yöntem tanılama kıyası içindir.",
+  "zones": [
+    {
+      "name": "Sol yön",
+      "points_xy": [
+        [
+          350,
+          490
+        ],
+        [
+          830,
+          490
+        ],
+        [
+          850,
+          1010
+        ],
+        [
+          0,
+          1010
+        ]
+      ],
+      "width_m_approx": 14.0,
+      "length_m_approx": 50.0
+    },
+    {
+      "name": "Sağ yön",
+      "points_xy": [
+        [
+          850,
+          490
+        ],
+        [
+          1210,
+          490
+        ],
+        [
+          1919,
+          1010
+        ],
+        [
+          880,
+          1010
+        ]
+      ],
+      "width_m_approx": 12.0,
+      "length_m_approx": 50.0
+    }
+  ],
+  "pixel_confirmed_track_pair_count": 307,
+  "calibrated_confirmed_track_pair_count": 65,
+  "pixel_top20": [
+    {
+      "Video zamanı": "10.4 sn",
+      "Nesneler": "oto #76 + kamyon #109",
+      "Yaklaşık risk puanı": 84,
+      "En yakınlaşma süresi (sn)": 0.48,
+      "Tahmini aralık / kutu boyu": "1%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 36
+    },
+    {
+      "Video zamanı": "27.9 sn",
+      "Nesneler": "oto #272 + moto #271",
+      "Yaklaşık risk puanı": 84,
+      "En yakınlaşma süresi (sn)": 0.05,
+      "Tahmini aralık / kutu boyu": "14%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 57% / 5 kare",
+      "Süreklilik doğrulanan kare": 44
+    },
+    {
+      "Video zamanı": "31.2 sn",
+      "Nesneler": "oto #280 + oto #274",
+      "Yaklaşık risk puanı": 84,
+      "En yakınlaşma süresi (sn)": 0.31,
+      "Tahmini aralık / kutu boyu": "7%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 31% / 5 kare",
+      "Süreklilik doğrulanan kare": 25
+    },
+    {
+      "Video zamanı": "5.1 sn",
+      "Nesneler": "oto #70 + oto #66",
+      "Yaklaşık risk puanı": 83,
+      "En yakınlaşma süresi (sn)": 0.35,
+      "Tahmini aralık / kutu boyu": "6%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 6
+    },
+    {
+      "Video zamanı": "1.3 sn",
+      "Nesneler": "oto #19 + kamyon #41",
+      "Yaklaşık risk puanı": 78,
+      "En yakınlaşma süresi (sn)": 0.67,
+      "Tahmini aralık / kutu boyu": "0%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 8
+    },
+    {
+      "Video zamanı": "2.3 sn",
+      "Nesneler": "oto #6 + kamyon #41",
+      "Yaklaşık risk puanı": 76,
+      "En yakınlaşma süresi (sn)": 0.69,
+      "Tahmini aralık / kutu boyu": "1%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 17
+    },
+    {
+      "Video zamanı": "11.1 sn",
+      "Nesneler": "oto #93 + kamyon #109",
+      "Yaklaşık risk puanı": 75,
+      "En yakınlaşma süresi (sn)": 0.53,
+      "Tahmini aralık / kutu boyu": "9%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 11
+    },
+    {
+      "Video zamanı": "14.1 sn",
+      "Nesneler": "oto #149 + oto #151",
+      "Yaklaşık risk puanı": 75,
+      "En yakınlaşma süresi (sn)": 0.7,
+      "Tahmini aralık / kutu boyu": "2%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 7
+    },
+    {
+      "Video zamanı": "20.4 sn",
+      "Nesneler": "oto #199 + oto #208",
+      "Yaklaşık risk puanı": 75,
+      "En yakınlaşma süresi (sn)": 0.59,
+      "Tahmini aralık / kutu boyu": "7%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 7
+    },
+    {
+      "Video zamanı": "7.3 sn",
+      "Nesneler": "otobüs #67 + oto #97",
+      "Yaklaşık risk puanı": 73,
+      "En yakınlaşma süresi (sn)": 0.39,
+      "Tahmini aralık / kutu boyu": "16%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 20% / 1 kare",
+      "Süreklilik doğrulanan kare": 7
+    },
+    {
+      "Video zamanı": "29.2 sn",
+      "Nesneler": "oto #284 + oto #288",
+      "Yaklaşık risk puanı": 71,
+      "En yakınlaşma süresi (sn)": 0.67,
+      "Tahmini aralık / kutu boyu": "9%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 3
+    },
+    {
+      "Video zamanı": "1.5 sn",
+      "Nesneler": "kamyon #1 + oto #35",
+      "Yaklaşık risk puanı": 69,
+      "En yakınlaşma süresi (sn)": 0.68,
+      "Tahmini aralık / kutu boyu": "11%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 6
+    },
+    {
+      "Video zamanı": "9.5 sn",
+      "Nesneler": "oto #110 + oto #115",
+      "Yaklaşık risk puanı": 68,
+      "En yakınlaşma süresi (sn)": 0.7,
+      "Tahmini aralık / kutu boyu": "11%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 9
+    },
+    {
+      "Video zamanı": "21.9 sn",
+      "Nesneler": "oto #199 + oto #226",
+      "Yaklaşık risk puanı": 68,
+      "En yakınlaşma süresi (sn)": 0.62,
+      "Tahmini aralık / kutu boyu": "15%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 19
+    },
+    {
+      "Video zamanı": "2.6 sn",
+      "Nesneler": "oto #46 + kamyon #41",
+      "Yaklaşık risk puanı": 67,
+      "En yakınlaşma süresi (sn)": 0.84,
+      "Tahmini aralık / kutu boyu": "7%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 25
+    },
+    {
+      "Video zamanı": "0.2 sn",
+      "Nesneler": "oto #11 + oto #28",
+      "Yaklaşık risk puanı": 66,
+      "En yakınlaşma süresi (sn)": 0.18,
+      "Tahmini aralık / kutu boyu": "30%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 32% / 2 kare",
+      "Süreklilik doğrulanan kare": 4
+    },
+    {
+      "Video zamanı": "7.2 sn",
+      "Nesneler": "oto #60 + oto #57",
+      "Yaklaşık risk puanı": 66,
+      "En yakınlaşma süresi (sn)": 0.98,
+      "Tahmini aralık / kutu boyu": "2%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 24% / 3 kare",
+      "Süreklilik doğrulanan kare": 46
+    },
+    {
+      "Video zamanı": "11.0 sn",
+      "Nesneler": "oto #110 + kamyon #109",
+      "Yaklaşık risk puanı": 66,
+      "En yakınlaşma süresi (sn)": 0.72,
+      "Tahmini aralık / kutu boyu": "14%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 21
+    },
+    {
+      "Video zamanı": "9.9 sn",
+      "Nesneler": "kamyon #109 + moto #124",
+      "Yaklaşık risk puanı": 66,
+      "En yakınlaşma süresi (sn)": 0.96,
+      "Tahmini aralık / kutu boyu": "3%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 24
+    },
+    {
+      "Video zamanı": "24.6 sn",
+      "Nesneler": "kamyon #246 + oto #259",
+      "Yaklaşık risk puanı": 66,
+      "En yakınlaşma süresi (sn)": 0.99,
+      "Tahmini aralık / kutu boyu": "1%",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 20
+    }
+  ],
+  "calibrated_top20": [
+    {
+      "Video zamanı": "27.7 sn",
+      "Nesneler": "oto #272 + moto #271",
+      "Yaklaşık risk puanı": 90,
+      "En yakınlaşma süresi (sn)": 0.28,
+      "Tahmini aralık / kutu boyu": "1% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 2",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 47% / 8 kare",
+      "Süreklilik doğrulanan kare": 23
+    },
+    {
+      "Video zamanı": "20.1 sn",
+      "Nesneler": "oto #80 + oto #132",
+      "Yaklaşık risk puanı": 82,
+      "En yakınlaşma süresi (sn)": 0.51,
+      "Tahmini aralık / kutu boyu": "1% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 12
+    },
+    {
+      "Video zamanı": "4.7 sn",
+      "Nesneler": "otobüs #50 + kamyon #78",
+      "Yaklaşık risk puanı": 81,
+      "En yakınlaşma süresi (sn)": 0.45,
+      "Tahmini aralık / kutu boyu": "5% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 14
+    },
+    {
+      "Video zamanı": "0.1 sn",
+      "Nesneler": "oto #11 + oto #28",
+      "Yaklaşık risk puanı": 80,
+      "En yakınlaşma süresi (sn)": 0.14,
+      "Tahmini aralık / kutu boyu": "16% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 29% / 1 kare",
+      "Süreklilik doğrulanan kare": 4
+    },
+    {
+      "Video zamanı": "11.1 sn",
+      "Nesneler": "oto #110 + kamyon #109",
+      "Yaklaşık risk puanı": 80,
+      "En yakınlaşma süresi (sn)": 0.44,
+      "Tahmini aralık / kutu boyu": "7% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 2",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 4
+    },
+    {
+      "Video zamanı": "7.2 sn",
+      "Nesneler": "oto #60 + oto #57",
+      "Yaklaşık risk puanı": 79,
+      "En yakınlaşma süresi (sn)": 0.62,
+      "Tahmini aralık / kutu boyu": "0% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 2",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 24% / 3 kare",
+      "Süreklilik doğrulanan kare": 9
+    },
+    {
+      "Video zamanı": "9.7 sn",
+      "Nesneler": "oto #103 + oto #123",
+      "Yaklaşık risk puanı": 78,
+      "En yakınlaşma süresi (sn)": 0.51,
+      "Tahmini aralık / kutu boyu": "7% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 25% / 9 kare",
+      "Süreklilik doğrulanan kare": 3
+    },
+    {
+      "Video zamanı": "10.8 sn",
+      "Nesneler": "oto #25 + oto #47",
+      "Yaklaşık risk puanı": 76,
+      "En yakınlaşma süresi (sn)": 0.36,
+      "Tahmini aralık / kutu boyu": "14% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 28% / 5 kare",
+      "Süreklilik doğrulanan kare": 11
+    },
+    {
+      "Video zamanı": "24.1 sn",
+      "Nesneler": "oto #194 + oto #245",
+      "Yaklaşık risk puanı": 72,
+      "En yakınlaşma süresi (sn)": 0.74,
+      "Tahmini aralık / kutu boyu": "5% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 16
+    },
+    {
+      "Video zamanı": "25.6 sn",
+      "Nesneler": "oto #245 + oto #269",
+      "Yaklaşık risk puanı": 72,
+      "En yakınlaşma süresi (sn)": 0.66,
+      "Tahmini aralık / kutu boyu": "8% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 21% / 1 kare",
+      "Süreklilik doğrulanan kare": 10
+    },
+    {
+      "Video zamanı": "28.6 sn",
+      "Nesneler": "oto #285 + oto #261",
+      "Yaklaşık risk puanı": 72,
+      "En yakınlaşma süresi (sn)": 0.41,
+      "Tahmini aralık / kutu boyu": "16% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 28% / 9 kare",
+      "Süreklilik doğrulanan kare": 6
+    },
+    {
+      "Video zamanı": "5.2 sn",
+      "Nesneler": "oto #82 + kamyon #64",
+      "Yaklaşık risk puanı": 70,
+      "En yakınlaşma süresi (sn)": 0.42,
+      "Tahmini aralık / kutu boyu": "19% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 4
+    },
+    {
+      "Video zamanı": "19.1 sn",
+      "Nesneler": "oto #170 + oto #189",
+      "Yaklaşık risk puanı": 70,
+      "En yakınlaşma süresi (sn)": 0.73,
+      "Tahmini aralık / kutu boyu": "8% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 2",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 6
+    },
+    {
+      "Video zamanı": "14.1 sn",
+      "Nesneler": "oto #149 + oto #151",
+      "Yaklaşık risk puanı": 69,
+      "En yakınlaşma süresi (sn)": 0.83,
+      "Tahmini aralık / kutu boyu": "5% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 2",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 6
+    },
+    {
+      "Video zamanı": "25.7 sn",
+      "Nesneler": "oto #232 + oto #239",
+      "Yaklaşık risk puanı": 69,
+      "En yakınlaşma süresi (sn)": 0.77,
+      "Tahmini aralık / kutu boyu": "7% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 2",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 21% / 1 kare",
+      "Süreklilik doğrulanan kare": 13
+    },
+    {
+      "Video zamanı": "29.2 sn",
+      "Nesneler": "oto #284 + oto #288",
+      "Yaklaşık risk puanı": 69,
+      "En yakınlaşma süresi (sn)": 0.81,
+      "Tahmini aralık / kutu boyu": "5% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 2",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 3
+    },
+    {
+      "Video zamanı": "5.9 sn",
+      "Nesneler": "oto #33 + kamyon #64",
+      "Yaklaşık risk puanı": 67,
+      "En yakınlaşma süresi (sn)": 0.55,
+      "Tahmini aralık / kutu boyu": "18% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 15
+    },
+    {
+      "Video zamanı": "4.4 sn",
+      "Nesneler": "oto #29 + oto #71",
+      "Yaklaşık risk puanı": 67,
+      "En yakınlaşma süresi (sn)": 0.49,
+      "Tahmini aralık / kutu boyu": "19% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "IoU 42% / 9 kare",
+      "Süreklilik doğrulanan kare": 5
+    },
+    {
+      "Video zamanı": "10.7 sn",
+      "Nesneler": "oto #47 + kamyon #78",
+      "Yaklaşık risk puanı": 66,
+      "En yakınlaşma süresi (sn)": 0.98,
+      "Tahmini aralık / kutu boyu": "2% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 1",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 10
+    },
+    {
+      "Video zamanı": "21.6 sn",
+      "Nesneler": "oto #199 + oto #226",
+      "Yaklaşık risk puanı": 66,
+      "En yakınlaşma süresi (sn)": 0.69,
+      "Tahmini aralık / kutu boyu": "15% / araç eni",
+      "Koordinat sistemi": "Kalibre yol düzlemi (metre)",
+      "Kalibre yol bölgesi": "Bölge 2",
+      "Ayırıcıya göre": "Aynı görüntü tarafı",
+      "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+      "Süreklilik doğrulanan kare": 12
+    }
+  ],
+  "interpretation": "Bu, aynı izler üzerindeki tanılama kıyasıdır. ROI kapsamı değiştiği ve nesne-çifti yer-gerçeği bulunmadığı için aday azalması yanlış alarm azalması veya doğruluk artışı sayılmaz."
+}

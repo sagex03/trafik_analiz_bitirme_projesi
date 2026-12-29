@@ -1,0 +1,142 @@
+{
+  "per_class": {
+    "person": {
+      "reference_boxes": 8164,
+      "missed": 4799,
+      "matched": 3365,
+      "missed_with_nearby_same_class_box": 1199,
+      "false_positive": 1898,
+      "reacquisitions": 338,
+      "matched_interpolated": 517,
+      "id_changes": 206,
+      "confused_with": {},
+      "reference_tracks": 89,
+      "matched_reference_tracks": 59
+    },
+    "motorcycle": {
+      "reference_boxes": 778,
+      "missed": 721,
+      "missed_with_nearby_same_class_box": 1,
+      "false_positive": 106,
+      "wrong_label": 27,
+      "matched": 30,
+      "matched_interpolated": 26,
+      "reacquisitions": 1,
+      "confused_with": {
+        "person": 27
+      },
+      "reference_tracks": 7,
+      "matched_reference_tracks": 1
+    }
+  },
+  "tracking": [
+    {
+      "sinif": "person",
+      "yer_gercegi_tespit": 8164,
+      "takip_tahmini": 5263,
+      "IDTP": 2077,
+      "IDFP": 3186,
+      "IDFN": 6087,
+      "IDF1": 0.3094
+    },
+    {
+      "sinif": "motorcycle",
+      "yer_gercegi_tespit": 778,
+      "takip_tahmini": 136,
+      "IDTP": 30,
+      "IDFP": 106,
+      "IDFN": 748,
+      "IDF1": 0.0656
+    }
+  ],
+  "hota": {
+    "person": {
+      "HOTA": 0.2453,
+      "DetA": 0.2664,
+      "AssA": 0.2323,
+      "thresholds_iou_005_to_095": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ]
+    },
+    "motorcycle": {
+      "HOTA": 0.0582,
+      "DetA": 0.0241,
+      "AssA": 0.141,
+      "thresholds_iou_005_to_095": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ]
+    },
+    "overall": {
+      "HOTA": 0.1517,
+      "DetA": 0.1453,
+      "AssA": 0.1866,
+      "thresholds_iou_005_to_095": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ]
+    }
+  },
+  "sequence": "uav0000117_02622_v",
+  "illumination": "night",
+  "mode": "detailed",
+  "source_reference_sha256": "882b3b861fc587e2db58b13e33b647aeed926a86f807389c554783d3a62fea7d",
+  "weights_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "device": "NVIDIA GeForce RTX 2050",
+  "frames": 349,
+  "processing_seconds": 34.63,
+  "replay_fps": null,
+  "protocol": "One-to-one IoU>=.50; errors classified after same-class matching. Only reviewed classes scored. ID changes compare successive matched detections of one reference identity; reacquisition means matched after missed or wrong-label visible reference. Nearby same-class box is IoU in [.25,.50)."
+}

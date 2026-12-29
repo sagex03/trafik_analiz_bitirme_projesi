@@ -1,0 +1,33 @@
+{
+  "clip_sha256": "d7459c0cf262558009ed6212bd1a6c54870e59953712062555fce60a543ef5e7",
+  "clip_seconds": 4,
+  "imgsz": 640,
+  "video": {
+    "YOLO26s": {
+      "processed_frames": 60,
+      "processed_device": "NVIDIA GeForce RTX 2050",
+      "analysis_elapsed_seconds": 1.238661466002668,
+      "end_to_end_fps": 48.4393852935688
+    },
+    "RT-DETR-L": {
+      "processed_frames": 60,
+      "processed_device": "NVIDIA GeForce RTX 2050",
+      "analysis_elapsed_seconds": 4.607014358000015,
+      "end_to_end_fps": 13.02361905944809
+    }
+  },
+  "tokat": {
+    "frames_before_reconnect": 283,
+    "frames_after_reconnect": 403,
+    "passes_before": 0,
+    "passes_after": 5,
+    "processing_fps_including_reconnect": 8.9
+  },
+  "tokat_automatic_reconnect": {
+    "method": "Terminated the FFmpeg reader after a live counted crossing",
+    "passes_before": 1,
+    "passes_after": 1,
+    "frames_before": 916,
+    "frames_after": 922
+  }
+}

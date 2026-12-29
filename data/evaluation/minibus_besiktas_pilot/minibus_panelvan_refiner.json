@@ -1,0 +1,613 @@
+{
+  "scope": "Selected boxes; repeats possible; metrics conditional on labeled targets, not frame AP",
+  "device": "NVIDIA GeForce RTX 2050",
+  "training": {
+    "minibus": 46,
+    "panelvan": 96,
+    "car": 35,
+    "bus": 35,
+    "truck": 35
+  },
+  "validation": {
+    "minibus": 9,
+    "panelvan": 18,
+    "car": 12,
+    "truck": 12,
+    "bus": 12
+  },
+  "gates": {
+    "minibus": {
+      "selected": {
+        "threshold": 0.55,
+        "tp": 3,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.3333333333333333
+      },
+      "trials": [
+        {
+          "threshold": 0.35,
+          "tp": 7,
+          "fp": 3,
+          "fn": 2,
+          "precision": 0.7,
+          "recall": 0.7777777777777778
+        },
+        {
+          "threshold": 0.45,
+          "tp": 6,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.75,
+          "recall": 0.6666666666666666
+        },
+        {
+          "threshold": 0.55,
+          "tp": 3,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1.0,
+          "recall": 0.3333333333333333
+        },
+        {
+          "threshold": 0.65,
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": null,
+          "recall": 0.0
+        },
+        {
+          "threshold": 0.75,
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": null,
+          "recall": 0.0
+        },
+        {
+          "threshold": 0.85,
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": null,
+          "recall": 0.0
+        },
+        {
+          "threshold": 0.95,
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": null,
+          "recall": 0.0
+        }
+      ]
+    },
+    "panelvan": {
+      "selected": {
+        "threshold": 0.65,
+        "tp": 5,
+        "fp": 0,
+        "fn": 13,
+        "precision": 1.0,
+        "recall": 0.2777777777777778
+      },
+      "trials": [
+        {
+          "threshold": 0.35,
+          "tp": 11,
+          "fp": 2,
+          "fn": 7,
+          "precision": 0.8461538461538461,
+          "recall": 0.6111111111111112
+        },
+        {
+          "threshold": 0.45,
+          "tp": 9,
+          "fp": 1,
+          "fn": 9,
+          "precision": 0.9,
+          "recall": 0.5
+        },
+        {
+          "threshold": 0.55,
+          "tp": 8,
+          "fp": 1,
+          "fn": 10,
+          "precision": 0.8888888888888888,
+          "recall": 0.4444444444444444
+        },
+        {
+          "threshold": 0.65,
+          "tp": 5,
+          "fp": 0,
+          "fn": 13,
+          "precision": 1.0,
+          "recall": 0.2777777777777778
+        },
+        {
+          "threshold": 0.75,
+          "tp": 2,
+          "fp": 0,
+          "fn": 16,
+          "precision": 1.0,
+          "recall": 0.1111111111111111
+        },
+        {
+          "threshold": 0.85,
+          "tp": 1,
+          "fp": 0,
+          "fn": 17,
+          "precision": 1.0,
+          "recall": 0.05555555555555555
+        },
+        {
+          "threshold": 0.95,
+          "tp": 0,
+          "fp": 0,
+          "fn": 18,
+          "precision": null,
+          "recall": 0.0
+        }
+      ]
+    }
+  },
+  "holdouts": {
+    "besiktas": {
+      "boxes": 8,
+      "rows": [
+        {
+          "identity": "white_road_minibus_A",
+          "class": "minibus",
+          "bbox_xyxy": [
+            538,
+            187,
+            645,
+            279
+          ],
+          "frame": "frame_01.jpg",
+          "yolo_class": "car",
+          "iou": 0.929,
+          "rtdetr_class": "truck",
+          "refined_class": "car",
+          "crop_class": "bus",
+          "crop_score": 0.41952
+        },
+        {
+          "identity": "white_road_minibus_B",
+          "class": "minibus",
+          "bbox_xyxy": [
+            632,
+            156,
+            714,
+            233
+          ],
+          "frame": "frame_01.jpg",
+          "yolo_class": "truck",
+          "iou": 0.931,
+          "rtdetr_class": "car",
+          "refined_class": "truck",
+          "crop_class": "bus",
+          "crop_score": 0.35403
+        },
+        {
+          "identity": "yellow_city_bus",
+          "class": "bus",
+          "bbox_xyxy": [
+            752,
+            103,
+            811,
+            154
+          ],
+          "frame": "frame_01.jpg",
+          "yolo_class": "bus",
+          "iou": 0.609,
+          "rtdetr_class": "bus",
+          "refined_class": "bus",
+          "crop_class": "bus",
+          "crop_score": 0.72156
+        },
+        {
+          "identity": "dark_blue_car",
+          "class": "car",
+          "bbox_xyxy": [
+            114,
+            347,
+            280,
+            458
+          ],
+          "frame": "frame_01.jpg",
+          "yolo_class": "car",
+          "iou": 0.961,
+          "rtdetr_class": "car",
+          "refined_class": "car",
+          "crop_class": "bus",
+          "crop_score": 0.42979
+        },
+        {
+          "identity": "white_road_minibus_A",
+          "class": "minibus",
+          "bbox_xyxy": [
+            538,
+            187,
+            645,
+            279
+          ],
+          "frame": "frame_08.jpg",
+          "yolo_class": "car",
+          "iou": 0.934,
+          "rtdetr_class": "truck",
+          "refined_class": "car",
+          "crop_class": "bus",
+          "crop_score": 0.41387
+        },
+        {
+          "identity": "white_road_minibus_B",
+          "class": "minibus",
+          "bbox_xyxy": [
+            632,
+            156,
+            714,
+            233
+          ],
+          "frame": "frame_08.jpg",
+          "yolo_class": "truck",
+          "iou": 0.918,
+          "rtdetr_class": "car",
+          "refined_class": "truck",
+          "crop_class": "bus",
+          "crop_score": 0.33727
+        },
+        {
+          "identity": "yellow_city_bus",
+          "class": "bus",
+          "bbox_xyxy": [
+            749,
+            104,
+            808,
+            157
+          ],
+          "frame": "frame_08.jpg",
+          "yolo_class": "bus",
+          "iou": 0.853,
+          "rtdetr_class": "bus",
+          "refined_class": "bus",
+          "crop_class": "bus",
+          "crop_score": 0.6089
+        },
+        {
+          "identity": "dark_blue_car",
+          "class": "car",
+          "bbox_xyxy": [
+            114,
+            347,
+            280,
+            458
+          ],
+          "frame": "frame_08.jpg",
+          "yolo_class": "car",
+          "iou": 0.967,
+          "rtdetr_class": "car",
+          "refined_class": "car",
+          "crop_class": "bus",
+          "crop_score": 0.3965
+        }
+      ],
+      "metrics": {
+        "yolo_class": {
+          "minibus": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": null,
+            "recall": 0.0
+          },
+          "panelvan": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          }
+        },
+        "rtdetr_class": {
+          "minibus": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": null,
+            "recall": 0.0
+          },
+          "panelvan": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          }
+        },
+        "refined_class": {
+          "minibus": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": null,
+            "recall": 0.0
+          },
+          "panelvan": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          }
+        }
+      }
+    },
+    "harem_tokat": {
+      "boxes": 11,
+      "rows": [
+        {
+          "image": "tokat_ataturk/frame_03.jpg",
+          "vehicle_id": "tokat-coach",
+          "class": "bus",
+          "bbox_xyxy": [
+            580,
+            276,
+            716,
+            393
+          ],
+          "note": "Tam boy şehirlerarası otobüs.",
+          "frame": "tokat_ataturk/frame_03.jpg",
+          "yolo_class": "bus",
+          "iou": 0.959,
+          "rtdetr_class": "truck",
+          "refined_class": "bus",
+          "crop_class": "bus",
+          "crop_score": 0.68957
+        },
+        {
+          "image": "tokat_ataturk/frame_04.jpg",
+          "vehicle_id": "tokat-city-bus",
+          "class": "bus",
+          "bbox_xyxy": [
+            592,
+            276,
+            677,
+            356
+          ],
+          "note": "Tam boy sarı/mavi şehir otobüsü.",
+          "frame": "tokat_ataturk/frame_04.jpg",
+          "yolo_class": "truck",
+          "iou": 0.895,
+          "rtdetr_class": "bus",
+          "refined_class": "truck",
+          "crop_class": "bus",
+          "crop_score": 0.48841
+        },
+        {
+          "image": "tokat_ataturk/frame_06.jpg",
+          "vehicle_id": "tokat-red-truck",
+          "class": "truck",
+          "bbox_xyxy": [
+            629,
+            336,
+            739,
+            426
+          ],
+          "note": "Ayrı yük kasası olan kamyon.",
+          "frame": "tokat_ataturk/frame_06.jpg",
+          "yolo_class": "truck",
+          "iou": 0.898,
+          "rtdetr_class": "truck",
+          "refined_class": "truck",
+          "crop_class": "truck",
+          "crop_score": 0.32151
+        },
+        {
+          "image": "tokat_ataturk/frame_09.jpg",
+          "vehicle_id": "tokat-white-panel",
+          "class": "panelvan",
+          "bbox_xyxy": [
+            599,
+            317,
+            681,
+            392
+          ],
+          "note": "Yan camı olmayan beyaz panelvan.",
+          "frame": "tokat_ataturk/frame_09.jpg",
+          "yolo_class": "truck",
+          "iou": 0.936,
+          "rtdetr_class": "truck",
+          "refined_class": "panelvan",
+          "crop_class": "panelvan",
+          "crop_score": 0.68274
+        },
+        {
+          "image": "tokat_ataturk/frame_11.jpg",
+          "vehicle_id": "tokat-green-coach",
+          "class": "bus",
+          "bbox_xyxy": [
+            544,
+            251,
+            649,
+            343
+          ],
+          "note": "Tam boy yeşil/beyaz otobüs.",
+          "frame": "tokat_ataturk/frame_11.jpg",
+          "yolo_class": "bus",
+          "iou": 0.909,
+          "rtdetr_class": "bus",
+          "refined_class": "bus",
+          "crop_class": "bus",
+          "crop_score": 0.67578
+        },
+        {
+          "image": "istanbul_harem/frame_01.jpg",
+          "vehicle_id": "harem-parked-minibus",
+          "class": "minibus",
+          "bbox_xyxy": [
+            755,
+            214,
+            960,
+            338
+          ],
+          "note": "Yan yolcu camları ve uzun yolcu gövdesi; sağ sınırda kesiliyor.",
+          "frame": "istanbul_harem/frame_01.jpg",
+          "yolo_class": "truck",
+          "iou": 0.897,
+          "rtdetr_class": "bus",
+          "refined_class": "truck",
+          "crop_class": "bus",
+          "crop_score": 0.48449
+        },
+        {
+          "image": "istanbul_harem/frame_01.jpg",
+          "vehicle_id": "harem-pink-panel-a",
+          "class": "panelvan",
+          "bbox_xyxy": [
+            678,
+            102,
+            798,
+            181
+          ],
+          "note": "Soldaki pembe yük panelvanı.",
+          "frame": "istanbul_harem/frame_01.jpg",
+          "yolo_class": "truck",
+          "iou": 0.892,
+          "rtdetr_class": "truck",
+          "refined_class": "truck",
+          "crop_class": "panelvan",
+          "crop_score": 0.42037
+        },
+        {
+          "image": "istanbul_harem/frame_01.jpg",
+          "vehicle_id": "harem-pink-panel-b",
+          "class": "panelvan",
+          "bbox_xyxy": [
+            805,
+            132,
+            922,
+            211
+          ],
+          "note": "Sağdaki pembe yük panelvanı.",
+          "frame": "istanbul_harem/frame_01.jpg",
+          "yolo_class": "truck",
+          "iou": 0.735,
+          "rtdetr_class": "truck",
+          "refined_class": "truck",
+          "crop_class": "panelvan",
+          "crop_score": 0.4634
+        },
+        {
+          "image": "istanbul_harem/frame_02.jpg",
+          "vehicle_id": "harem-white-panel-out",
+          "class": "panelvan",
+          "bbox_xyxy": [
+            448,
+            184,
+            520,
+            257
+          ],
+          "note": "Uzaklaşan beyaz yük panelvanı.",
+          "frame": "istanbul_harem/frame_02.jpg",
+          "yolo_class": "truck",
+          "iou": 0.891,
+          "rtdetr_class": "bus",
+          "refined_class": "panelvan",
+          "crop_class": "panelvan",
+          "crop_score": 0.81381
+        },
+        {
+          "image": "istanbul_harem/frame_05.jpg",
+          "vehicle_id": "harem-yellow-taxi",
+          "class": "car",
+          "bbox_xyxy": [
+            99,
+            306,
+            207,
+            438
+          ],
+          "note": "Sarı otomobil; yük veya yolcu minibüsü değil.",
+          "frame": "istanbul_harem/frame_05.jpg",
+          "yolo_class": "car",
+          "iou": 0.934,
+          "rtdetr_class": "car",
+          "refined_class": "car",
+          "crop_class": "car",
+          "crop_score": 0.36744
+        },
+        {
+          "image": "istanbul_harem/frame_09.jpg",
+          "vehicle_id": "harem-white-panel-in",
+          "class": "panelvan",
+          "bbox_xyxy": [
+            234,
+            141,
+            318,
+            215
+          ],
+          "note": "Yaklaşan beyaz yük panelvanı.",
+          "frame": "istanbul_harem/frame_09.jpg",
+          "yolo_class": "truck",
+          "iou": 0.869,
+          "rtdetr_class": "car",
+          "refined_class": "truck",
+          "crop_class": "panelvan",
+          "crop_score": 0.41005
+        }
+      ],
+      "metrics": {
+        "yolo_class": {
+          "minibus": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0.0
+          },
+          "panelvan": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "rtdetr_class": {
+          "minibus": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0.0
+          },
+          "panelvan": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "refined_class": {
+          "minibus": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0.0
+          },
+          "panelvan": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.4
+          }
+        }
+      }
+    }
+  }
+}

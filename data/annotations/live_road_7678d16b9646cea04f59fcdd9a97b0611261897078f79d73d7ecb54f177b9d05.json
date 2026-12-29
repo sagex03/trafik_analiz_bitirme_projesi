@@ -1,0 +1,41 @@
+{
+  "count_y": 72,
+  "top_y": 32,
+  "bottom_y": 98,
+  "top_x": [
+    29,
+    44,
+    65
+  ],
+  "bottom_x": [
+    1,
+    49,
+    99
+  ],
+  "left_direction": "Ayarlanmadı",
+  "right_direction": "Ayarlanmadı",
+  "left_count_length": 100,
+  "right_count_length": 100,
+  "count_lines": [
+    [
+      [
+        0.2,
+        68.6
+      ],
+      [
+        13.9,
+        74.9
+      ]
+    ],
+    [
+      [
+        41.2,
+        79.1
+      ],
+      [
+        70.5,
+        64.2
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "model": "YOLO26s",
+    "device": "RTX 2050",
+    "image_count": 5,
+    "ground_truth_count": 10,
+    "iou_threshold": 0.5,
+    "car_bus_map50_preliminary": 1.0,
+    "per_class_ap50_preliminary": {
+      "car": 1.0,
+      "bus": 1.0,
+      "person": 1.0,
+      "motorcycle": 1.0,
+      "truck": 1.0
+    },
+    "confidence_threshold": 0.25,
+    "precision_recall_f1_by_class": {
+      "car": {
+        "images": [
+          "frame_15s.jpg",
+          "frame_28s.jpg"
+        ],
+        "ground_truth": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "bus": {
+        "images": [
+          "frame_15s.jpg",
+          "frame_28s.jpg"
+        ],
+        "ground_truth": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "person": {
+        "images": [
+          "frame_12s_person.jpg"
+        ],
+        "ground_truth": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "motorcycle": {
+        "images": [
+          "frame_12s_moto.jpg"
+        ],
+        "ground_truth": 1,
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      "truck": {
+        "images": [
+          "frame_12s_trucks.jpg"
+        ],
+        "ground_truth": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "scope_warning": "Her sınıf ayrı, hedef sınıfa özel kesitlerde ölçülür. 5 küçük kesit/10 etiketli nesne: proje geneli mAP değildir."
+  },
+  {
+    "model": "RT-DETR-L",
+    "device": "RTX 2050",
+    "image_count": 5,
+    "ground_truth_count": 10,
+    "iou_threshold": 0.5,
+    "car_bus_map50_preliminary": 1.0,
+    "per_class_ap50_preliminary": {
+      "car": 1.0,
+      "bus": 1.0,
+      "person": 1.0,
+      "motorcycle": 1.0,
+      "truck": 1.0
+    },
+    "confidence_threshold": 0.25,
+    "precision_recall_f1_by_class": {
+      "car": {
+        "images": [
+          "frame_15s.jpg",
+          "frame_28s.jpg"
+        ],
+        "ground_truth": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "bus": {
+        "images": [
+          "frame_15s.jpg",
+          "frame_28s.jpg"
+        ],
+        "ground_truth": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "person": {
+        "images": [
+          "frame_12s_person.jpg"
+        ],
+        "ground_truth": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "motorcycle": {
+        "images": [
+          "frame_12s_moto.jpg"
+        ],
+        "ground_truth": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "truck": {
+        "images": [
+          "frame_12s_trucks.jpg"
+        ],
+        "ground_truth": 2,
+        "tp": 2,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714
+      }
+    },
+    "scope_warning": "Her sınıf ayrı, hedef sınıfa özel kesitlerde ölçülür. 5 küçük kesit/10 etiketli nesne: proje geneli mAP değildir."
+  }
+]

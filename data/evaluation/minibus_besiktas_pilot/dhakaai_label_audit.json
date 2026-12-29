@@ -1,0 +1,454 @@
+{
+  "source": "https://www.kaggle.com/datasets/rifat963/dhakaai-dhaka-based-traffic-detection-dataset",
+  "seed": 20261228,
+  "sampled_xml": 80,
+  "read_xml": 80,
+  "label_counts": {
+    "rickshaw": 58,
+    "motorbike": 54,
+    "car": 131,
+    "three wheelers (CNG)": 62,
+    "pickup": 25,
+    "minivan": 19,
+    "suv": 36,
+    "truck": 44,
+    "bus": 89,
+    "van": 16,
+    "ambulance": 1,
+    "bicycle": 4,
+    "army vehicle": 1,
+    "wheelbarrow": 4,
+    "human hauler": 2,
+    "policecar": 1,
+    "auto rickshaw": 1,
+    "minibus": 3
+  },
+  "rows": {
+    "train/Final Train Dataset/Navid_572.xml": {
+      "rickshaw": 1,
+      "motorbike": 4,
+      "car": 1,
+      "three wheelers (CNG)": 2,
+      "pickup": 1
+    },
+    "train/Final Train Dataset/Navid_452.xml": {
+      "car": 3,
+      "minivan": 1,
+      "suv": 2,
+      "three wheelers (CNG)": 1,
+      "rickshaw": 1,
+      "truck": 1
+    },
+    "train/Final Train Dataset/Numan_(223).xml": {
+      "truck": 3,
+      "bus": 1
+    },
+    "train/Final Train Dataset/Pias (165).xml": {
+      "suv": 1,
+      "motorbike": 5,
+      "car": 6
+    },
+    "train/Final Train Dataset/Dipto_ 142.xml": {
+      "pickup": 2,
+      "truck": 2,
+      "bus": 1
+    },
+    "train/Final Train Dataset/Pias (28).xml": {
+      "car": 3,
+      "suv": 1,
+      "motorbike": 1,
+      "minivan": 1,
+      "bus": 1
+    },
+    "train/Final Train Dataset/Numan_(107).xml": {
+      "car": 2,
+      "rickshaw": 2
+    },
+    "train/Final Train Dataset/Numan_(154).xml": {
+      "rickshaw": 2,
+      "bus": 2,
+      "pickup": 3
+    },
+    "train/Final Train Dataset/Numan_  (24).xml": {
+      "pickup": 4,
+      "car": 27,
+      "suv": 4,
+      "three wheelers (CNG)": 20,
+      "bus": 5,
+      "van": 8,
+      "ambulance": 1,
+      "rickshaw": 2,
+      "minivan": 2,
+      "motorbike": 4,
+      "bicycle": 1,
+      "army vehicle": 1
+    },
+    "train/Final Train Dataset/Navid_59.xml": {
+      "bus": 4,
+      "car": 3,
+      "three wheelers (CNG)": 1,
+      "rickshaw": 6,
+      "minivan": 1
+    },
+    "train/Final Train Dataset/Dipto_ 72.xml": {
+      "motorbike": 1
+    },
+    "train/Final Train Dataset/Dipto_ 96.xml": {
+      "motorbike": 1,
+      "truck": 2
+    },
+    "train/Final Train Dataset/Dipto_721.xml": {
+      "truck": 1,
+      "bus": 4,
+      "car": 1
+    },
+    "train/Final Train Dataset/Pias (84).xml": {
+      "three wheelers (CNG)": 1,
+      "bicycle": 1,
+      "car": 5
+    },
+    "train/Final Train Dataset/Pias (422).xml": {
+      "truck": 2,
+      "bus": 2
+    },
+    "train/Final Train Dataset/Dipto_622.xml": {
+      "pickup": 1
+    },
+    "train/Final Train Dataset/Navid_621.xml": {
+      "suv": 1,
+      "rickshaw": 5,
+      "bus": 1,
+      "three wheelers (CNG)": 1
+    },
+    "train/Final Train Dataset/Dipto_591.xml": {
+      "bus": 1,
+      "motorbike": 1
+    },
+    "train/Final Train Dataset/53.xml": {
+      "three wheelers (CNG)": 2,
+      "wheelbarrow": 1
+    },
+    "train/Final Train Dataset/Pias (199).xml": {
+      "minivan": 1,
+      "bicycle": 1,
+      "car": 1,
+      "motorbike": 3,
+      "bus": 2
+    },
+    "train/Final Train Dataset/208.xml": {
+      "three wheelers (CNG)": 5,
+      "car": 7,
+      "pickup": 1,
+      "bus": 10,
+      "minivan": 2,
+      "human hauler": 1
+    },
+    "train/Final Train Dataset/Dipto_796.xml": {
+      "three wheelers (CNG)": 1,
+      "bicycle": 1,
+      "rickshaw": 1,
+      "car": 2
+    },
+    "train/Final Train Dataset/Pias (383).xml": {
+      "truck": 3,
+      "bus": 1
+    },
+    "train/Final Train Dataset/Navid_422.xml": {
+      "car": 1,
+      "three wheelers (CNG)": 1,
+      "motorbike": 2
+    },
+    "train/Final Train Dataset/Dipto_689.xml": {
+      "truck": 2,
+      "motorbike": 1
+    },
+    "train/Final Train Dataset/Numan_(338).xml": {
+      "pickup": 2,
+      "bus": 4,
+      "motorbike": 1,
+      "car": 4,
+      "van": 1,
+      "three wheelers (CNG)": 1
+    },
+    "train/Final Train Dataset/Dipto_ 333.xml": {
+      "bus": 1
+    },
+    "train/Final Train Dataset/201.xml": {
+      "bus": 3,
+      "van": 1,
+      "pickup": 1,
+      "rickshaw": 2,
+      "suv": 1
+    },
+    "train/Final Train Dataset/Dipto_ 329.xml": {
+      "bus": 3,
+      "policecar": 1,
+      "suv": 1
+    },
+    "train/Final Train Dataset/Numan_(71).xml": {
+      "three wheelers (CNG)": 1,
+      "rickshaw": 2,
+      "car": 3,
+      "suv": 2,
+      "pickup": 1,
+      "motorbike": 1,
+      "minivan": 1
+    },
+    "train/Final Train Dataset/Dipto_582.xml": {
+      "bus": 1,
+      "truck": 1
+    },
+    "train/Final Train Dataset/Dipto_678.xml": {
+      "three wheelers (CNG)": 2
+    },
+    "train/Final Train Dataset/Dipto_384.xml": {
+      "bus": 1,
+      "van": 1
+    },
+    "train/Final Train Dataset/Navid_29.xml": {
+      "suv": 1,
+      "rickshaw": 2,
+      "car": 1,
+      "motorbike": 1,
+      "three wheelers (CNG)": 1
+    },
+    "train/Final Train Dataset/189.xml": {
+      "bus": 1,
+      "truck": 1,
+      "auto rickshaw": 1
+    },
+    "train/Final Train Dataset/Navid_673.xml": {
+      "three wheelers (CNG)": 1,
+      "motorbike": 1,
+      "suv": 1
+    },
+    "train/Final Train Dataset/Pias (320).xml": {
+      "van": 1,
+      "car": 5,
+      "motorbike": 1,
+      "pickup": 1
+    },
+    "train/Final Train Dataset/Pias (266).xml": {
+      "suv": 1,
+      "car": 3,
+      "bus": 2,
+      "minivan": 1,
+      "pickup": 1,
+      "motorbike": 5,
+      "van": 1
+    },
+    "train/Final Train Dataset/Dipto_347.xml": {
+      "pickup": 1
+    },
+    "train/Final Train Dataset/Dipto_  222.xml": {
+      "rickshaw": 5,
+      "suv": 1,
+      "car": 1,
+      "motorbike": 1
+    },
+    "train/Final Train Dataset/Dipto_33.xml": {
+      "human hauler": 1,
+      "rickshaw": 1,
+      "pickup": 1
+    },
+    "train/Final Train Dataset/233.xml": {
+      "motorbike": 5,
+      "car": 5,
+      "van": 1,
+      "suv": 4,
+      "bus": 1
+    },
+    "train/Final Train Dataset/Pias (162).xml": {
+      "minivan": 2,
+      "motorbike": 3,
+      "car": 4
+    },
+    "train/Final Train Dataset/Dipto_ 339.xml": {
+      "bus": 1
+    },
+    "train/Final Train Dataset/Numan_(380).xml": {
+      "truck": 1,
+      "bus": 2,
+      "car": 1
+    },
+    "train/Final Train Dataset/Dipto_ 97.xml": {
+      "three wheelers (CNG)": 1,
+      "truck": 3,
+      "bus": 2,
+      "motorbike": 1
+    },
+    "train/Final Train Dataset/Dipto_ 158.xml": {
+      "motorbike": 1,
+      "three wheelers (CNG)": 1,
+      "pickup": 1,
+      "truck": 4,
+      "bus": 1,
+      "car": 1
+    },
+    "train/Final Train Dataset/Dipto_577.xml": {
+      "truck": 1
+    },
+    "train/Final Train Dataset/Numan_(405).xml": {
+      "three wheelers (CNG)": 1,
+      "car": 1,
+      "bus": 1
+    },
+    "train/Final Train Dataset/Dipto_418.xml": {
+      "bus": 1,
+      "car": 2,
+      "truck": 5,
+      "suv": 1
+    },
+    "train/Final Train Dataset/Dipto_824.xml": {
+      "minivan": 1,
+      "car": 4,
+      "suv": 1,
+      "rickshaw": 2,
+      "three wheelers (CNG)": 1,
+      "bus": 1
+    },
+    "train/Final Train Dataset/Numan_(479).xml": {
+      "motorbike": 1,
+      "suv": 1,
+      "three wheelers (CNG)": 2
+    },
+    "train/Final Train Dataset/39.xml": {
+      "bus": 1,
+      "car": 1,
+      "motorbike": 1
+    },
+    "train/Final Train Dataset/Dipto_826.xml": {
+      "car": 1,
+      "suv": 1,
+      "three wheelers (CNG)": 1,
+      "minivan": 2
+    },
+    "train/Final Train Dataset/Navid_718.xml": {
+      "motorbike": 1,
+      "bus": 1,
+      "car": 1,
+      "rickshaw": 1,
+      "three wheelers (CNG)": 3
+    },
+    "train/Final Train Dataset/Pias (364).xml": {
+      "bus": 6
+    },
+    "train/Final Train Dataset/Dipto_848.xml": {
+      "motorbike": 1
+    },
+    "train/Final Train Dataset/Dipto_349.xml": {
+      "car": 2,
+      "minivan": 1,
+      "pickup": 1
+    },
+    "train/Final Train Dataset/Pias (96).xml": {
+      "car": 8,
+      "suv": 1,
+      "three wheelers (CNG)": 1
+    },
+    "train/Final Train Dataset/193.xml": {
+      "rickshaw": 8,
+      "car": 1,
+      "van": 1,
+      "three wheelers (CNG)": 1,
+      "bus": 2,
+      "minibus": 2
+    },
+    "train/Final Train Dataset/Dipto_780.xml": {
+      "car": 4,
+      "minivan": 1,
+      "rickshaw": 3,
+      "motorbike": 1,
+      "minibus": 1
+    },
+    "train/Final Train Dataset/Dipto_842.xml": {
+      "bus": 2,
+      "three wheelers (CNG)": 1,
+      "car": 1
+    },
+    "train/Final Train Dataset/Navid_778.xml": {
+      "bus": 1
+    },
+    "train/Final Train Dataset/Pias (514).xml": {
+      "pickup": 1,
+      "truck": 1
+    },
+    "train/Final Train Dataset/Dipto_529.xml": {
+      "rickshaw": 3,
+      "car": 2,
+      "suv": 1
+    },
+    "train/Final Train Dataset/Dipto_607.xml": {
+      "truck": 5,
+      "bus": 2
+    },
+    "train/Final Train Dataset/Pias (444).xml": {
+      "bus": 1
+    },
+    "train/Final Train Dataset/Dipto_ 95.xml": {
+      "bus": 2,
+      "pickup": 1,
+      "three wheelers (CNG)": 1
+    },
+    "train/Final Train Dataset/Navid_05.xml": {
+      "motorbike": 1,
+      "suv": 3,
+      "three wheelers (CNG)": 2,
+      "car": 4,
+      "minivan": 1
+    },
+    "train/Final Train Dataset/Navid_303.xml": {
+      "bus": 2
+    },
+    "train/Final Train Dataset/Dipto_453.xml": {
+      "bus": 1,
+      "truck": 2,
+      "pickup": 1
+    },
+    "train/Final Train Dataset/Numan_(486).xml": {
+      "rickshaw": 2,
+      "three wheelers (CNG)": 2,
+      "van": 1,
+      "car": 1
+    },
+    "train/Final Train Dataset/Dipto_789.xml": {
+      "car": 1,
+      "rickshaw": 2,
+      "three wheelers (CNG)": 1,
+      "suv": 2
+    },
+    "train/Final Train Dataset/Navid_619.xml": {
+      "car": 2,
+      "suv": 1,
+      "three wheelers (CNG)": 1,
+      "wheelbarrow": 3,
+      "rickshaw": 4
+    },
+    "train/Final Train Dataset/Dipto_700.xml": {
+      "car": 1,
+      "motorbike": 1
+    },
+    "train/Final Train Dataset/Dipto_501.xml": {
+      "bus": 3
+    },
+    "train/Final Train Dataset/Navid_720.xml": {
+      "motorbike": 1,
+      "bus": 1,
+      "rickshaw": 1
+    },
+    "train/Final Train Dataset/Navid_470.xml": {
+      "suv": 3,
+      "car": 4,
+      "minivan": 1,
+      "truck": 1
+    },
+    "train/Final Train Dataset/Navid_565.xml": {
+      "motorbike": 2,
+      "three wheelers (CNG)": 1
+    },
+    "train/Final Train Dataset/Numan_(276).xml": {
+      "truck": 3,
+      "bus": 3
+    }
+  }
+}

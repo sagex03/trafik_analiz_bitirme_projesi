@@ -1,0 +1,10 @@
+{
+  "video_sha256": "100a49369dd642c5c460eda0354ab2ca85c0975de104322f69f76e29c7eefe90",
+  "frames": 251,
+  "device": "NVIDIA GeForce RTX 2050",
+  "earlier_prediction": "runs/analyses/traffic_video3/20261225_143426_162309_yolo26s_2fbc271d807b_f18893aa.json",
+  "historical_wrong_way_alarms": 2,
+  "current_wrong_way_alarms": 0,
+  "current_mode": "unconfigured",
+  "scope": "No-direction-reference behavior, not wrong-way recall"
+}

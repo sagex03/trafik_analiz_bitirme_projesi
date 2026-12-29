@@ -1,0 +1,187 @@
+{
+  "dataset": "MIO-TCD Localization; official labeled train images, fixed project holdout",
+  "official_test_split_used": false,
+  "source_annotation_rows": 351549,
+  "official_train_images_with_labels": 110000,
+  "holdout_images": 22000,
+  "calibration_pool_images": 88000,
+  "split_seed": 20261216,
+  "holdout_fraction": 0.2,
+  "device": "NVIDIA GeForce RTX 2050",
+  "target_classes": [
+    "car",
+    "bus",
+    "person",
+    "motorcycle",
+    "truck"
+  ],
+  "label_mapping": {
+    "car": "car",
+    "bus": "bus",
+    "person": "pedestrian",
+    "motorcycle": "motorcycle",
+    "truck": [
+      "articulated_truck",
+      "pickup_truck",
+      "single_unit_truck",
+      "work_van"
+    ]
+  },
+  "excluded_native_classes_from_target_ground_truth": [
+    "bicycle",
+    "motorized_vehicle",
+    "non-motorized_vehicle"
+  ],
+  "motorized_vehicle_ignore_semantics": "For car, bus, and truck only, predictions overlapping an unclassified MIO motorized_vehicle box at IoU >= 0.50 are ignored, following the official small-object convention. Motorcycle and person predictions are not ignored by this rule.",
+  "method": "Greedy class-wise IoU=0.50; AP uses 101-point interpolation; P/R/F1 use confidence=0.25.",
+  "limitations": [
+    "The official MIO-TCD test split is not used; the fixed project holdout is drawn from official labeled train images.",
+    "The holdout is image-disjoint but source camera/video grouping is not provided in the public annotation CSV.",
+    "The dataset's motorcycle boxes are used as published; whether every rider is included by the native annotation convention must be visually audited.",
+    "This external dataset measures traffic-camera object detection, not tracking or risk-event accuracy."
+  ],
+  "results": [
+    {
+      "model": "YOLO26s",
+      "weights": "yolo26s.pt",
+      "images": 22000,
+      "predictions": 1687613,
+      "map50": 0.33274208994189997,
+      "iou_threshold": 0.5,
+      "confidence_threshold_for_prf": 0.25,
+      "ignored_predictions_over_motorized_vehicle_at_ap_confidence": 6128,
+      "per_class": {
+        "car": {
+          "ground_truth": 46614,
+          "tp": 21923,
+          "fp": 8571,
+          "fn": 24691,
+          "ignored_predictions_over_motorized_vehicle": 1065,
+          "precision_at_025": 0.7189283137666426,
+          "recall_at_025": 0.4703093491225812,
+          "f1_at_025": 0.5686310110494371,
+          "ap50": 0.5524900278471917
+        },
+        "bus": {
+          "ground_truth": 2119,
+          "tp": 1138,
+          "fp": 1173,
+          "fn": 981,
+          "ignored_predictions_over_motorized_vehicle": 13,
+          "precision_at_025": 0.4924275205538728,
+          "recall_at_025": 0.53704577630958,
+          "f1_at_025": 0.5137697516930022,
+          "ap50": 0.5106388798611614
+        },
+        "person": {
+          "ground_truth": 1399,
+          "tp": 398,
+          "fp": 897,
+          "fn": 1001,
+          "ignored_predictions_over_motorized_vehicle": 0,
+          "precision_at_025": 0.3073359073359073,
+          "recall_at_025": 0.28448892065761255,
+          "f1_at_025": 0.29547141796585,
+          "ap50": 0.184987159811876
+        },
+        "motorcycle": {
+          "ground_truth": 375,
+          "tp": 50,
+          "fp": 92,
+          "fn": 325,
+          "ignored_predictions_over_motorized_vehicle": 0,
+          "precision_at_025": 0.352112676056338,
+          "recall_at_025": 0.13333333333333333,
+          "f1_at_025": 0.19342359767891684,
+          "ap50": 0.125693359107141
+        },
+        "truck": {
+          "ground_truth": 13429,
+          "tp": 4738,
+          "fp": 7865,
+          "fn": 8691,
+          "ignored_predictions_over_motorized_vehicle": 336,
+          "precision_at_025": 0.37594223597556137,
+          "recall_at_025": 0.35281852706828504,
+          "f1_at_025": 0.3640135218192993,
+          "ap50": 0.28990102308212967
+        }
+      },
+      "inference_seconds": 308.74,
+      "inference_images_per_second": 71.257,
+      "imgsz": 640
+    },
+    {
+      "model": "RT-DETR-L",
+      "weights": "rtdetr-l.pt",
+      "images": 22000,
+      "predictions": 4536322,
+      "map50": 0.4933556470097688,
+      "iou_threshold": 0.5,
+      "confidence_threshold_for_prf": 0.25,
+      "ignored_predictions_over_motorized_vehicle_at_ap_confidence": 24058,
+      "per_class": {
+        "car": {
+          "ground_truth": 46614,
+          "tp": 40178,
+          "fp": 80734,
+          "fn": 6436,
+          "ignored_predictions_over_motorized_vehicle": 3434,
+          "precision_at_025": 0.3322912531427815,
+          "recall_at_025": 0.8619298923070322,
+          "f1_at_025": 0.4796628583025918,
+          "ap50": 0.7089881103929292
+        },
+        "bus": {
+          "ground_truth": 2119,
+          "tp": 1708,
+          "fp": 3656,
+          "fn": 411,
+          "ignored_predictions_over_motorized_vehicle": 70,
+          "precision_at_025": 0.31841909023117076,
+          "recall_at_025": 0.8060405851816895,
+          "f1_at_025": 0.4565014031805426,
+          "ap50": 0.7287902761507372
+        },
+        "person": {
+          "ground_truth": 1399,
+          "tp": 911,
+          "fp": 6226,
+          "fn": 488,
+          "ignored_predictions_over_motorized_vehicle": 0,
+          "precision_at_025": 0.1276446686282752,
+          "recall_at_025": 0.6511794138670479,
+          "f1_at_025": 0.21344892221180883,
+          "ap50": 0.29164568825424175
+        },
+        "motorcycle": {
+          "ground_truth": 375,
+          "tp": 169,
+          "fp": 690,
+          "fn": 206,
+          "ignored_predictions_over_motorized_vehicle": 0,
+          "precision_at_025": 0.19674039580908032,
+          "recall_at_025": 0.45066666666666666,
+          "f1_at_025": 0.2739059967585089,
+          "ap50": 0.30537242348133126
+        },
+        "truck": {
+          "ground_truth": 13429,
+          "tp": 7170,
+          "fp": 14971,
+          "fn": 6259,
+          "ignored_predictions_over_motorized_vehicle": 763,
+          "precision_at_025": 0.32383361185131654,
+          "recall_at_025": 0.5339191302405243,
+          "f1_at_025": 0.4031487208321619,
+          "ap50": 0.4319817367696048
+        }
+      },
+      "inference_seconds": 845.93,
+      "inference_images_per_second": 26.007,
+      "imgsz": 640
+    }
+  ],
+  "inference_imgsz": 640,
+  "model_selection": "both"
+}

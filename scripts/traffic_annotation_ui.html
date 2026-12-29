@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trafik karelerini etiketle</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#20242a;background:#f4f6f8}body{margin:0}header{background:#142337;color:#fff;padding:14px 22px}h1{font-size:21px;margin:0 0 4px}main{max-width:1450px;margin:auto;padding:16px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}.card{background:#fff;border:1px solid #d9dfe6;border-radius:9px;padding:12px;margin:10px 0}button,select,input{font:inherit;padding:8px 11px;border:1px solid #aeb9c6;border-radius:6px;background:#fff}button{cursor:pointer}button.primary{background:#1463a5;color:#fff;border-color:#1463a5}button.danger{color:#a32828}.hint{color:#4b5664;font-size:14px}.status{font-weight:650}.good{color:#16723d}.warn{color:#925c00}.bad{color:#a32828}.canvasbox{overflow:auto;max-height:68vh;background:#252a30;border-radius:8px;text-align:center}.canvasbox canvas{display:block;margin:auto;max-width:none;touch-action:none}.boxlist{display:flex;flex-wrap:wrap;gap:6px}.tag{padding:5px 8px;border-radius:5px;background:#eef2f6;font-size:13px}.tag button{padding:1px 5px;margin-left:5px}.progress{height:8px;background:#e2e7ec;border-radius:9px;overflow:hidden}.progress div{height:100%;background:#17975b;width:0}label{display:flex;align-items:center;gap:6px}
+</style>
+</head>
+<body>
+<header><h1>Trafik karelerini etiketle</h1><div>Her karede görünen otomobil, otobüs, kişi, motosiklet ve kamyonları kutula.</div></header>
+<main>
+<div class="card">
+ <div class="row"><button id="prev">← Önceki kare</button><strong id="frameTitle">Yükleniyor…</strong><button id="next">Sonraki kare →</button><label>Yakınlaştır <input id="zoom" type="range" min="0.6" max="3" step="0.1" value="1"></label><label>Etiketleyen <input id="reviewer" placeholder="Adınız" maxlength="100"></label></div>
+ <div class="progress"><div id="progressBar"></div></div><p id="progressText" class="hint"></p>
+</div>
+<div class="card">
+ <div class="row"><label>Sınıf <select id="classSelect"></select></label><button id="undo">Son kutuyu geri al</button><button id="delete" class="danger">Seçili kutuyu sil</button><button id="save" class="primary">Kaydet</button></div>
+ <div class="canvasbox"><canvas id="canvas"></canvas></div>
+ <p class="hint">Fareyle kutunun sol üstünden sağ altına sürükleyin. Sınıfı her çizimden önce seçin. Uzak nesneler için yakınlaştırma çubuğunu kullanın. Motosiklet ve üzerindeki sürücü/yolcu tek bir <b>motosiklet</b> kutusudur.</p>
+</div>
+<div class="card"><strong>Bu karedeki kutular</strong><div class="boxlist" id="boxList"></div></div>
+<div class="card"><label><input id="complete" type="checkbox"> Bu kareyi baştan sona kontrol ettim; hedef sınıflardan görünen hiçbir nesne eksik değil.</label><p class="hint">Bu kutuyu yalnızca karedeki tüm hedef nesneleri tek tek kontrol edip etiketlediğinizde işaretleyin. Model önerilerindeki kaçırmaları da ekleyin. Belirsiz sınıfı zorla tahmin etmeyin.</p><span id="globalState" class="status warn"></span></div>
+</main>
+<script>
+const colors=['#36a852','#ff9b24','#36a6e8','#ba66dd','#ea684f'];
+let frames=[],classes=[],index=0,boxes=[],selected=-1,image=new Image(),drag=null,dirty=false;
+const canvas=document.getElementById('canvas'),ctx=canvas.getContext('2d');
+const $=id=>document.getElementById(id);
+async function api(url,options){const r=await fetch(url,options);const d=await r.json();if(!r.ok||d.ok===false)throw new Error(d.error||`İstek başarısız (${r.status})`);return d;}
+function draw(){if(!image.complete||!image.naturalWidth)return;canvas.width=image.naturalWidth;canvas.height=image.naturalHeight;canvas.dataset.imageLoaded='true';const z=Number($('zoom').value);canvas.style.width=Math.round(image.naturalWidth*z)+'px';canvas.style.height=Math.round(image.naturalHeight*z)+'px';ctx.drawImage(image,0,0);boxes.forEach((b,i)=>{const x=(b.cx-b.w/2)*canvas.width,y=(b.cy-b.h/2)*canvas.height,w=b.w*canvas.width,h=b.h*canvas.height;ctx.strokeStyle=colors[b.class_id];ctx.lineWidth=Math.max(3,canvas.width/500);ctx.strokeRect(x,y,w,h);ctx.fillStyle=colors[b.class_id];ctx.font=`bold ${Math.max(17,canvas.width/75)}px sans-serif`;ctx.fillText(`${classes[b.class_id]} #${i+1}`,x,Math.max(18,y-4));if(i===selected){ctx.strokeStyle='#fff';ctx.lineWidth=Math.max(2,canvas.width/900);ctx.setLineDash([9,6]);ctx.strokeRect(x,y,w,h);ctx.setLineDash([]);}});if(drag){ctx.strokeStyle='#fff';ctx.lineWidth=3;ctx.setLineDash([8,6]);ctx.strokeRect(drag.x,drag.y,drag.x2-drag.x,drag.y2-drag.y);ctx.setLineDash([]);}renderList();}
+function renderList(){const root=$('boxList');root.replaceChildren();boxes.forEach((b,i)=>{const t=document.createElement('span');t.className='tag';t.style.borderLeft=`5px solid ${colors[b.class_id]}`;t.innerHTML=`${i+1}. ${classes[b.class_id]} <button aria-label="Kutuyu seç">Seç</button>`;t.querySelector('button').onclick=()=>{selected=i;draw();};root.append(t);});if(!boxes.length)root.textContent='Henüz kutu çizilmedi.';}
+function showFrame(){const f=frames[index];boxes=structuredClone(f.boxes);selected=-1;dirty=false;canvas.dataset.imageLoaded='false';$('frameTitle').textContent=`Kare ${index+1}/${frames.length} · ${f.seconds.toFixed(1)} sn`;$('complete').checked=!!f.fully_annotated;image=new Image();image.onload=draw;image.src='/images/'+encodeURIComponent(f.image);draw();updateProgress();}
+function updateProgress(){const done=frames.filter(f=>f.fully_annotated).length;$('progressBar').style.width=(done/frames.length*100)+'%';$('progressText').textContent=`Kare kontrolü: ${done}/${frames.length}. Bu beyan kutuların doğruluğunu otomatik doğrulamaz.`;$('globalState').textContent=$('globalState').dataset.complete==='true'?'Tüm kareler tamamlandı; beş sınıf kapsamı doğrulandı.':'Ortak mAP henüz kilitli: kareler eksiksiz gözden geçirilmedi.';$('globalState').className='status '+($('globalState').dataset.complete==='true'?'good':'warn');}
+function pointer(e){const r=canvas.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width*canvas.width,y:(e.clientY-r.top)/r.height*canvas.height};}
+canvas.onpointerdown=e=>{e.preventDefault();canvas.setPointerCapture(e.pointerId);const p=pointer(e);drag={...p,x2:p.x,y2:p.y};draw();};
+canvas.onpointermove=e=>{if(!drag)return;const p=pointer(e);drag.x2=p.x;drag.y2=p.y;draw();};
+canvas.onpointerup=()=>{if(!drag)return;let{x,y,x2,y2}=drag;drag=null;if(Math.abs(x2-x)<4||Math.abs(y2-y)<4){draw();return;}const left=Math.min(x,x2),top=Math.min(y,y2),right=Math.max(x,x2),bottom=Math.max(y,y2);boxes.push({class_id:Number($('classSelect').value),cx:(left+right)/2/canvas.width,cy:(top+bottom)/2/canvas.height,w:(right-left)/canvas.width,h:(bottom-top)/canvas.height});selected=boxes.length-1;dirty=true;draw();};canvas.onpointercancel=()=>{drag=null;draw();};
+function moveFrame(next){if(next<0||next>=frames.length)return;if(dirty&&!confirm('Kaydedilmemiş değişiklikler var. Kareyi değiştirmek istiyor musunuz?'))return;index=next;showFrame();}
+$('zoom').oninput=draw;$('prev').onclick=()=>moveFrame(index-1);$('next').onclick=()=>moveFrame(index+1);$('complete').onchange=()=>{dirty=true;};$('reviewer').oninput=()=>{dirty=true;};$('undo').onclick=()=>{if(boxes.length){boxes.pop();selected=-1;dirty=true;draw();}};$('delete').onclick=()=>{if(selected>=0){boxes.splice(selected,1);selected=-1;dirty=true;draw();}};
+$('save').onclick=async()=>{try{const result=await api('/api/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({image:frames[index].image,boxes,fully_annotated:$('complete').checked,reviewer:$('reviewer').value})});frames=result.state.frames;dirty=false;$('globalState').dataset.complete=String(result.state.labels_complete);showFrame();$('globalState').textContent=result.state.labels_complete?'Tüm kareler ve sınıf kapsamı tamamlandı.':'Kaydedildi. Beş sınıf mAP için tüm karelerin tek tek tamamlanması gerekir.';$('globalState').className='status '+(result.state.labels_complete?'good':'warn');}catch(e){alert('Kaydedilemedi: '+e.message);}};
+(async()=>{try{const s=await api('/api/state');frames=s.frames;classes=s.classes;$('reviewer').value=s.reviewer||'';classes.forEach((name,i)=>{const o=document.createElement('option');o.value=i;o.textContent=name;$('classSelect').append(o);});$('globalState').dataset.complete=String(s.labels_complete);showFrame();}catch(e){$('frameTitle').textContent='Yükleme hatası: '+e.message;}})();
+</script>
+</body>
+</html>

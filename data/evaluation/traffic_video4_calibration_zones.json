@@ -1,0 +1,18 @@
+{
+  "video": "data/raw/traffic_video4.mp4",
+  "note": "İki arter yönünü ayırmak için görsel olarak seçilmiş yaklaşık dörtgenlerdir. Yol genişliği/uzunluğu ölçülmüş değildir; yalnızca yöntem tanılama kıyası içindir.",
+  "zones": [
+    {
+      "name": "Sol yön",
+      "points_xy": [[350, 490], [830, 490], [850, 1010], [0, 1010]],
+      "width_m_approx": 14.0,
+      "length_m_approx": 50.0
+    },
+    {
+      "name": "Sağ yön",
+      "points_xy": [[850, 490], [1210, 490], [1919, 1010], [880, 1010]],
+      "width_m_approx": 12.0,
+      "length_m_approx": 50.0
+    }
+  ]
+}

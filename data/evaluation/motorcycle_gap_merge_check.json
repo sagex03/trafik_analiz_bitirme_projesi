@@ -1,0 +1,83 @@
+{
+  "scope": "Same-detection replay; selected approximate motorcycle GT; not independent/full-video accuracy",
+  "synthetic_identity_cases_passed": true,
+  "sequences": [
+    {
+      "sequence": "traffic_video3_tracking",
+      "frames": 251,
+      "other_classes_identical": true,
+      "before": {
+        "sinif": null,
+        "yer_gercegi_tespit": 9,
+        "takip_tahmini": 10,
+        "IDTP": 8,
+        "IDFP": 2,
+        "IDFN": 1,
+        "IDF1": 0.8421,
+        "HOTA": 0.6173
+      },
+      "after": {
+        "sinif": null,
+        "yer_gercegi_tespit": 9,
+        "takip_tahmini": 9,
+        "IDTP": 9,
+        "IDFP": 0,
+        "IDFN": 0,
+        "IDF1": 1.0,
+        "HOTA": 0.7465
+      },
+      "duplicate_motorcycle_risk_pair_removed": true
+    },
+    {
+      "sequence": "traffic_video4_tracking",
+      "frames": 938,
+      "other_classes_identical": true,
+      "before": {
+        "sinif": null,
+        "yer_gercegi_tespit": 8,
+        "takip_tahmini": 7,
+        "IDTP": 5,
+        "IDFP": 2,
+        "IDFN": 3,
+        "IDF1": 0.6667,
+        "HOTA": 0.443
+      },
+      "after": {
+        "sinif": null,
+        "yer_gercegi_tespit": 8,
+        "takip_tahmini": 7,
+        "IDTP": 5,
+        "IDFP": 2,
+        "IDFN": 3,
+        "IDF1": 0.6667,
+        "HOTA": 0.443
+      }
+    },
+    {
+      "sequence": "mot17_tracking/MOT17-02-FRCNN",
+      "frames": 600,
+      "other_classes_identical": true
+    },
+    {
+      "sequence": "mot17_tracking/MOT17-04-FRCNN",
+      "frames": 1050,
+      "other_classes_identical": true
+    }
+  ],
+  "gpu_render": {
+    "scope": "Real GPU rendering integration; not full-video ground-truth accuracy",
+    "frames": 251,
+    "device": "NVIDIA GeForce RTX 2050",
+    "end_to_end_fps": 45.66774932018519,
+    "motorcycle_ids": [
+      "21"
+    ],
+    "processing_version": "gap-fragments-v1-typed-risk-v1-resolution-v1",
+    "provenance_flags_verified": true,
+    "typed_candidate_counts": {
+      "approach": 34,
+      "sudden_stop": 1,
+      "wrong_way": 2
+    }
+  }
+}

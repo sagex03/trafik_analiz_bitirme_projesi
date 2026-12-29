@@ -1,0 +1,117 @@
+{
+  "dataset": "MIO-TCD Localization; official labeled train images, fixed project holdout",
+  "official_test_split_used": false,
+  "source_annotation_rows": 351549,
+  "official_train_images_with_labels": 110000,
+  "holdout_images": 22000,
+  "calibration_pool_images": 88000,
+  "split_seed": 20261216,
+  "holdout_fraction": 0.2,
+  "inference_imgsz": 1280,
+  "model_selection": "yolo26s",
+  "device": "NVIDIA GeForce RTX 2050",
+  "target_classes": [
+    "car",
+    "bus",
+    "person",
+    "motorcycle",
+    "truck"
+  ],
+  "label_mapping": {
+    "car": "car",
+    "bus": "bus",
+    "person": "pedestrian",
+    "motorcycle": "motorcycle",
+    "truck": [
+      "articulated_truck",
+      "pickup_truck",
+      "single_unit_truck",
+      "work_van"
+    ]
+  },
+  "excluded_native_classes_from_target_ground_truth": [
+    "bicycle",
+    "motorized_vehicle",
+    "non-motorized_vehicle"
+  ],
+  "motorized_vehicle_ignore_semantics": "For car, bus, and truck only, predictions overlapping an unclassified MIO motorized_vehicle box at IoU >= 0.50 are ignored, following the official small-object convention. Motorcycle and person predictions are not ignored by this rule.",
+  "method": "Greedy class-wise IoU=0.50; AP uses 101-point interpolation; P/R/F1 use confidence=0.25.",
+  "limitations": [
+    "The official MIO-TCD test split is not used; the fixed project holdout is drawn from official labeled train images.",
+    "The holdout is image-disjoint but source camera/video grouping is not provided in the public annotation CSV.",
+    "The dataset's motorcycle boxes are used as published; whether every rider is included by the native annotation convention must be visually audited.",
+    "This external dataset measures traffic-camera object detection, not tracking or risk-event accuracy."
+  ],
+  "results": [
+    {
+      "model": "YOLO26s",
+      "weights": "yolo26s.pt",
+      "imgsz": 1280,
+      "images": 22000,
+      "predictions": 2626506,
+      "map50": 0.13430116565460215,
+      "iou_threshold": 0.5,
+      "confidence_threshold_for_prf": 0.25,
+      "ignored_predictions_over_motorized_vehicle_at_ap_confidence": 6172,
+      "per_class": {
+        "car": {
+          "ground_truth": 46614,
+          "tp": 9460,
+          "fp": 4299,
+          "fn": 37154,
+          "ignored_predictions_over_motorized_vehicle": 338,
+          "precision_at_025": 0.6875499672941348,
+          "recall_at_025": 0.2029433217488308,
+          "f1_at_025": 0.3133851224885296,
+          "ap50": 0.2822701944787983
+        },
+        "bus": {
+          "ground_truth": 2119,
+          "tp": 335,
+          "fp": 1056,
+          "fn": 1784,
+          "ignored_predictions_over_motorized_vehicle": 6,
+          "precision_at_025": 0.24083393242271747,
+          "recall_at_025": 0.15809344030202926,
+          "f1_at_025": 0.19088319088319086,
+          "ap50": 0.10815906801885693
+        },
+        "person": {
+          "ground_truth": 1399,
+          "tp": 190,
+          "fp": 415,
+          "fn": 1209,
+          "ignored_predictions_over_motorized_vehicle": 0,
+          "precision_at_025": 0.3140495867768595,
+          "recall_at_025": 0.13581129378127232,
+          "f1_at_025": 0.18962075848303392,
+          "ap50": 0.10514817963045797
+        },
+        "motorcycle": {
+          "ground_truth": 375,
+          "tp": 9,
+          "fp": 13,
+          "fn": 366,
+          "ignored_predictions_over_motorized_vehicle": 0,
+          "precision_at_025": 0.4090909090909091,
+          "recall_at_025": 0.024,
+          "f1_at_025": 0.04534005037783376,
+          "ap50": 0.027980874672518412
+        },
+        "truck": {
+          "ground_truth": 13429,
+          "tp": 2519,
+          "fp": 6067,
+          "fn": 10910,
+          "ignored_predictions_over_motorized_vehicle": 156,
+          "precision_at_025": 0.29338457954810154,
+          "recall_at_025": 0.18757911981532505,
+          "f1_at_025": 0.2288439700204406,
+          "ap50": 0.14794751147237914
+        }
+      },
+      "inference_seconds": 945.64,
+      "inference_images_per_second": 23.265
+    }
+  ]
+}

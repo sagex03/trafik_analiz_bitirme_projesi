@@ -1,0 +1,93 @@
+{
+  "video": "traffic_video3.mp4",
+  "line_xy": [
+    [
+      180,
+      440
+    ],
+    [
+      1080,
+      500
+    ]
+  ],
+  "device_for_prediction_run": "NVIDIA GeForce RTX 2050",
+  "manual_review": {
+    "method": "Kaynak video, tespit kutuları kapalıyken 0,5 saniyelik örneklerle tarandı; aday geçişlerin komşu kareleri elle incelendi.",
+    "events": [
+      {
+        "class_name": "car",
+        "frame_interval_inclusive": [
+          23,
+          25
+        ],
+        "direction": "Artı taraf → eksi taraf",
+        "source_note": "Gümüş sedan; kaynak video kareleri 23–25 elle incelendi."
+      },
+      {
+        "class_name": "car",
+        "frame_interval_inclusive": [
+          196,
+          198
+        ],
+        "direction": "Artı taraf → eksi taraf",
+        "source_note": "Koyu renkli minivan; kaynak video kareleri 196–198 elle incelendi."
+      }
+    ],
+    "limitations": [
+      "Tek, kısa klip ve tek çizgi; genellenebilir geçiş doğruluğu değildir.",
+      "Görsel tarama bağımsız/blind bir benchmark anotasyonu değildir.",
+      "Araç geçişi eşlemesi kimlik etiketi üretmez; mAP, IDF1 veya HOTA ölçümü değildir."
+    ]
+  },
+  "prediction_crossings": [
+    {
+      "frame_index": 24,
+      "class_name": "car",
+      "direction": "Artı taraf → eksi taraf"
+    },
+    {
+      "frame_index": 197,
+      "class_name": "car",
+      "direction": "Artı taraf → eksi taraf"
+    }
+  ],
+  "matched_manual_events": 2,
+  "manual_event_count": 2,
+  "unmatched_manual_events": 0,
+  "unmatched_prediction_crossings": 0,
+  "event_matches": [
+    {
+      "manual_event": {
+        "class_name": "car",
+        "frame_interval_inclusive": [
+          23,
+          25
+        ],
+        "direction": "Artı taraf → eksi taraf",
+        "source_note": "Gümüş sedan; kaynak video kareleri 23–25 elle incelendi."
+      },
+      "matched_prediction": {
+        "frame_index": 24,
+        "class_name": "car",
+        "direction": "Artı taraf → eksi taraf"
+      }
+    },
+    {
+      "manual_event": {
+        "class_name": "car",
+        "frame_interval_inclusive": [
+          196,
+          198
+        ],
+        "direction": "Artı taraf → eksi taraf",
+        "source_note": "Koyu renkli minivan; kaynak video kareleri 196–198 elle incelendi."
+      },
+      "matched_prediction": {
+        "frame_index": 197,
+        "class_name": "car",
+        "direction": "Artı taraf → eksi taraf"
+      }
+    }
+  ],
+  "note": "Bu denetimde modelin bu çizgideki geçişleri elle gözlenen iki olayla uyuştu; kapsam küçük ve görsel inceleme sınırlıdır."
+}

@@ -1,0 +1,320 @@
+{
+  "metric": "TrackEval referansındaki IDF1 eşleştirme; global-alignment HOTA, IoU=0.05..0.95",
+  "scope": "İki seçilmiş gerçek trafik videosunda yalnız motosiklet sınıfı, 9 ve 8 etiketli kare; temsil edici genel benchmark değildir.",
+  "inference_device": "NVIDIA GeForce RTX 2050",
+  "full_video_pipeline_fps": {
+    "traffic_video3_tracking": {
+      "frames": 251,
+      "YOLO26s": 20.79,
+      "RT-DETR-L": 4.87
+    },
+    "traffic_video4_tracking": {
+      "frames": 938,
+      "YOLO26s": 16.05,
+      "RT-DETR-L": 4.62
+    }
+  },
+  "idf1_by_scene": {
+    "traffic_video3_tracking": {
+      "YOLO26s": {
+        "sinif": null,
+        "yer_gercegi_tespit": 9,
+        "takip_tahmini": 9,
+        "IDTP": 9,
+        "IDFP": 0,
+        "IDFN": 0,
+        "IDF1": 1.0
+      },
+      "RT-DETR-L": {
+        "sinif": null,
+        "yer_gercegi_tespit": 9,
+        "takip_tahmini": 17,
+        "IDTP": 6,
+        "IDFP": 11,
+        "IDFN": 3,
+        "IDF1": 0.4615
+      }
+    },
+    "traffic_video4_tracking": {
+      "YOLO26s": {
+        "sinif": null,
+        "yer_gercegi_tespit": 8,
+        "takip_tahmini": 8,
+        "IDTP": 7,
+        "IDFP": 1,
+        "IDFN": 1,
+        "IDF1": 0.875
+      },
+      "RT-DETR-L": {
+        "sinif": null,
+        "yer_gercegi_tespit": 8,
+        "takip_tahmini": 21,
+        "IDTP": 7,
+        "IDFP": 14,
+        "IDFN": 1,
+        "IDF1": 0.4828
+      }
+    }
+  },
+  "hota_by_scene": {
+    "traffic_video3_tracking": {
+      "YOLO26s": 0.7573,
+      "RT-DETR-L": 0.3179
+    },
+    "traffic_video4_tracking": {
+      "YOLO26s": 0.6032,
+      "RT-DETR-L": 0.3941
+    }
+  },
+  "rtdetr_confidence_sweep": {
+    "thresholds": [
+      0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.6,
+      0.7
+    ],
+    "selected_on": "traffic_video3_tracking",
+    "best_threshold_by_IDF1": 0.2,
+    "best_calibration_IDF1": 0.48,
+    "applied_to_second_scene_IDF1": 0.4828,
+    "default_deployment_changed": false,
+    "reason": "Kayıtlı karelerde resmî TrackEval IDF1 eşleştirme kuralına göre yeniden hesaplandı. Tek motosiklet izinden seçilen eşik ikinci sahnede genellenmedi; dağıtım varsayılanı değiştirilmedi.",
+    "rows": [
+      {
+        "threshold": 0,
+        "traffic_video3_tracking": {
+          "IDF1": 0.4615,
+          "predictions": 17,
+          "IDTP": 6,
+          "IDFP": 11,
+          "IDFN": 3
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.4828,
+          "predictions": 21,
+          "IDTP": 7,
+          "IDFP": 14,
+          "IDFN": 1
+        }
+      },
+      {
+        "threshold": 0.05,
+        "traffic_video3_tracking": {
+          "IDF1": 0.4615,
+          "predictions": 17,
+          "IDTP": 6,
+          "IDFP": 11,
+          "IDFN": 3
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.4828,
+          "predictions": 21,
+          "IDTP": 7,
+          "IDFP": 14,
+          "IDFN": 1
+        }
+      },
+      {
+        "threshold": 0.1,
+        "traffic_video3_tracking": {
+          "IDF1": 0.4615,
+          "predictions": 17,
+          "IDTP": 6,
+          "IDFP": 11,
+          "IDFN": 3
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.4828,
+          "predictions": 21,
+          "IDTP": 7,
+          "IDFP": 14,
+          "IDFN": 1
+        }
+      },
+      {
+        "threshold": 0.15,
+        "traffic_video3_tracking": {
+          "IDF1": 0.4615,
+          "predictions": 17,
+          "IDTP": 6,
+          "IDFP": 11,
+          "IDFN": 3
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.4828,
+          "predictions": 21,
+          "IDTP": 7,
+          "IDFP": 14,
+          "IDFN": 1
+        }
+      },
+      {
+        "threshold": 0.2,
+        "traffic_video3_tracking": {
+          "IDF1": 0.48,
+          "predictions": 16,
+          "IDTP": 6,
+          "IDFP": 10,
+          "IDFN": 3
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.4828,
+          "predictions": 21,
+          "IDTP": 7,
+          "IDFP": 14,
+          "IDFN": 1
+        }
+      },
+      {
+        "threshold": 0.25,
+        "traffic_video3_tracking": {
+          "IDF1": 0.4167,
+          "predictions": 15,
+          "IDTP": 5,
+          "IDFP": 10,
+          "IDFN": 4
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.4828,
+          "predictions": 21,
+          "IDTP": 7,
+          "IDFP": 14,
+          "IDFN": 1
+        }
+      },
+      {
+        "threshold": 0.3,
+        "traffic_video3_tracking": {
+          "IDF1": 0.25,
+          "predictions": 7,
+          "IDTP": 2,
+          "IDFP": 5,
+          "IDFN": 7
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.4828,
+          "predictions": 21,
+          "IDTP": 7,
+          "IDFP": 14,
+          "IDFN": 1
+        }
+      },
+      {
+        "threshold": 0.35,
+        "traffic_video3_tracking": {
+          "IDF1": 0.1667,
+          "predictions": 3,
+          "IDTP": 1,
+          "IDFP": 2,
+          "IDFN": 8
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.5185,
+          "predictions": 19,
+          "IDTP": 7,
+          "IDFP": 12,
+          "IDFN": 1
+        }
+      },
+      {
+        "threshold": 0.4,
+        "traffic_video3_tracking": {
+          "IDF1": 0.1818,
+          "predictions": 2,
+          "IDTP": 1,
+          "IDFP": 1,
+          "IDFN": 8
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.5833,
+          "predictions": 16,
+          "IDTP": 7,
+          "IDFP": 9,
+          "IDFN": 1
+        }
+      },
+      {
+        "threshold": 0.45,
+        "traffic_video3_tracking": {
+          "IDF1": 0.0,
+          "predictions": 0,
+          "IDTP": 0,
+          "IDFP": 0,
+          "IDFN": 9
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.5714,
+          "predictions": 13,
+          "IDTP": 6,
+          "IDFP": 7,
+          "IDFN": 2
+        }
+      },
+      {
+        "threshold": 0.5,
+        "traffic_video3_tracking": {
+          "IDF1": 0.0,
+          "predictions": 0,
+          "IDTP": 0,
+          "IDFP": 0,
+          "IDFN": 9
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.6667,
+          "predictions": 10,
+          "IDTP": 6,
+          "IDFP": 4,
+          "IDFN": 2
+        }
+      },
+      {
+        "threshold": 0.6,
+        "traffic_video3_tracking": {
+          "IDF1": 0.0,
+          "predictions": 0,
+          "IDTP": 0,
+          "IDFP": 0,
+          "IDFN": 9
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.6667,
+          "predictions": 7,
+          "IDTP": 5,
+          "IDFP": 2,
+          "IDFN": 3
+        }
+      },
+      {
+        "threshold": 0.7,
+        "traffic_video3_tracking": {
+          "IDF1": 0.0,
+          "predictions": 0,
+          "IDTP": 0,
+          "IDFP": 0,
+          "IDFN": 9
+        },
+        "traffic_video4_tracking": {
+          "IDF1": 0.3333,
+          "predictions": 4,
+          "IDTP": 2,
+          "IDFP": 2,
+          "IDFN": 6
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Selected single-class frames are very small pilots and use approximate manual boxes.",
+    "The two videos are not a statistically representative multi-camera split.",
+    "IDF1/HOTA hesabı TrackEval referans algoritmalarına göre güncellendi; anotasyonlar hâlâ tek izli seçilmiş karelerdir ve bağımsız ikinci anotatör kontrolü yoktur."
+  ]
+}

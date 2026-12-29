@@ -1,0 +1,3488 @@
+{
+  "dataset": "Roundabout-TAU official test split, categories A/C only",
+  "split": "test",
+  "source": "https://huggingface.co/datasets/yl4300/Roundabout-TAU",
+  "model": "yolo26s.pt",
+  "tracker": "ByteTrack app configuration",
+  "risk_score_threshold": 60,
+  "candidate_generation_minimum_score": 5,
+  "video_frame_stride": 5,
+  "temporal_sampling": "one in every five frames; risk speed uses effective FPS (source FPS / stride)",
+  "persistence_filter": "candidate must appear in at least 3 frames within 0.5 seconds",
+  "metric_scope": "clip-level normal-vs-near-collision event-window hit; not object-pair labels",
+  "positive_clips_C": 19,
+  "negative_clips_A": 8,
+  "app_default_metrics": {
+    "threshold": 60,
+    "confusion_matrix": {
+      "TP": 3,
+      "FP": 1,
+      "FN": 16,
+      "TN": 7
+    },
+    "precision": 0.75,
+    "recall": 0.15789473684210525,
+    "f1": 0.2608695652173913
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 5,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 11,
+        "TN": 6
+      },
+      "precision": 0.8,
+      "recall": 0.42105263157894735,
+      "f1": 0.5517241379310345
+    },
+    {
+      "threshold": 10,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 11,
+        "TN": 6
+      },
+      "precision": 0.8,
+      "recall": 0.42105263157894735,
+      "f1": 0.5517241379310345
+    },
+    {
+      "threshold": 15,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 11,
+        "TN": 6
+      },
+      "precision": 0.8,
+      "recall": 0.42105263157894735,
+      "f1": 0.5517241379310345
+    },
+    {
+      "threshold": 20,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 11,
+        "TN": 6
+      },
+      "precision": 0.8,
+      "recall": 0.42105263157894735,
+      "f1": 0.5517241379310345
+    },
+    {
+      "threshold": 25,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 11,
+        "TN": 6
+      },
+      "precision": 0.8,
+      "recall": 0.42105263157894735,
+      "f1": 0.5517241379310345
+    },
+    {
+      "threshold": 30,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 11,
+        "TN": 6
+      },
+      "precision": 0.8,
+      "recall": 0.42105263157894735,
+      "f1": 0.5517241379310345
+    },
+    {
+      "threshold": 35,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 11,
+        "TN": 6
+      },
+      "precision": 0.8,
+      "recall": 0.42105263157894735,
+      "f1": 0.5517241379310345
+    },
+    {
+      "threshold": 40,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 11,
+        "TN": 6
+      },
+      "precision": 0.8,
+      "recall": 0.42105263157894735,
+      "f1": 0.5517241379310345
+    },
+    {
+      "threshold": 45,
+      "confusion_matrix": {
+        "TP": 7,
+        "FP": 2,
+        "FN": 12,
+        "TN": 6
+      },
+      "precision": 0.7777777777777778,
+      "recall": 0.3684210526315789,
+      "f1": 0.5
+    },
+    {
+      "threshold": 50,
+      "confusion_matrix": {
+        "TP": 5,
+        "FP": 1,
+        "FN": 14,
+        "TN": 7
+      },
+      "precision": 0.8333333333333334,
+      "recall": 0.2631578947368421,
+      "f1": 0.39999999999999997
+    },
+    {
+      "threshold": 55,
+      "confusion_matrix": {
+        "TP": 4,
+        "FP": 1,
+        "FN": 15,
+        "TN": 7
+      },
+      "precision": 0.8,
+      "recall": 0.21052631578947367,
+      "f1": 0.3333333333333333
+    },
+    {
+      "threshold": 60,
+      "confusion_matrix": {
+        "TP": 3,
+        "FP": 1,
+        "FN": 16,
+        "TN": 7
+      },
+      "precision": 0.75,
+      "recall": 0.15789473684210525,
+      "f1": 0.2608695652173913
+    },
+    {
+      "threshold": 65,
+      "confusion_matrix": {
+        "TP": 2,
+        "FP": 1,
+        "FN": 17,
+        "TN": 7
+      },
+      "precision": 0.6666666666666666,
+      "recall": 0.10526315789473684,
+      "f1": 0.18181818181818182
+    },
+    {
+      "threshold": 70,
+      "confusion_matrix": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 18,
+        "TN": 8
+      },
+      "precision": 1.0,
+      "recall": 0.05263157894736842,
+      "f1": 0.1
+    },
+    {
+      "threshold": 75,
+      "confusion_matrix": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 18,
+        "TN": 8
+      },
+      "precision": 1.0,
+      "recall": 0.05263157894736842,
+      "f1": 0.1
+    },
+    {
+      "threshold": 80,
+      "confusion_matrix": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 19,
+        "TN": 8
+      },
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 85,
+      "confusion_matrix": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 19,
+        "TN": 8
+      },
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 90,
+      "confusion_matrix": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 19,
+        "TN": 8
+      },
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 95,
+      "confusion_matrix": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 19,
+        "TN": 8
+      },
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "threshold": 100,
+      "confusion_matrix": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 19,
+        "TN": 8
+      },
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "elapsed_seconds": 212.17,
+  "clips": [
+    {
+      "video": "Car-Bike-Rangeline-CarmelDr-10-16-25.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        27,
+        29
+      ],
+      "frames": 301,
+      "fps": 6.000039893882273,
+      "candidate_count_at_minimum_score": 36,
+      "candidate_in_event_window_count_at_minimum_score": 3,
+      "candidates": [
+        {
+          "Video zamanı": "10.2 sn",
+          "Nesneler": "oto #8 + oto #19",
+          "Yaklaşık risk puanı": 67,
+          "En yakınlaşma süresi (sn)": 0.8,
+          "Tahmini aralık / kutu boyu": "9%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 14,
+          "time_seconds": 10.2
+        },
+        {
+          "Video zamanı": "27.2 sn",
+          "Nesneler": "oto #21 + oto #30",
+          "Yaklaşık risk puanı": 63,
+          "En yakınlaşma süresi (sn)": 0.58,
+          "Tahmini aralık / kutu boyu": "22%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 27.2
+        },
+        {
+          "Video zamanı": "24.3 sn",
+          "Nesneler": "oto #30 + oto #39",
+          "Yaklaşık risk puanı": 51,
+          "En yakınlaşma süresi (sn)": 1.4,
+          "Tahmini aralık / kutu boyu": "5%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 24.3
+        },
+        {
+          "Video zamanı": "48.3 sn",
+          "Nesneler": "oto #39 + oto #45",
+          "Yaklaşık risk puanı": 50,
+          "En yakınlaşma süresi (sn)": 0.56,
+          "Tahmini aralık / kutu boyu": "39%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 48.3
+        },
+        {
+          "Video zamanı": "13.7 sn",
+          "Nesneler": "oto #8 + oto #23",
+          "Yaklaşık risk puanı": 49,
+          "En yakınlaşma süresi (sn)": 0.17,
+          "Tahmini aralık / kutu boyu": "48%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 13.7
+        },
+        {
+          "Video zamanı": "45.3 sn",
+          "Nesneler": "oto #21 + oto #42",
+          "Yaklaşık risk puanı": 49,
+          "En yakınlaşma süresi (sn)": 0.4,
+          "Tahmini aralık / kutu boyu": "44%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 26% / 2 kare",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 45.3
+        },
+        {
+          "Video zamanı": "16.3 sn",
+          "Nesneler": "oto #23 + oto #28",
+          "Yaklaşık risk puanı": 48,
+          "En yakınlaşma süresi (sn)": 0.78,
+          "Tahmini aralık / kutu boyu": "35%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 16.3
+        },
+        {
+          "Video zamanı": "26.0 sn",
+          "Nesneler": "oto #36 + oto #39",
+          "Yaklaşık risk puanı": 48,
+          "En yakınlaşma süresi (sn)": 1.34,
+          "Tahmini aralık / kutu boyu": "14%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 26.0
+        },
+        {
+          "Video zamanı": "0.5 sn",
+          "Nesneler": "oto #3 + kamyon #7",
+          "Yaklaşık risk puanı": 47,
+          "En yakınlaşma süresi (sn)": 0.57,
+          "Tahmini aralık / kutu boyu": "42%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 0.5
+        },
+        {
+          "Video zamanı": "2.7 sn",
+          "Nesneler": "kamyon #7 + yaya #11",
+          "Yaklaşık risk puanı": 47,
+          "En yakınlaşma süresi (sn)": 0.15,
+          "Tahmini aralık / kutu boyu": "50%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 2.7
+        },
+        {
+          "Video zamanı": "49.7 sn",
+          "Nesneler": "oto #21 + oto #45",
+          "Yaklaşık risk puanı": 43,
+          "En yakınlaşma süresi (sn)": 1.2,
+          "Tahmini aralık / kutu boyu": "29%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 49.7
+        },
+        {
+          "Video zamanı": "20.0 sn",
+          "Nesneler": "oto #27 + oto #29",
+          "Yaklaşık risk puanı": 42,
+          "En yakınlaşma süresi (sn)": 0.22,
+          "Tahmini aralık / kutu boyu": "55%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 20.0
+        },
+        {
+          "Video zamanı": "32.2 sn",
+          "Nesneler": "oto #36 + oto #43",
+          "Yaklaşık risk puanı": 41,
+          "En yakınlaşma süresi (sn)": 1.76,
+          "Tahmini aralık / kutu boyu": "2%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 23,
+          "time_seconds": 32.2
+        },
+        {
+          "Video zamanı": "27.8 sn",
+          "Nesneler": "oto #34 + oto #41",
+          "Yaklaşık risk puanı": 37,
+          "En yakınlaşma süresi (sn)": 0.33,
+          "Tahmini aralık / kutu boyu": "59%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 14,
+          "time_seconds": 27.8
+        },
+        {
+          "Video zamanı": "50.0 sn",
+          "Nesneler": "oto #57 + oto #63",
+          "Yaklaşık risk puanı": 37,
+          "En yakınlaşma süresi (sn)": 1.85,
+          "Tahmini aralık / kutu boyu": "3%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 50.0
+        },
+        {
+          "Video zamanı": "1.3 sn",
+          "Nesneler": "oto #2 + kamyon #7",
+          "Yaklaşık risk puanı": 35,
+          "En yakınlaşma süresi (sn)": 1.46,
+          "Tahmini aralık / kutu boyu": "33%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 1.3
+        },
+        {
+          "Video zamanı": "7.2 sn",
+          "Nesneler": "oto #8 + oto #14",
+          "Yaklaşık risk puanı": 35,
+          "En yakınlaşma süresi (sn)": 0.43,
+          "Tahmini aralık / kutu boyu": "59%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 16,
+          "time_seconds": 7.2
+        },
+        {
+          "Video zamanı": "23.8 sn",
+          "Nesneler": "oto #30 + oto #36",
+          "Yaklaşık risk puanı": 35,
+          "En yakınlaşma süresi (sn)": 1.71,
+          "Tahmini aralık / kutu boyu": "20%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 23.8
+        },
+        {
+          "Video zamanı": "31.2 sn",
+          "Nesneler": "oto #39 + oto #42",
+          "Yaklaşık risk puanı": 33,
+          "En yakınlaşma süresi (sn)": 1.52,
+          "Tahmini aralık / kutu boyu": "32%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 25% / 2 kare",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 31.2
+        },
+        {
+          "Video zamanı": "4.3 sn",
+          "Nesneler": "oto #2 + oto #8",
+          "Yaklaşık risk puanı": 32,
+          "En yakınlaşma süresi (sn)": 0.3,
+          "Tahmini aralık / kutu boyu": "65%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 16,
+          "time_seconds": 4.3
+        },
+        {
+          "Video zamanı": "10.5 sn",
+          "Nesneler": "oto #4 + oto #6",
+          "Yaklaşık risk puanı": 32,
+          "En yakınlaşma süresi (sn)": 0.39,
+          "Tahmini aralık / kutu boyu": "63%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 10.5
+        },
+        {
+          "Video zamanı": "19.3 sn",
+          "Nesneler": "oto #4 + oto #27",
+          "Yaklaşık risk puanı": 26,
+          "En yakınlaşma süresi (sn)": 2.11,
+          "Tahmini aralık / kutu boyu": "13%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 19.3
+        },
+        {
+          "Video zamanı": "22.8 sn",
+          "Nesneler": "oto #21 + oto #36",
+          "Yaklaşık risk puanı": 25,
+          "En yakınlaşma süresi (sn)": 1.88,
+          "Tahmini aralık / kutu boyu": "34%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 22.8
+        },
+        {
+          "Video zamanı": "10.3 sn",
+          "Nesneler": "oto #18 + oto #21",
+          "Yaklaşık risk puanı": 23,
+          "En yakınlaşma süresi (sn)": 2.3,
+          "Tahmini aralık / kutu boyu": "3%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 10.3
+        },
+        {
+          "Video zamanı": "12.3 sn",
+          "Nesneler": "oto #14 + oto #22",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 1.04,
+          "Tahmini aralık / kutu boyu": "66%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 12.3
+        },
+        {
+          "Video zamanı": "45.7 sn",
+          "Nesneler": "oto #45 + oto #58",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 1.51,
+          "Tahmini aralık / kutu boyu": "57%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 45.7
+        },
+        {
+          "Video zamanı": "38.2 sn",
+          "Nesneler": "oto #28 + oto #52",
+          "Yaklaşık risk puanı": 21,
+          "En yakınlaşma süresi (sn)": 2.33,
+          "Tahmini aralık / kutu boyu": "7%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 38.2
+        },
+        {
+          "Video zamanı": "49.5 sn",
+          "Nesneler": "oto #50 + oto #64",
+          "Yaklaşık risk puanı": 21,
+          "En yakınlaşma süresi (sn)": 1.56,
+          "Tahmini aralık / kutu boyu": "56%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 49.5
+        },
+        {
+          "Video zamanı": "22.3 sn",
+          "Nesneler": "oto #28 + oto #29",
+          "Yaklaşık risk puanı": 20,
+          "En yakınlaşma süresi (sn)": 2.01,
+          "Tahmini aralık / kutu boyu": "40%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 22.3
+        },
+        {
+          "Video zamanı": "44.7 sn",
+          "Nesneler": "oto #45 + oto #64",
+          "Yaklaşık risk puanı": 17,
+          "En yakınlaşma süresi (sn)": 0.68,
+          "Tahmini aralık / kutu boyu": "77%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 44.7
+        },
+        {
+          "Video zamanı": "45.3 sn",
+          "Nesneler": "oto #50 + oto #57",
+          "Yaklaşık risk puanı": 16,
+          "En yakınlaşma süresi (sn)": 2.2,
+          "Tahmini aralık / kutu boyu": "38%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 45.3
+        },
+        {
+          "Video zamanı": "1.0 sn",
+          "Nesneler": "oto #3 + oto #8",
+          "Yaklaşık risk puanı": 14,
+          "En yakınlaşma süresi (sn)": 1.79,
+          "Tahmini aralık / kutu boyu": "64%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 1.0
+        },
+        {
+          "Video zamanı": "1.7 sn",
+          "Nesneler": "oto #2 + yaya #11",
+          "Yaklaşık risk puanı": 14,
+          "En yakınlaşma süresi (sn)": 1.49,
+          "Tahmini aralık / kutu boyu": "72%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 1.7
+        },
+        {
+          "Video zamanı": "30.5 sn",
+          "Nesneler": "oto #21 + oto #43",
+          "Yaklaşık risk puanı": 14,
+          "En yakınlaşma süresi (sn)": 1.07,
+          "Tahmini aralık / kutu boyu": "79%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 30.5
+        },
+        {
+          "Video zamanı": "3.2 sn",
+          "Nesneler": "oto #14 + yaya #11",
+          "Yaklaşık risk puanı": 7,
+          "En yakınlaşma süresi (sn)": 2.49,
+          "Tahmini aralık / kutu boyu": "61%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 3.2
+        },
+        {
+          "Video zamanı": "28.8 sn",
+          "Nesneler": "oto #33 + oto #41",
+          "Yaklaşık risk puanı": 7,
+          "En yakınlaşma süresi (sn)": 2.61,
+          "Tahmini aralık / kutu boyu": "47%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 28.8
+        }
+      ],
+      "runtime_seconds": 13.98,
+      "device": "0"
+    },
+    {
+      "video": "Car-Car-L1-Towne-106TH-02-05-25.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        7.5,
+        10
+      ],
+      "frames": 186,
+      "fps": 5.998835177635411,
+      "candidate_count_at_minimum_score": 16,
+      "candidate_in_event_window_count_at_minimum_score": 3,
+      "candidates": [
+        {
+          "Video zamanı": "2.5 sn",
+          "Nesneler": "oto #4 + oto #11",
+          "Yaklaşık risk puanı": 62,
+          "En yakınlaşma süresi (sn)": 0.82,
+          "Tahmini aralık / kutu boyu": "15%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 32,
+          "time_seconds": 2.5
+        },
+        {
+          "Video zamanı": "8.8 sn",
+          "Nesneler": "oto #9 + oto #12",
+          "Yaklaşık risk puanı": 53,
+          "En yakınlaşma süresi (sn)": 0.84,
+          "Tahmini aralık / kutu boyu": "27%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 26% / 2 kare",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 8.8
+        },
+        {
+          "Video zamanı": "22.7 sn",
+          "Nesneler": "oto #20 + oto #23",
+          "Yaklaşık risk puanı": 41,
+          "En yakınlaşma süresi (sn)": 0.7,
+          "Tahmini aralık / kutu boyu": "47%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 22.7
+        },
+        {
+          "Video zamanı": "30.3 sn",
+          "Nesneler": "oto #21 + oto #23",
+          "Yaklaşık risk puanı": 41,
+          "En yakınlaşma süresi (sn)": 0.47,
+          "Tahmini aralık / kutu boyu": "51%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 14,
+          "time_seconds": 30.3
+        },
+        {
+          "Video zamanı": "30.3 sn",
+          "Nesneler": "oto #18 + oto #23",
+          "Yaklaşık risk puanı": 40,
+          "En yakınlaşma süresi (sn)": 1.13,
+          "Tahmini aralık / kutu boyu": "36%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 30.3
+        },
+        {
+          "Video zamanı": "7.8 sn",
+          "Nesneler": "oto #4 + kamyon #15",
+          "Yaklaşık risk puanı": 38,
+          "En yakınlaşma süresi (sn)": 1.84,
+          "Tahmini aralık / kutu boyu": "0%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 7.8
+        },
+        {
+          "Video zamanı": "0.7 sn",
+          "Nesneler": "oto #2 + oto #4",
+          "Yaklaşık risk puanı": 37,
+          "En yakınlaşma süresi (sn)": 1.8,
+          "Tahmini aralık / kutu boyu": "8%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 0.7
+        },
+        {
+          "Video zamanı": "1.7 sn",
+          "Nesneler": "oto #3 + oto #5",
+          "Yaklaşık risk puanı": 36,
+          "En yakınlaşma süresi (sn)": 1.65,
+          "Tahmini aralık / kutu boyu": "20%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 24,
+          "time_seconds": 1.7
+        },
+        {
+          "Video zamanı": "2.0 sn",
+          "Nesneler": "oto #2 + oto #11",
+          "Yaklaşık risk puanı": 33,
+          "En yakınlaşma süresi (sn)": 0.97,
+          "Tahmini aralık / kutu boyu": "51%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 2.0
+        },
+        {
+          "Video zamanı": "3.3 sn",
+          "Nesneler": "oto #2 + oto #3",
+          "Yaklaşık risk puanı": 28,
+          "En yakınlaşma süresi (sn)": 1.61,
+          "Tahmini aralık / kutu boyu": "40%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 3.3
+        },
+        {
+          "Video zamanı": "1.7 sn",
+          "Nesneler": "oto #4 + oto #9",
+          "Yaklaşık risk puanı": 24,
+          "En yakınlaşma süresi (sn)": 1.59,
+          "Tahmini aralık / kutu boyu": "49%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 1.7
+        },
+        {
+          "Video zamanı": "1.7 sn",
+          "Nesneler": "oto #3 + oto #7",
+          "Yaklaşık risk puanı": 23,
+          "En yakınlaşma süresi (sn)": 1.99,
+          "Tahmini aralık / kutu boyu": "33%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 1.7
+        },
+        {
+          "Video zamanı": "8.5 sn",
+          "Nesneler": "oto #11 + oto #12",
+          "Yaklaşık risk puanı": 21,
+          "En yakınlaşma süresi (sn)": 1.41,
+          "Tahmini aralık / kutu boyu": "61%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 8.5
+        },
+        {
+          "Video zamanı": "15.0 sn",
+          "Nesneler": "oto #19 + oto #20",
+          "Yaklaşık risk puanı": 21,
+          "En yakınlaşma süresi (sn)": 2.0,
+          "Tahmini aralık / kutu boyu": "37%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 15.0
+        },
+        {
+          "Video zamanı": "1.0 sn",
+          "Nesneler": "oto #5 + oto #7",
+          "Yaklaşık risk puanı": 18,
+          "En yakınlaşma süresi (sn)": 2.35,
+          "Tahmini aralık / kutu boyu": "15%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 1.0
+        },
+        {
+          "Video zamanı": "30.3 sn",
+          "Nesneler": "oto #9 + oto #23",
+          "Yaklaşık risk puanı": 16,
+          "En yakınlaşma süresi (sn)": 1.79,
+          "Tahmini aralık / kutu boyu": "60%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 30.3
+        }
+      ],
+      "runtime_seconds": 8.37,
+      "device": "0"
+    },
+    {
+      "video": "Car-Car-L2-Springmill-Main-08-09-24.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        8,
+        10
+      ],
+      "frames": 87,
+      "fps": 5.993340732519423,
+      "candidate_count_at_minimum_score": 4,
+      "candidate_in_event_window_count_at_minimum_score": 1,
+      "candidates": [
+        {
+          "Video zamanı": "8.5 sn",
+          "Nesneler": "oto #3 + oto #7",
+          "Yaklaşık risk puanı": 49,
+          "En yakınlaşma süresi (sn)": 0.61,
+          "Tahmini aralık / kutu boyu": "38%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 8.5
+        },
+        {
+          "Video zamanı": "0.2 sn",
+          "Nesneler": "oto #4 + oto #7",
+          "Yaklaşık risk puanı": 20,
+          "En yakınlaşma süresi (sn)": 0.54,
+          "Tahmini aralık / kutu boyu": "75%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 0.2
+        },
+        {
+          "Video zamanı": "0.2 sn",
+          "Nesneler": "oto #3 + oto #4",
+          "Yaklaşık risk puanı": 19,
+          "En yakınlaşma süresi (sn)": 1.09,
+          "Tahmini aralık / kutu boyu": "70%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 0.2
+        },
+        {
+          "Video zamanı": "14.3 sn",
+          "Nesneler": "oto #21 + oto #26",
+          "Yaklaşık risk puanı": 7,
+          "En yakınlaşma süresi (sn)": 1.96,
+          "Tahmini aralık / kutu boyu": "80%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 14.3
+        }
+      ],
+      "runtime_seconds": 3.96,
+      "device": "0"
+    },
+    {
+      "video": "Car-Car-PE-Gray-96TH-10-31-25.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        6,
+        8
+      ],
+      "frames": 165,
+      "fps": 5.998547567175018,
+      "candidate_count_at_minimum_score": 76,
+      "candidate_in_event_window_count_at_minimum_score": 2,
+      "candidates": [
+        {
+          "Video zamanı": "5.8 sn",
+          "Nesneler": "oto #29 + oto #34",
+          "Yaklaşık risk puanı": 81,
+          "En yakınlaşma süresi (sn)": 0.53,
+          "Tahmini aralık / kutu boyu": "1%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 18,
+          "time_seconds": 5.8
+        },
+        {
+          "Video zamanı": "4.7 sn",
+          "Nesneler": "oto #14 + kamyon #32",
+          "Yaklaşık risk puanı": 68,
+          "En yakınlaşma süresi (sn)": 0.81,
+          "Tahmini aralık / kutu boyu": "7%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 4.7
+        },
+        {
+          "Video zamanı": "18.7 sn",
+          "Nesneler": "oto #56 + oto #26",
+          "Yaklaşık risk puanı": 62,
+          "En yakınlaşma süresi (sn)": 0.53,
+          "Tahmini aralık / kutu boyu": "25%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 18.7
+        },
+        {
+          "Video zamanı": "14.3 sn",
+          "Nesneler": "oto #47 + oto #43",
+          "Yaklaşık risk puanı": 59,
+          "En yakınlaşma süresi (sn)": 0.05,
+          "Tahmini aralık / kutu boyu": "40%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 27% / 1 kare",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 14.3
+        },
+        {
+          "Video zamanı": "2.8 sn",
+          "Nesneler": "oto #13 + oto #15",
+          "Yaklaşık risk puanı": 56,
+          "En yakınlaşma süresi (sn)": 0.79,
+          "Tahmini aralık / kutu boyu": "24%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 31% / 2 kare",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 2.8
+        },
+        {
+          "Video zamanı": "16.8 sn",
+          "Nesneler": "oto #54 + oto #60",
+          "Yaklaşık risk puanı": 56,
+          "En yakınlaşma süresi (sn)": 1.01,
+          "Tahmini aralık / kutu boyu": "16%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 16.8
+        },
+        {
+          "Video zamanı": "4.3 sn",
+          "Nesneler": "oto #17 + oto #18",
+          "Yaklaşık risk puanı": 49,
+          "En yakınlaşma süresi (sn)": 1.43,
+          "Tahmini aralık / kutu boyu": "6%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 4.3
+        },
+        {
+          "Video zamanı": "14.2 sn",
+          "Nesneler": "kamyon #32 + oto #43",
+          "Yaklaşık risk puanı": 48,
+          "En yakınlaşma süresi (sn)": 1.4,
+          "Tahmini aralık / kutu boyu": "11%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 14.2
+        },
+        {
+          "Video zamanı": "25.8 sn",
+          "Nesneler": "oto #83 + oto #79",
+          "Yaklaşık risk puanı": 48,
+          "En yakınlaşma süresi (sn)": 1.53,
+          "Tahmini aralık / kutu boyu": "2%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 25.8
+        },
+        {
+          "Video zamanı": "18.5 sn",
+          "Nesneler": "oto #29 + oto #42",
+          "Yaklaşık risk puanı": 45,
+          "En yakınlaşma süresi (sn)": 0.75,
+          "Tahmini aralık / kutu boyu": "40%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 18.5
+        },
+        {
+          "Video zamanı": "27.3 sn",
+          "Nesneler": "oto #64 + oto #56",
+          "Yaklaşık risk puanı": 45,
+          "En yakınlaşma süresi (sn)": 0.49,
+          "Tahmini aralık / kutu boyu": "46%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 27.3
+        },
+        {
+          "Video zamanı": "24.5 sn",
+          "Nesneler": "oto #74 + oto #76",
+          "Yaklaşık risk puanı": 43,
+          "En yakınlaşma süresi (sn)": 0.56,
+          "Tahmini aralık / kutu boyu": "47%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 24.5
+        },
+        {
+          "Video zamanı": "2.5 sn",
+          "Nesneler": "oto #3 + oto #6",
+          "Yaklaşık risk puanı": 42,
+          "En yakınlaşma süresi (sn)": 1.18,
+          "Tahmini aralık / kutu boyu": "30%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 2.5
+        },
+        {
+          "Video zamanı": "19.3 sn",
+          "Nesneler": "oto #60 + oto #56",
+          "Yaklaşık risk puanı": 42,
+          "En yakınlaşma süresi (sn)": 1.09,
+          "Tahmini aralık / kutu boyu": "33%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 19.3
+        },
+        {
+          "Video zamanı": "19.5 sn",
+          "Nesneler": "oto #71 + oto #74",
+          "Yaklaşık risk puanı": 42,
+          "En yakınlaşma süresi (sn)": 1.66,
+          "Tahmini aralık / kutu boyu": "7%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 20,
+          "time_seconds": 19.5
+        },
+        {
+          "Video zamanı": "21.3 sn",
+          "Nesneler": "oto #79 + oto #80",
+          "Yaklaşık risk puanı": 42,
+          "En yakınlaşma süresi (sn)": 1.67,
+          "Tahmini aralık / kutu boyu": "5%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 21.3
+        },
+        {
+          "Video zamanı": "20.7 sn",
+          "Nesneler": "oto #47 + oto #38",
+          "Yaklaşık risk puanı": 41,
+          "En yakınlaşma süresi (sn)": 1.17,
+          "Tahmini aralık / kutu boyu": "32%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 20.7
+        },
+        {
+          "Video zamanı": "19.5 sn",
+          "Nesneler": "oto #44 + oto #60",
+          "Yaklaşık risk puanı": 41,
+          "En yakınlaşma süresi (sn)": 1.71,
+          "Tahmini aralık / kutu boyu": "4%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 19.5
+        },
+        {
+          "Video zamanı": "8.0 sn",
+          "Nesneler": "oto #30 + oto #45",
+          "Yaklaşık risk puanı": 40,
+          "En yakınlaşma süresi (sn)": 1.46,
+          "Tahmini aralık / kutu boyu": "22%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 8.0
+        },
+        {
+          "Video zamanı": "3.8 sn",
+          "Nesneler": "oto #18 + oto #35",
+          "Yaklaşık risk puanı": 39,
+          "En yakınlaşma süresi (sn)": 0.88,
+          "Tahmini aralık / kutu boyu": "44%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 3.8
+        },
+        {
+          "Video zamanı": "26.5 sn",
+          "Nesneler": "oto #29 + oto #38",
+          "Yaklaşık risk puanı": 39,
+          "En yakınlaşma süresi (sn)": 0.47,
+          "Tahmini aralık / kutu boyu": "53%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 26.5
+        },
+        {
+          "Video zamanı": "21.0 sn",
+          "Nesneler": "oto #76 + oto #80",
+          "Yaklaşık risk puanı": 38,
+          "En yakınlaşma süresi (sn)": 1.45,
+          "Tahmini aralık / kutu boyu": "25%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 21.0
+        },
+        {
+          "Video zamanı": "1.5 sn",
+          "Nesneler": "oto #3 + oto #29",
+          "Yaklaşık risk puanı": 37,
+          "En yakınlaşma süresi (sn)": 0.75,
+          "Tahmini aralık / kutu boyu": "51%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 1.5
+        },
+        {
+          "Video zamanı": "16.2 sn",
+          "Nesneler": "oto #14 + oto #71",
+          "Yaklaşık risk puanı": 37,
+          "En yakınlaşma süresi (sn)": 1.71,
+          "Tahmini aralık / kutu boyu": "14%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 16.2
+        },
+        {
+          "Video zamanı": "15.2 sn",
+          "Nesneler": "oto #47 + oto #46",
+          "Yaklaşık risk puanı": 36,
+          "En yakınlaşma süresi (sn)": 0.81,
+          "Tahmini aralık / kutu boyu": "51%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 15.2
+        },
+        {
+          "Video zamanı": "16.2 sn",
+          "Nesneler": "oto #23 + oto #71",
+          "Yaklaşık risk puanı": 35,
+          "En yakınlaşma süresi (sn)": 1.83,
+          "Tahmini aralık / kutu boyu": "10%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 16.2
+        },
+        {
+          "Video zamanı": "22.5 sn",
+          "Nesneler": "oto #42 + oto #83",
+          "Yaklaşık risk puanı": 34,
+          "En yakınlaşma süresi (sn)": 1.05,
+          "Tahmini aralık / kutu boyu": "48%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 22.5
+        },
+        {
+          "Video zamanı": "11.2 sn",
+          "Nesneler": "oto #38 + oto #57",
+          "Yaklaşık risk puanı": 33,
+          "En yakınlaşma süresi (sn)": 1.92,
+          "Tahmini aralık / kutu boyu": "8%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 14,
+          "time_seconds": 11.2
+        },
+        {
+          "Video zamanı": "2.2 sn",
+          "Nesneler": "oto #5 + oto #17",
+          "Yaklaşık risk puanı": 32,
+          "En yakınlaşma süresi (sn)": 1.74,
+          "Tahmini aralık / kutu boyu": "23%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 2.2
+        },
+        {
+          "Video zamanı": "15.8 sn",
+          "Nesneler": "oto #44 + oto #71",
+          "Yaklaşık risk puanı": 32,
+          "En yakınlaşma süresi (sn)": 1.76,
+          "Tahmini aralık / kutu boyu": "21%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 15.8
+        },
+        {
+          "Video zamanı": "16.2 sn",
+          "Nesneler": "oto #53 + oto #71",
+          "Yaklaşık risk puanı": 32,
+          "En yakınlaşma süresi (sn)": 1.86,
+          "Tahmini aralık / kutu boyu": "17%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 16.2
+        },
+        {
+          "Video zamanı": "16.8 sn",
+          "Nesneler": "oto #61 + oto #71",
+          "Yaklaşık risk puanı": 32,
+          "En yakınlaşma süresi (sn)": 1.95,
+          "Tahmini aralık / kutu boyu": "8%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 16.8
+        },
+        {
+          "Video zamanı": "10.3 sn",
+          "Nesneler": "oto #18 + oto #47",
+          "Yaklaşık risk puanı": 31,
+          "En yakınlaşma süresi (sn)": 0.55,
+          "Tahmini aralık / kutu boyu": "62%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 10.3
+        },
+        {
+          "Video zamanı": "15.8 sn",
+          "Nesneler": "oto #20 + oto #71",
+          "Yaklaşık risk puanı": 31,
+          "En yakınlaşma süresi (sn)": 1.99,
+          "Tahmini aralık / kutu boyu": "9%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 15.8
+        },
+        {
+          "Video zamanı": "17.7 sn",
+          "Nesneler": "oto #71 + oto #72",
+          "Yaklaşık risk puanı": 31,
+          "En yakınlaşma süresi (sn)": 1.97,
+          "Tahmini aralık / kutu boyu": "10%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 17.7
+        },
+        {
+          "Video zamanı": "17.2 sn",
+          "Nesneler": "oto #19 + oto #54",
+          "Yaklaşık risk puanı": 30,
+          "En yakınlaşma süresi (sn)": 2.07,
+          "Tahmini aralık / kutu boyu": "3%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 17.2
+        },
+        {
+          "Video zamanı": "23.2 sn",
+          "Nesneler": "oto #56 + oto #44",
+          "Yaklaşık risk puanı": 28,
+          "En yakınlaşma süresi (sn)": 0.94,
+          "Tahmini aralık / kutu boyu": "59%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 23.2
+        },
+        {
+          "Video zamanı": "11.2 sn",
+          "Nesneler": "oto #19 + oto #46",
+          "Yaklaşık risk puanı": 27,
+          "En yakınlaşma süresi (sn)": 1.96,
+          "Tahmini aralık / kutu boyu": "23%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 11.2
+        },
+        {
+          "Video zamanı": "11.5 sn",
+          "Nesneler": "oto #47 + oto #57",
+          "Yaklaşık risk puanı": 27,
+          "En yakınlaşma süresi (sn)": 2.08,
+          "Tahmini aralık / kutu boyu": "11%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 11.5
+        },
+        {
+          "Video zamanı": "16.0 sn",
+          "Nesneler": "oto #47 + oto #70",
+          "Yaklaşık risk puanı": 27,
+          "En yakınlaşma süresi (sn)": 0.41,
+          "Tahmini aralık / kutu boyu": "68%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 16.0
+        },
+        {
+          "Video zamanı": "20.8 sn",
+          "Nesneler": "oto #42 + oto #79",
+          "Yaklaşık risk puanı": 27,
+          "En yakınlaşma süresi (sn)": 1.05,
+          "Tahmini aralık / kutu boyu": "59%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 20.8
+        },
+        {
+          "Video zamanı": "2.3 sn",
+          "Nesneler": "oto #4 + oto #29",
+          "Yaklaşık risk puanı": 25,
+          "En yakınlaşma süresi (sn)": 0.5,
+          "Tahmini aralık / kutu boyu": "70%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 2.3
+        },
+        {
+          "Video zamanı": "1.5 sn",
+          "Nesneler": "oto #6 + oto #29",
+          "Yaklaşık risk puanı": 25,
+          "En yakınlaşma süresi (sn)": 0.42,
+          "Tahmini aralık / kutu boyu": "71%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 1.5
+        },
+        {
+          "Video zamanı": "2.3 sn",
+          "Nesneler": "oto #15 + oto #29",
+          "Yaklaşık risk puanı": 25,
+          "En yakınlaşma süresi (sn)": 1.22,
+          "Tahmini aralık / kutu boyu": "58%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 2.3
+        },
+        {
+          "Video zamanı": "11.0 sn",
+          "Nesneler": "oto #46 + oto #26",
+          "Yaklaşık risk puanı": 25,
+          "En yakınlaşma süresi (sn)": 0.68,
+          "Tahmini aralık / kutu boyu": "68%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 11.0
+        },
+        {
+          "Video zamanı": "27.3 sn",
+          "Nesneler": "oto #87 + oto #89",
+          "Yaklaşık risk puanı": 25,
+          "En yakınlaşma süresi (sn)": 1.24,
+          "Tahmini aralık / kutu boyu": "57%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 27.3
+        },
+        {
+          "Video zamanı": "8.7 sn",
+          "Nesneler": "oto #5 + oto #18",
+          "Yaklaşık risk puanı": 24,
+          "En yakınlaşma süresi (sn)": 0.65,
+          "Tahmini aralık / kutu boyu": "70%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 8.7
+        },
+        {
+          "Video zamanı": "8.2 sn",
+          "Nesneler": "oto #45 + oto #48",
+          "Yaklaşık risk puanı": 24,
+          "En yakınlaşma süresi (sn)": 1.9,
+          "Tahmini aralık / kutu boyu": "34%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 8.2
+        },
+        {
+          "Video zamanı": "12.8 sn",
+          "Nesneler": "oto #42 + oto #57",
+          "Yaklaşık risk puanı": 24,
+          "En yakınlaşma süresi (sn)": 2.19,
+          "Tahmini aralık / kutu boyu": "13%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 12.8
+        },
+        {
+          "Video zamanı": "7.2 sn",
+          "Nesneler": "kamyon #32 + oto #41",
+          "Yaklaşık risk puanı": 23,
+          "En yakınlaşma süresi (sn)": 1.1,
+          "Tahmini aralık / kutu boyu": "64%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 7.2
+        },
+        {
+          "Video zamanı": "11.7 sn",
+          "Nesneler": "oto #14 + oto #54",
+          "Yaklaşık risk puanı": 23,
+          "En yakınlaşma süresi (sn)": 2.05,
+          "Tahmini aralık / kutu boyu": "29%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 11.7
+        },
+        {
+          "Video zamanı": "15.0 sn",
+          "Nesneler": "oto #42 + oto #47",
+          "Yaklaşık risk puanı": 23,
+          "En yakınlaşma süresi (sn)": 0.78,
+          "Tahmini aralık / kutu boyu": "69%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 15.0
+        },
+        {
+          "Video zamanı": "0.7 sn",
+          "Nesneler": "oto #11 + oto #19",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 2.3,
+          "Tahmini aralık / kutu boyu": "4%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 0.7
+        },
+        {
+          "Video zamanı": "3.5 sn",
+          "Nesneler": "oto #10 + oto #34",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 1.34,
+          "Tahmini aralık / kutu boyu": "61%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 3.5
+        },
+        {
+          "Video zamanı": "8.2 sn",
+          "Nesneler": "oto #10 + oto #45",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 1.58,
+          "Tahmini aralık / kutu boyu": "53%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 8.2
+        },
+        {
+          "Video zamanı": "12.2 sn",
+          "Nesneler": "kamyon #32 + oto #47",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 1.76,
+          "Tahmini aralık / kutu boyu": "47%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 12.2
+        },
+        {
+          "Video zamanı": "18.3 sn",
+          "Nesneler": "oto #14 + oto #61",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 0.43,
+          "Tahmini aralık / kutu boyu": "75%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 18.3
+        },
+        {
+          "Video zamanı": "27.3 sn",
+          "Nesneler": "oto #47 + oto #56",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 0.03,
+          "Tahmini aralık / kutu boyu": "78%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 18,
+          "time_seconds": 27.3
+        },
+        {
+          "Video zamanı": "26.8 sn",
+          "Nesneler": "oto #61 + oto #89",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 1.03,
+          "Tahmini aralık / kutu boyu": "66%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 26.8
+        },
+        {
+          "Video zamanı": "10.5 sn",
+          "Nesneler": "oto #5 + oto #38",
+          "Yaklaşık risk puanı": 20,
+          "En yakınlaşma süresi (sn)": 1.6,
+          "Tahmini aralık / kutu boyu": "57%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 10.5
+        },
+        {
+          "Video zamanı": "12.2 sn",
+          "Nesneler": "kamyon #32 + oto #57",
+          "Yaklaşık risk puanı": 20,
+          "En yakınlaşma süresi (sn)": 0.22,
+          "Tahmini aralık / kutu boyu": "78%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 12.2
+        },
+        {
+          "Video zamanı": "15.5 sn",
+          "Nesneler": "oto #23 + oto #53",
+          "Yaklaşık risk puanı": 20,
+          "En yakınlaşma süresi (sn)": 2.36,
+          "Tahmini aralık / kutu boyu": "6%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 15.5
+        },
+        {
+          "Video zamanı": "8.8 sn",
+          "Nesneler": "oto #19 + kamyon #32",
+          "Yaklaşık risk puanı": 19,
+          "En yakınlaşma süresi (sn)": 2.38,
+          "Tahmini aralık / kutu boyu": "8%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 8.8
+        },
+        {
+          "Video zamanı": "5.0 sn",
+          "Nesneler": "oto #18 + oto #26",
+          "Yaklaşık risk puanı": 18,
+          "En yakınlaşma süresi (sn)": 0.97,
+          "Tahmini aralık / kutu boyu": "74%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 5.0
+        },
+        {
+          "Video zamanı": "8.2 sn",
+          "Nesneler": "oto #10 + oto #30",
+          "Yaklaşık risk puanı": 18,
+          "En yakınlaşma süresi (sn)": 0.82,
+          "Tahmini aralık / kutu boyu": "76%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 8.2
+        },
+        {
+          "Video zamanı": "10.2 sn",
+          "Nesneler": "oto #19 + oto #39",
+          "Yaklaşık risk puanı": 18,
+          "En yakınlaşma süresi (sn)": 2.35,
+          "Tahmini aralık / kutu boyu": "16%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 10.2
+        },
+        {
+          "Video zamanı": "21.8 sn",
+          "Nesneler": "oto #19 + oto #61",
+          "Yaklaşık risk puanı": 18,
+          "En yakınlaşma süresi (sn)": 2.41,
+          "Tahmini aralık / kutu boyu": "6%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 21.8
+        },
+        {
+          "Video zamanı": "3.2 sn",
+          "Nesneler": "oto #4 + oto #15",
+          "Yaklaşık risk puanı": 16,
+          "En yakınlaşma süresi (sn)": 2.43,
+          "Tahmini aralık / kutu boyu": "14%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 3.2
+        },
+        {
+          "Video zamanı": "20.8 sn",
+          "Nesneler": "oto #42 + oto #76",
+          "Yaklaşık risk puanı": 16,
+          "En yakınlaşma süresi (sn)": 0.87,
+          "Tahmini aralık / kutu boyu": "78%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 20.8
+        },
+        {
+          "Video zamanı": "23.8 sn",
+          "Nesneler": "oto #14 + oto #74",
+          "Yaklaşık risk puanı": 16,
+          "En yakınlaşma süresi (sn)": 2.26,
+          "Tahmini aralık / kutu boyu": "33%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 23.8
+        },
+        {
+          "Video zamanı": "20.2 sn",
+          "Nesneler": "oto #64 + oto #78",
+          "Yaklaşık risk puanı": 15,
+          "En yakınlaşma süresi (sn)": 2.36,
+          "Tahmini aralık / kutu boyu": "30%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 20.2
+        },
+        {
+          "Video zamanı": "26.3 sn",
+          "Nesneler": "oto #80 + oto #93",
+          "Yaklaşık risk puanı": 15,
+          "En yakınlaşma süresi (sn)": 1.98,
+          "Tahmini aralık / kutu boyu": "56%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 26.3
+        },
+        {
+          "Video zamanı": "1.5 sn",
+          "Nesneler": "oto #14 + oto #18",
+          "Yaklaşık risk puanı": 13,
+          "En yakınlaşma süresi (sn)": 1.31,
+          "Tahmini aralık / kutu boyu": "77%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 1.5
+        },
+        {
+          "Video zamanı": "1.3 sn",
+          "Nesneler": "oto #3 + oto #10",
+          "Yaklaşık risk puanı": 11,
+          "En yakınlaşma süresi (sn)": 0.2,
+          "Tahmini aralık / kutu boyu": "88%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 1.3
+        },
+        {
+          "Video zamanı": "21.0 sn",
+          "Nesneler": "oto #74 + oto #80",
+          "Yaklaşık risk puanı": 10,
+          "En yakınlaşma süresi (sn)": 1.35,
+          "Tahmini aralık / kutu boyu": "82%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 21.0
+        },
+        {
+          "Video zamanı": "14.0 sn",
+          "Nesneler": "oto #38 + oto #43",
+          "Yaklaşık risk puanı": 9,
+          "En yakınlaşma süresi (sn)": 0.1,
+          "Tahmini aralık / kutu boyu": "91%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 14.0
+        }
+      ],
+      "runtime_seconds": 8.26,
+      "device": "0"
+    },
+    {
+      "video": "Car-Car-PE-HazelDell-116TH-1-28-26.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        10,
+        12
+      ],
+      "frames": 116,
+      "fps": 6.002376155793171,
+      "candidate_count_at_minimum_score": 9,
+      "candidate_in_event_window_count_at_minimum_score": 2,
+      "candidates": [
+        {
+          "Video zamanı": "10.2 sn",
+          "Nesneler": "oto #25 + oto #2",
+          "Yaklaşık risk puanı": 66,
+          "En yakınlaşma süresi (sn)": 0.94,
+          "Tahmini aralık / kutu boyu": "4%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 10.2
+        },
+        {
+          "Video zamanı": "13.3 sn",
+          "Nesneler": "oto #4 + oto #16",
+          "Yaklaşık risk puanı": 46,
+          "En yakınlaşma süresi (sn)": 1.15,
+          "Tahmini aralık / kutu boyu": "26%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 13.3
+        },
+        {
+          "Video zamanı": "9.5 sn",
+          "Nesneler": "oto #20 + oto #23",
+          "Yaklaşık risk puanı": 45,
+          "En yakınlaşma süresi (sn)": 0.56,
+          "Tahmini aralık / kutu boyu": "44%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 9.5
+        },
+        {
+          "Video zamanı": "13.0 sn",
+          "Nesneler": "oto #3 + oto #16",
+          "Yaklaşık risk puanı": 36,
+          "En yakınlaşma süresi (sn)": 1.9,
+          "Tahmini aralık / kutu boyu": "3%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 13.0
+        },
+        {
+          "Video zamanı": "9.8 sn",
+          "Nesneler": "oto #3 + oto #2",
+          "Yaklaşık risk puanı": 32,
+          "En yakınlaşma süresi (sn)": 0.71,
+          "Tahmini aralık / kutu boyu": "58%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 9.8
+        },
+        {
+          "Video zamanı": "7.8 sn",
+          "Nesneler": "oto #20 + oto #18",
+          "Yaklaşık risk puanı": 29,
+          "En yakınlaşma süresi (sn)": 1.02,
+          "Tahmini aralık / kutu boyu": "55%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 16,
+          "time_seconds": 7.8
+        },
+        {
+          "Video zamanı": "11.5 sn",
+          "Nesneler": "oto #3 + oto #4",
+          "Yaklaşık risk puanı": 28,
+          "En yakınlaşma süresi (sn)": 1.03,
+          "Tahmini aralık / kutu boyu": "57%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 11.5
+        },
+        {
+          "Video zamanı": "8.3 sn",
+          "Nesneler": "oto #20 + oto #22",
+          "Yaklaşık risk puanı": 26,
+          "En yakınlaşma süresi (sn)": 1.76,
+          "Tahmini aralık / kutu boyu": "38%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 8.3
+        },
+        {
+          "Video zamanı": "6.3 sn",
+          "Nesneler": "oto #1 + oto #19",
+          "Yaklaşık risk puanı": 24,
+          "En yakınlaşma süresi (sn)": 2.05,
+          "Tahmini aralık / kutu boyu": "23%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 6.3
+        }
+      ],
+      "runtime_seconds": 5.51,
+      "device": "0"
+    },
+    {
+      "video": "Car-Car-PE-Rangeline-CityCenter-11-01-24.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        2,
+        5
+      ],
+      "frames": 57,
+      "fps": 5.9993684875276285,
+      "candidate_count_at_minimum_score": 15,
+      "candidate_in_event_window_count_at_minimum_score": 7,
+      "candidates": [
+        {
+          "Video zamanı": "8.2 sn",
+          "Nesneler": "oto #7 + oto #23",
+          "Yaklaşık risk puanı": 59,
+          "En yakınlaşma süresi (sn)": 1.17,
+          "Tahmini aralık / kutu boyu": "3%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 8.2
+        },
+        {
+          "Video zamanı": "0.3 sn",
+          "Nesneler": "oto #9 + oto #12",
+          "Yaklaşık risk puanı": 47,
+          "En yakınlaşma süresi (sn)": 0.75,
+          "Tahmini aralık / kutu boyu": "37%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 0.3
+        },
+        {
+          "Video zamanı": "2.7 sn",
+          "Nesneler": "oto #2 + oto #6",
+          "Yaklaşık risk puanı": 46,
+          "En yakınlaşma süresi (sn)": 1.5,
+          "Tahmini aralık / kutu boyu": "8%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 2.7
+        },
+        {
+          "Video zamanı": "4.0 sn",
+          "Nesneler": "oto #1 + oto #6",
+          "Yaklaşık risk puanı": 38,
+          "En yakınlaşma süresi (sn)": 1.22,
+          "Tahmini aralık / kutu boyu": "37%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 4.0
+        },
+        {
+          "Video zamanı": "2.2 sn",
+          "Nesneler": "oto #3 + oto #14",
+          "Yaklaşık risk puanı": 30,
+          "En yakınlaşma süresi (sn)": 1.98,
+          "Tahmini aralık / kutu boyu": "12%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 2.2
+        },
+        {
+          "Video zamanı": "8.2 sn",
+          "Nesneler": "oto #11 + oto #21",
+          "Yaklaşık risk puanı": 27,
+          "En yakınlaşma süresi (sn)": 2.02,
+          "Tahmini aralık / kutu boyu": "19%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 8.2
+        },
+        {
+          "Video zamanı": "4.8 sn",
+          "Nesneler": "oto #22 + oto #9",
+          "Yaklaşık risk puanı": 25,
+          "En yakınlaşma süresi (sn)": 1.72,
+          "Tahmini aralık / kutu boyu": "42%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 4.8
+        },
+        {
+          "Video zamanı": "0.3 sn",
+          "Nesneler": "oto #9 + oto #11",
+          "Yaklaşık risk puanı": 24,
+          "En yakınlaşma süresi (sn)": 1.3,
+          "Tahmini aralık / kutu boyu": "58%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 0.3
+        },
+        {
+          "Video zamanı": "7.5 sn",
+          "Nesneler": "oto #21 + oto #25",
+          "Yaklaşık risk puanı": 23,
+          "En yakınlaşma süresi (sn)": 1.91,
+          "Tahmini aralık / kutu boyu": "37%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 7.5
+        },
+        {
+          "Video zamanı": "3.7 sn",
+          "Nesneler": "oto #7 + oto #9",
+          "Yaklaşık risk puanı": 20,
+          "En yakınlaşma süresi (sn)": 1.81,
+          "Tahmini aralık / kutu boyu": "49%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 3.7
+        },
+        {
+          "Video zamanı": "2.8 sn",
+          "Nesneler": "oto #11 + oto #12",
+          "Yaklaşık risk puanı": 19,
+          "En yakınlaşma süresi (sn)": 0.12,
+          "Tahmini aralık / kutu boyu": "80%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 2.8
+        },
+        {
+          "Video zamanı": "5.0 sn",
+          "Nesneler": "oto #11 + oto #15",
+          "Yaklaşık risk puanı": 19,
+          "En yakınlaşma süresi (sn)": 0.81,
+          "Tahmini aralık / kutu boyu": "74%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 5.0
+        },
+        {
+          "Video zamanı": "7.5 sn",
+          "Nesneler": "oto #11 + oto #19",
+          "Yaklaşık risk puanı": 16,
+          "En yakınlaşma süresi (sn)": 0.77,
+          "Tahmini aralık / kutu boyu": "78%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 7.5
+        },
+        {
+          "Video zamanı": "8.3 sn",
+          "Nesneler": "oto #2 + oto #14",
+          "Yaklaşık risk puanı": 16,
+          "En yakınlaşma süresi (sn)": 1.67,
+          "Tahmini aralık / kutu boyu": "65%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 8.3
+        },
+        {
+          "Video zamanı": "0.7 sn",
+          "Nesneler": "oto #7 + oto #10",
+          "Yaklaşık risk puanı": 15,
+          "En yakınlaşma süresi (sn)": 2.26,
+          "Tahmini aralık / kutu boyu": "38%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 0.7
+        }
+      ],
+      "runtime_seconds": 2.97,
+      "device": "0"
+    },
+    {
+      "video": "Car-Rndbt-Cnstrct-Towne-Main-07-17-25.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        10,
+        11
+      ],
+      "frames": 240,
+      "fps": 5.999900084927811,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 10.6,
+      "device": "0"
+    },
+    {
+      "video": "Car-Rndbt-Rangeline-136TH-1-2-26.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        5,
+        9
+      ],
+      "frames": 94,
+      "fps": 5.993852459016393,
+      "candidate_count_at_minimum_score": 13,
+      "candidate_in_event_window_count_at_minimum_score": 2,
+      "candidates": [
+        {
+          "Video zamanı": "7.2 sn",
+          "Nesneler": "oto #1 + oto #2",
+          "Yaklaşık risk puanı": 55,
+          "En yakınlaşma süresi (sn)": 1.32,
+          "Tahmini aralık / kutu boyu": "3%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 7.2
+        },
+        {
+          "Video zamanı": "11.2 sn",
+          "Nesneler": "oto #12 + oto #19",
+          "Yaklaşık risk puanı": 53,
+          "En yakınlaşma süresi (sn)": 0.75,
+          "Tahmini aralık / kutu boyu": "30%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 19,
+          "time_seconds": 11.2
+        },
+        {
+          "Video zamanı": "0.2 sn",
+          "Nesneler": "oto #1 + oto #4",
+          "Yaklaşık risk puanı": 46,
+          "En yakınlaşma süresi (sn)": 1.47,
+          "Tahmini aralık / kutu boyu": "10%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 0.2
+        },
+        {
+          "Video zamanı": "4.3 sn",
+          "Nesneler": "oto #6 + oto #11",
+          "Yaklaşık risk puanı": 44,
+          "En yakınlaşma süresi (sn)": 0.86,
+          "Tahmini aralık / kutu boyu": "39%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 4.3
+        },
+        {
+          "Video zamanı": "4.8 sn",
+          "Nesneler": "oto #2 + oto #11",
+          "Yaklaşık risk puanı": 36,
+          "En yakınlaşma süresi (sn)": 1.77,
+          "Tahmini aralık / kutu boyu": "12%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 4.8
+        },
+        {
+          "Video zamanı": "15.0 sn",
+          "Nesneler": "oto #23 + oto #24",
+          "Yaklaşık risk puanı": 36,
+          "En yakınlaşma süresi (sn)": 0.97,
+          "Tahmini aralık / kutu boyu": "47%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 15.0
+        },
+        {
+          "Video zamanı": "3.8 sn",
+          "Nesneler": "oto #2 + oto #6",
+          "Yaklaşık risk puanı": 33,
+          "En yakınlaşma süresi (sn)": 1.64,
+          "Tahmini aralık / kutu boyu": "27%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 15,
+          "time_seconds": 3.8
+        },
+        {
+          "Video zamanı": "0.5 sn",
+          "Nesneler": "oto #1 + oto #6",
+          "Yaklaşık risk puanı": 32,
+          "En yakınlaşma süresi (sn)": 1.6,
+          "Tahmini aralık / kutu boyu": "32%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 0.5
+        },
+        {
+          "Video zamanı": "10.7 sn",
+          "Nesneler": "oto #16 + oto #19",
+          "Yaklaşık risk puanı": 26,
+          "En yakınlaşma süresi (sn)": 0.0,
+          "Tahmini aralık / kutu boyu": "74%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 10.7
+        },
+        {
+          "Video zamanı": "13.2 sn",
+          "Nesneler": "oto #12 + oto #23",
+          "Yaklaşık risk puanı": 25,
+          "En yakınlaşma süresi (sn)": 2.0,
+          "Tahmini aralık / kutu boyu": "25%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 15,
+          "time_seconds": 13.2
+        },
+        {
+          "Video zamanı": "0.2 sn",
+          "Nesneler": "oto #1 + oto #3",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 1.83,
+          "Tahmini aralık / kutu boyu": "44%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 0.2
+        },
+        {
+          "Video zamanı": "8.3 sn",
+          "Nesneler": "oto #12 + oto #16",
+          "Yaklaşık risk puanı": 21,
+          "En yakınlaşma süresi (sn)": 2.16,
+          "Tahmini aralık / kutu boyu": "26%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 8.3
+        },
+        {
+          "Video zamanı": "4.0 sn",
+          "Nesneler": "oto #2 + oto #4",
+          "Yaklaşık risk puanı": 19,
+          "En yakınlaşma süresi (sn)": 2.17,
+          "Tahmini aralık / kutu boyu": "31%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 4.0
+        }
+      ],
+      "runtime_seconds": 4.55,
+      "device": "0"
+    },
+    {
+      "video": "Car-Rndbt-Springmill-106TH-4-12-24.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        9,
+        36
+      ],
+      "frames": 390,
+      "fps": 5.975735079834962,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 16.89,
+      "device": "0"
+    },
+    {
+      "video": "CarR3.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        9,
+        12
+      ],
+      "frames": 119,
+      "fps": 6.002316330127398,
+      "candidate_count_at_minimum_score": 37,
+      "candidate_in_event_window_count_at_minimum_score": 10,
+      "candidates": [
+        {
+          "Video zamanı": "9.2 sn",
+          "Nesneler": "oto #6 + oto #23",
+          "Yaklaşık risk puanı": 77,
+          "En yakınlaşma süresi (sn)": 0.66,
+          "Tahmini aralık / kutu boyu": "1%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 9.2
+        },
+        {
+          "Video zamanı": "7.2 sn",
+          "Nesneler": "oto #2 + oto #5",
+          "Yaklaşık risk puanı": 67,
+          "En yakınlaşma süresi (sn)": 0.64,
+          "Tahmini aralık / kutu boyu": "14%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 14,
+          "time_seconds": 7.2
+        },
+        {
+          "Video zamanı": "8.5 sn",
+          "Nesneler": "oto #4 + oto #36",
+          "Yaklaşık risk puanı": 66,
+          "En yakınlaşma süresi (sn)": 0.38,
+          "Tahmini aralık / kutu boyu": "25%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 8.5
+        },
+        {
+          "Video zamanı": "19.5 sn",
+          "Nesneler": "oto #41 + oto #46",
+          "Yaklaşık risk puanı": 62,
+          "En yakınlaşma süresi (sn)": 0.93,
+          "Tahmini aralık / kutu boyu": "10%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 19.5
+        },
+        {
+          "Video zamanı": "11.2 sn",
+          "Nesneler": "oto #38 + oto #30",
+          "Yaklaşık risk puanı": 56,
+          "En yakınlaşma süresi (sn)": 0.35,
+          "Tahmini aralık / kutu boyu": "37%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 11.2
+        },
+        {
+          "Video zamanı": "7.8 sn",
+          "Nesneler": "oto #33 + oto #4",
+          "Yaklaşık risk puanı": 54,
+          "En yakınlaşma süresi (sn)": 0.52,
+          "Tahmini aralık / kutu boyu": "34%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 7.8
+        },
+        {
+          "Video zamanı": "19.3 sn",
+          "Nesneler": "oto #6 + oto #41",
+          "Yaklaşık risk puanı": 53,
+          "En yakınlaşma süresi (sn)": 0.01,
+          "Tahmini aralık / kutu boyu": "46%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 35% / 2 kare",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 19.3
+        },
+        {
+          "Video zamanı": "2.3 sn",
+          "Nesneler": "oto #7 + oto #24",
+          "Yaklaşık risk puanı": 51,
+          "En yakınlaşma süresi (sn)": 1.08,
+          "Tahmini aralık / kutu boyu": "20%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 2.3
+        },
+        {
+          "Video zamanı": "9.7 sn",
+          "Nesneler": "oto #28 + oto #26",
+          "Yaklaşık risk puanı": 51,
+          "En yakınlaşma süresi (sn)": 1.1,
+          "Tahmini aralık / kutu boyu": "20%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 9.7
+        },
+        {
+          "Video zamanı": "5.5 sn",
+          "Nesneler": "oto #24 + oto #4",
+          "Yaklaşık risk puanı": 50,
+          "En yakınlaşma süresi (sn)": 0.37,
+          "Tahmini aralık / kutu boyu": "43%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 5.5
+        },
+        {
+          "Video zamanı": "9.8 sn",
+          "Nesneler": "oto #24 + oto #30",
+          "Yaklaşık risk puanı": 50,
+          "En yakınlaşma süresi (sn)": 1.18,
+          "Tahmini aralık / kutu boyu": "17%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 9.8
+        },
+        {
+          "Video zamanı": "6.0 sn",
+          "Nesneler": "oto #31 + oto #4",
+          "Yaklaşık risk puanı": 46,
+          "En yakınlaşma süresi (sn)": 1.02,
+          "Tahmini aralık / kutu boyu": "30%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 6.0
+        },
+        {
+          "Video zamanı": "7.8 sn",
+          "Nesneler": "kamyon #8 + oto #28",
+          "Yaklaşık risk puanı": 45,
+          "En yakınlaşma süresi (sn)": 0.43,
+          "Tahmini aralık / kutu boyu": "48%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 7.8
+        },
+        {
+          "Video zamanı": "10.2 sn",
+          "Nesneler": "oto #36 + oto #30",
+          "Yaklaşık risk puanı": 44,
+          "En yakınlaşma süresi (sn)": 0.67,
+          "Tahmini aralık / kutu boyu": "44%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 10.2
+        },
+        {
+          "Video zamanı": "10.2 sn",
+          "Nesneler": "oto #33 + oto #30",
+          "Yaklaşık risk puanı": 43,
+          "En yakınlaşma süresi (sn)": 0.33,
+          "Tahmini aralık / kutu boyu": "51%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 10.2
+        },
+        {
+          "Video zamanı": "5.8 sn",
+          "Nesneler": "oto #15 + oto #24",
+          "Yaklaşık risk puanı": 36,
+          "En yakınlaşma süresi (sn)": 1.01,
+          "Tahmini aralık / kutu boyu": "45%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 5.8
+        },
+        {
+          "Video zamanı": "6.8 sn",
+          "Nesneler": "oto #15 + oto #30",
+          "Yaklaşık risk puanı": 35,
+          "En yakınlaşma süresi (sn)": 1.93,
+          "Tahmini aralık / kutu boyu": "1%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 6.8
+        },
+        {
+          "Video zamanı": "12.3 sn",
+          "Nesneler": "oto #6 + oto #40",
+          "Yaklaşık risk puanı": 34,
+          "En yakınlaşma süresi (sn)": 0.54,
+          "Tahmini aralık / kutu boyu": "58%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 9,
+          "time_seconds": 12.3
+        },
+        {
+          "Video zamanı": "16.7 sn",
+          "Nesneler": "oto #31 + oto #29",
+          "Yaklaşık risk puanı": 32,
+          "En yakınlaşma süresi (sn)": 0.05,
+          "Tahmini aralık / kutu boyu": "67%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 21,
+          "time_seconds": 16.7
+        },
+        {
+          "Video zamanı": "17.2 sn",
+          "Nesneler": "oto #26 + oto #43",
+          "Yaklaşık risk puanı": 31,
+          "En yakınlaşma süresi (sn)": 1.79,
+          "Tahmini aralık / kutu boyu": "24%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 17.2
+        },
+        {
+          "Video zamanı": "9.2 sn",
+          "Nesneler": "oto #24 + oto #36",
+          "Yaklaşık risk puanı": 30,
+          "En yakınlaşma süresi (sn)": 1.12,
+          "Tahmini aralık / kutu boyu": "52%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 9.2
+        },
+        {
+          "Video zamanı": "19.0 sn",
+          "Nesneler": "oto #15 + oto #43",
+          "Yaklaşık risk puanı": 27,
+          "En yakınlaşma süresi (sn)": 1.75,
+          "Tahmini aralık / kutu boyu": "36%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 19.0
+        },
+        {
+          "Video zamanı": "8.7 sn",
+          "Nesneler": "oto #23 + oto #26",
+          "Yaklaşık risk puanı": 26,
+          "En yakınlaşma süresi (sn)": 2.11,
+          "Tahmini aralık / kutu boyu": "13%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 8.7
+        },
+        {
+          "Video zamanı": "3.3 sn",
+          "Nesneler": "oto #3 + oto #29",
+          "Yaklaşık risk puanı": 24,
+          "En yakınlaşma süresi (sn)": 0.38,
+          "Tahmini aralık / kutu boyu": "72%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 3.3
+        },
+        {
+          "Video zamanı": "19.2 sn",
+          "Nesneler": "oto #6 + oto #29",
+          "Yaklaşık risk puanı": 24,
+          "En yakınlaşma süresi (sn)": 0.06,
+          "Tahmini aralık / kutu boyu": "76%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 14,
+          "time_seconds": 19.2
+        },
+        {
+          "Video zamanı": "9.2 sn",
+          "Nesneler": "oto #24 + oto #33",
+          "Yaklaşık risk puanı": 23,
+          "En yakınlaşma süresi (sn)": 0.76,
+          "Tahmini aralık / kutu boyu": "69%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 9.2
+        },
+        {
+          "Video zamanı": "17.2 sn",
+          "Nesneler": "oto #29 + oto #41",
+          "Yaklaşık risk puanı": 23,
+          "En yakınlaşma süresi (sn)": 1.74,
+          "Tahmini aralık / kutu boyu": "45%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 17.2
+        },
+        {
+          "Video zamanı": "8.5 sn",
+          "Nesneler": "oto #23 + oto #28",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 1.14,
+          "Tahmini aralık / kutu boyu": "64%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 8.5
+        },
+        {
+          "Video zamanı": "9.0 sn",
+          "Nesneler": "oto #6 + oto #26",
+          "Yaklaşık risk puanı": 20,
+          "En yakınlaşma süresi (sn)": 1.64,
+          "Tahmini aralık / kutu boyu": "57%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 9.0
+        },
+        {
+          "Video zamanı": "17.2 sn",
+          "Nesneler": "oto #15 + oto #26",
+          "Yaklaşık risk puanı": 20,
+          "En yakınlaşma süresi (sn)": 2.04,
+          "Tahmini aralık / kutu boyu": "38%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 17.2
+        },
+        {
+          "Video zamanı": "7.2 sn",
+          "Nesneler": "oto #29 + oto #33",
+          "Yaklaşık risk puanı": 16,
+          "En yakınlaşma süresi (sn)": 2.15,
+          "Tahmini aralık / kutu boyu": "43%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 7.2
+        },
+        {
+          "Video zamanı": "10.3 sn",
+          "Nesneler": "oto #13 + oto #26",
+          "Yaklaşık risk puanı": 16,
+          "En yakınlaşma süresi (sn)": 2.08,
+          "Tahmini aralık / kutu boyu": "49%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 10.3
+        },
+        {
+          "Video zamanı": "3.5 sn",
+          "Nesneler": "oto #4 + oto #15",
+          "Yaklaşık risk puanı": 14,
+          "En yakınlaşma süresi (sn)": 2.35,
+          "Tahmini aralık / kutu boyu": "34%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 3.5
+        },
+        {
+          "Video zamanı": "2.0 sn",
+          "Nesneler": "oto #2 + kamyon #8",
+          "Yaklaşık risk puanı": 12,
+          "En yakınlaşma süresi (sn)": 0.13,
+          "Tahmini aralık / kutu boyu": "87%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 2.0
+        },
+        {
+          "Video zamanı": "6.7 sn",
+          "Nesneler": "oto #31 + oto #33",
+          "Yaklaşık risk puanı": 12,
+          "En yakınlaşma süresi (sn)": 2.31,
+          "Tahmini aralık / kutu boyu": "49%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 6.7
+        },
+        {
+          "Video zamanı": "19.7 sn",
+          "Nesneler": "oto #36 + oto #42",
+          "Yaklaşık risk puanı": 12,
+          "En yakınlaşma süresi (sn)": 0.67,
+          "Tahmini aralık / kutu boyu": "85%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 19.7
+        },
+        {
+          "Video zamanı": "8.5 sn",
+          "Nesneler": "oto #6 + oto #28",
+          "Yaklaşık risk puanı": 10,
+          "En yakınlaşma süresi (sn)": 0.97,
+          "Tahmini aralık / kutu boyu": "86%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 8.5
+        }
+      ],
+      "runtime_seconds": 5.66,
+      "device": "0"
+    },
+    {
+      "video": "Motorcycle-Rndbt-Rangeline-Elm-2020.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        3,
+        7
+      ],
+      "frames": 2449,
+      "fps": 4.996373836593792,
+      "candidate_count_at_minimum_score": 20,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [
+        {
+          "Video zamanı": "422.9 sn",
+          "Nesneler": "yaya #44 + yaya #48",
+          "Yaklaşık risk puanı": 95,
+          "En yakınlaşma süresi (sn)": 0.09,
+          "Tahmini aralık / kutu boyu": "2%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 71% / 2 kare",
+          "Süreklilik doğrulanan kare": 14,
+          "time_seconds": 422.9
+        },
+        {
+          "Video zamanı": "386.1 sn",
+          "Nesneler": "yaya #29 + moto #38",
+          "Yaklaşık risk puanı": 94,
+          "En yakınlaşma süresi (sn)": 0.17,
+          "Tahmini aralık / kutu boyu": "0%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 29% / 2 kare",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 386.1
+        },
+        {
+          "Video zamanı": "301.0 sn",
+          "Nesneler": "yaya #15 + yaya #23",
+          "Yaklaşık risk puanı": 90,
+          "En yakınlaşma süresi (sn)": 0.25,
+          "Tahmini aralık / kutu boyu": "2%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 30% / 1 kare",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 301.0
+        },
+        {
+          "Video zamanı": "478.5 sn",
+          "Nesneler": "yaya #80 + yaya #78",
+          "Yaklaşık risk puanı": 83,
+          "En yakınlaşma süresi (sn)": 0.37,
+          "Tahmini aralık / kutu boyu": "5%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 54% / 2 kare",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 478.5
+        },
+        {
+          "Video zamanı": "355.9 sn",
+          "Nesneler": "kamyon #33 + yaya #35",
+          "Yaklaşık risk puanı": 76,
+          "En yakınlaşma süresi (sn)": 0.03,
+          "Tahmini aralık / kutu boyu": "23%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 355.9
+        },
+        {
+          "Video zamanı": "380.1 sn",
+          "Nesneler": "yaya #29 + yaya #35",
+          "Yaklaşık risk puanı": 74,
+          "En yakınlaşma süresi (sn)": 0.66,
+          "Tahmini aralık / kutu boyu": "4%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 30% / 2 kare",
+          "Süreklilik doğrulanan kare": 10,
+          "time_seconds": 380.1
+        },
+        {
+          "Video zamanı": "434.9 sn",
+          "Nesneler": "yaya #44 + yaya #54",
+          "Yaklaşık risk puanı": 72,
+          "En yakınlaşma süresi (sn)": 0.67,
+          "Tahmini aralık / kutu boyu": "8%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 434.9
+        },
+        {
+          "Video zamanı": "447.5 sn",
+          "Nesneler": "yaya #70 + yaya #69",
+          "Yaklaşık risk puanı": 71,
+          "En yakınlaşma süresi (sn)": 0.27,
+          "Tahmini aralık / kutu boyu": "22%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 33% / 1 kare",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 447.5
+        },
+        {
+          "Video zamanı": "471.1 sn",
+          "Nesneler": "kamyon #67 + yaya #76",
+          "Yaklaşık risk puanı": 66,
+          "En yakınlaşma süresi (sn)": 0.63,
+          "Tahmini aralık / kutu boyu": "16%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 471.1
+        },
+        {
+          "Video zamanı": "450.7 sn",
+          "Nesneler": "kamyon #2 + kamyon #71",
+          "Yaklaşık risk puanı": 62,
+          "En yakınlaşma süresi (sn)": 0.08,
+          "Tahmini aralık / kutu boyu": "36%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 42% / 2 kare",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 450.7
+        },
+        {
+          "Video zamanı": "485.6 sn",
+          "Nesneler": "kamyon #2 + kamyon #81",
+          "Yaklaşık risk puanı": 57,
+          "En yakınlaşma süresi (sn)": 0.25,
+          "Tahmini aralık / kutu boyu": "38%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "IoU 40% / 2 kare",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 485.6
+        },
+        {
+          "Video zamanı": "366.1 sn",
+          "Nesneler": "yaya #29 + yaya #36",
+          "Yaklaşık risk puanı": 55,
+          "En yakınlaşma süresi (sn)": 1.12,
+          "Tahmini aralık / kutu boyu": "12%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 366.1
+        },
+        {
+          "Video zamanı": "443.7 sn",
+          "Nesneler": "kamyon #67 + yaya #69",
+          "Yaklaşık risk puanı": 48,
+          "En yakınlaşma süresi (sn)": 1.22,
+          "Tahmini aralık / kutu boyu": "19%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 443.7
+        },
+        {
+          "Video zamanı": "330.2 sn",
+          "Nesneler": "yaya #15 + oto #27",
+          "Yaklaşık risk puanı": 47,
+          "En yakınlaşma süresi (sn)": 0.44,
+          "Tahmini aralık / kutu boyu": "45%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 330.2
+        },
+        {
+          "Video zamanı": "366.9 sn",
+          "Nesneler": "yaya #35 + yaya #36",
+          "Yaklaşık risk puanı": 47,
+          "En yakınlaşma süresi (sn)": 0.22,
+          "Tahmini aralık / kutu boyu": "50%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 14,
+          "time_seconds": 366.9
+        },
+        {
+          "Video zamanı": "432.5 sn",
+          "Nesneler": "yaya #60 + kamyon #42",
+          "Yaklaşık risk puanı": 44,
+          "En yakınlaşma süresi (sn)": 0.05,
+          "Tahmini aralık / kutu boyu": "56%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 432.5
+        },
+        {
+          "Video zamanı": "447.1 sn",
+          "Nesneler": "yaya #63 + yaya #66",
+          "Yaklaşık risk puanı": 39,
+          "En yakınlaşma süresi (sn)": 1.68,
+          "Tahmini aralık / kutu boyu": "11%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 447.1
+        },
+        {
+          "Video zamanı": "331.0 sn",
+          "Nesneler": "yaya #29 + yaya #15",
+          "Yaklaşık risk puanı": 38,
+          "En yakınlaşma süresi (sn)": 0.37,
+          "Tahmini aralık / kutu boyu": "56%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 331.0
+        },
+        {
+          "Video zamanı": "447.7 sn",
+          "Nesneler": "yaya #44 + yaya #69",
+          "Yaklaşık risk puanı": 36,
+          "En yakınlaşma süresi (sn)": 1.5,
+          "Tahmini aralık / kutu boyu": "27%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 447.7
+        },
+        {
+          "Video zamanı": "322.2 sn",
+          "Nesneler": "oto #25 + yaya #29",
+          "Yaklaşık risk puanı": 30,
+          "En yakınlaşma süresi (sn)": 1.03,
+          "Tahmini aralık / kutu boyu": "55%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 322.2
+        }
+      ],
+      "runtime_seconds": 97.04,
+      "device": "0"
+    },
+    {
+      "video": "N-HazelDell-116TH-C2-Night_537-1008.mp4",
+      "category": "A",
+      "event_window_seconds": null,
+      "frames": 95,
+      "fps": 6.0024,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 4.23,
+      "device": "0"
+    },
+    {
+      "video": "N-HazelDell-Main-C1-Day-Cloudy_6856-7175.mp4",
+      "category": "A",
+      "event_window_seconds": null,
+      "frames": 64,
+      "fps": 6.0026,
+      "candidate_count_at_minimum_score": 14,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [
+        {
+          "Video zamanı": "10.0 sn",
+          "Nesneler": "oto #9 + oto #38",
+          "Yaklaşık risk puanı": 66,
+          "En yakınlaşma süresi (sn)": 0.24,
+          "Tahmini aralık / kutu boyu": "28%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 10.0
+        },
+        {
+          "Video zamanı": "7.2 sn",
+          "Nesneler": "oto #32 + oto #26",
+          "Yaklaşık risk puanı": 42,
+          "En yakınlaşma süresi (sn)": 1.46,
+          "Tahmini aralık / kutu boyu": "18%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 7.2
+        },
+        {
+          "Video zamanı": "1.2 sn",
+          "Nesneler": "oto #2 + oto #9",
+          "Yaklaşık risk puanı": 35,
+          "En yakınlaşma süresi (sn)": 1.39,
+          "Tahmini aralık / kutu boyu": "36%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 1.2
+        },
+        {
+          "Video zamanı": "7.0 sn",
+          "Nesneler": "oto #18 + oto #19",
+          "Yaklaşık risk puanı": 31,
+          "En yakınlaşma süresi (sn)": 0.66,
+          "Tahmini aralık / kutu boyu": "60%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 7.0
+        },
+        {
+          "Video zamanı": "1.2 sn",
+          "Nesneler": "oto #3 + oto #9",
+          "Yaklaşık risk puanı": 30,
+          "En yakınlaşma süresi (sn)": 1.77,
+          "Tahmini aralık / kutu boyu": "26%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 20,
+          "time_seconds": 1.2
+        },
+        {
+          "Video zamanı": "6.2 sn",
+          "Nesneler": "oto #20 + oto #32",
+          "Yaklaşık risk puanı": 27,
+          "En yakınlaşma süresi (sn)": 2.13,
+          "Tahmini aralık / kutu boyu": "8%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 6.2
+        },
+        {
+          "Video zamanı": "8.3 sn",
+          "Nesneler": "oto #15 + oto #32",
+          "Yaklaşık risk puanı": 22,
+          "En yakınlaşma süresi (sn)": 2.26,
+          "Tahmini aralık / kutu boyu": "11%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 5,
+          "time_seconds": 8.3
+        },
+        {
+          "Video zamanı": "1.7 sn",
+          "Nesneler": "oto #3 + oto #4",
+          "Yaklaşık risk puanı": 21,
+          "En yakınlaşma süresi (sn)": 1.36,
+          "Tahmini aralık / kutu boyu": "61%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 1.7
+        },
+        {
+          "Video zamanı": "6.8 sn",
+          "Nesneler": "oto #29 + oto #33",
+          "Yaklaşık risk puanı": 21,
+          "En yakınlaşma süresi (sn)": 2.2,
+          "Tahmini aralık / kutu boyu": "21%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 6.8
+        },
+        {
+          "Video zamanı": "1.5 sn",
+          "Nesneler": "oto #23 + oto #27",
+          "Yaklaşık risk puanı": 20,
+          "En yakınlaşma süresi (sn)": 2.2,
+          "Tahmini aralık / kutu boyu": "25%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 1.5
+        },
+        {
+          "Video zamanı": "7.5 sn",
+          "Nesneler": "oto #3 + oto #10",
+          "Yaklaşık risk puanı": 19,
+          "En yakınlaşma süresi (sn)": 2.14,
+          "Tahmini aralık / kutu boyu": "35%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 7.5
+        },
+        {
+          "Video zamanı": "8.8 sn",
+          "Nesneler": "oto #32 + oto #19",
+          "Yaklaşık risk puanı": 14,
+          "En yakınlaşma süresi (sn)": 2.56,
+          "Tahmini aralık / kutu boyu": "4%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 8.8
+        },
+        {
+          "Video zamanı": "3.8 sn",
+          "Nesneler": "oto #28 + oto #30",
+          "Yaklaşık risk puanı": 13,
+          "En yakınlaşma süresi (sn)": 0.52,
+          "Tahmini aralık / kutu boyu": "84%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 7,
+          "time_seconds": 3.8
+        },
+        {
+          "Video zamanı": "7.7 sn",
+          "Nesneler": "oto #13 + oto #32",
+          "Yaklaşık risk puanı": 11,
+          "En yakınlaşma süresi (sn)": 2.53,
+          "Tahmini aralık / kutu boyu": "30%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 7.7
+        }
+      ],
+      "runtime_seconds": 3.01,
+      "device": "0"
+    },
+    {
+      "video": "N-HazelDell-Main-C2-Night_6881-6981.mp4",
+      "category": "A",
+      "event_window_seconds": null,
+      "frames": 20,
+      "fps": 6.0026,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 0.92,
+      "device": "0"
+    },
+    {
+      "video": "N-Illinois-Main-C2-Day-Sunny_2628-3261.mp4",
+      "category": "A",
+      "event_window_seconds": null,
+      "frames": 127,
+      "fps": 6.0,
+      "candidate_count_at_minimum_score": 14,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [
+        {
+          "Video zamanı": "18.3 sn",
+          "Nesneler": "oto #1 + oto #21",
+          "Yaklaşık risk puanı": 47,
+          "En yakınlaşma süresi (sn)": 1.53,
+          "Tahmini aralık / kutu boyu": "4%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 8,
+          "time_seconds": 18.3
+        },
+        {
+          "Video zamanı": "12.7 sn",
+          "Nesneler": "oto #12 + oto #19",
+          "Yaklaşık risk puanı": 44,
+          "En yakınlaşma süresi (sn)": 0.66,
+          "Tahmini aralık / kutu boyu": "44%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 3,
+          "time_seconds": 12.7
+        },
+        {
+          "Video zamanı": "20.2 sn",
+          "Nesneler": "oto #6 + oto #21",
+          "Yaklaşık risk puanı": 41,
+          "En yakınlaşma süresi (sn)": 1.73,
+          "Tahmini aralık / kutu boyu": "2%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 20.2
+        },
+        {
+          "Video zamanı": "3.2 sn",
+          "Nesneler": "kamyon #5 + oto #6",
+          "Yaklaşık risk puanı": 40,
+          "En yakınlaşma süresi (sn)": 0.84,
+          "Tahmini aralık / kutu boyu": "45%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 3.2
+        },
+        {
+          "Video zamanı": "5.8 sn",
+          "Nesneler": "oto #7 + oto #16",
+          "Yaklaşık risk puanı": 37,
+          "En yakınlaşma süresi (sn)": 1.39,
+          "Tahmini aralık / kutu boyu": "31%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 13,
+          "time_seconds": 5.8
+        },
+        {
+          "Video zamanı": "5.8 sn",
+          "Nesneler": "oto #6 + oto #7",
+          "Yaklaşık risk puanı": 36,
+          "En yakınlaşma süresi (sn)": 1.18,
+          "Tahmini aralık / kutu boyu": "40%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 12,
+          "time_seconds": 5.8
+        },
+        {
+          "Video zamanı": "18.7 sn",
+          "Nesneler": "oto #22 + oto #15",
+          "Yaklaşık risk puanı": 36,
+          "En yakınlaşma süresi (sn)": 1.74,
+          "Tahmini aralık / kutu boyu": "14%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 18.7
+        },
+        {
+          "Video zamanı": "7.7 sn",
+          "Nesneler": "oto #15 + oto #17",
+          "Yaklaşık risk puanı": 35,
+          "En yakınlaşma süresi (sn)": 1.85,
+          "Tahmini aralık / kutu boyu": "9%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 23,
+          "time_seconds": 7.7
+        },
+        {
+          "Video zamanı": "12.2 sn",
+          "Nesneler": "oto #12 + oto #16",
+          "Yaklaşık risk puanı": 35,
+          "En yakınlaşma süresi (sn)": 0.37,
+          "Tahmini aralık / kutu boyu": "60%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 14,
+          "time_seconds": 12.2
+        },
+        {
+          "Video zamanı": "0.3 sn",
+          "Nesneler": "kamyon #5 + oto #7",
+          "Yaklaşık risk puanı": 30,
+          "En yakınlaşma süresi (sn)": 0.47,
+          "Tahmini aralık / kutu boyu": "65%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 0.3
+        },
+        {
+          "Video zamanı": "5.2 sn",
+          "Nesneler": "oto #6 + oto #16",
+          "Yaklaşık risk puanı": 28,
+          "En yakınlaşma süresi (sn)": 2.09,
+          "Tahmini aralık / kutu boyu": "9%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 6,
+          "time_seconds": 5.2
+        },
+        {
+          "Video zamanı": "11.0 sn",
+          "Nesneler": "oto #3 + oto #15",
+          "Yaklaşık risk puanı": 27,
+          "En yakınlaşma süresi (sn)": 2.18,
+          "Tahmini aralık / kutu boyu": "2%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 19,
+          "time_seconds": 11.0
+        },
+        {
+          "Video zamanı": "6.8 sn",
+          "Nesneler": "oto #1 + oto #9",
+          "Yaklaşık risk puanı": 25,
+          "En yakınlaşma süresi (sn)": 2.22,
+          "Tahmini aralık / kutu boyu": "5%",
+          "Ayırıcıya göre": "Aynı görüntü tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 11,
+          "time_seconds": 6.8
+        },
+        {
+          "Video zamanı": "7.2 sn",
+          "Nesneler": "oto #3 + oto #17",
+          "Yaklaşık risk puanı": 21,
+          "En yakınlaşma süresi (sn)": 2.09,
+          "Tahmini aralık / kutu boyu": "31%",
+          "Ayırıcıya göre": "Ayırıcının iki tarafı",
+          "Son 0,3 sn kutu örtüşmesi": "Belirgin örtüşme yok",
+          "Süreklilik doğrulanan kare": 4,
+          "time_seconds": 7.2
+        }
+      ],
+      "runtime_seconds": 5.78,
+      "device": "0"
+    },
+    {
+      "video": "N-Springmill-Main-C2-Day-Sunny_3533-3926.mp4",
+      "category": "A",
+      "event_window_seconds": null,
+      "frames": 79,
+      "fps": 5.997999999999999,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 3.5,
+      "device": "0"
+    },
+    {
+      "video": "RangelineS116thSt_av_168_18_3.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        12,
+        16
+      ],
+      "frames": 37,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 1.37,
+      "device": "0"
+    },
+    {
+      "video": "RangelineS116thSt_av_221_19_4.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        1,
+        3
+      ],
+      "frames": 9,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 0.33,
+      "device": "0"
+    },
+    {
+      "video": "RangelineS116thSt_av_303_18_3.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        8,
+        12
+      ],
+      "frames": 31,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 1.17,
+      "device": "0"
+    },
+    {
+      "video": "RangelineS116thSt_av_312_18_3.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        2,
+        3.5
+      ],
+      "frames": 12,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 0.45,
+      "device": "0"
+    },
+    {
+      "video": "RangelineSMedicalDr_av_180_18_3.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        0,
+        2
+      ],
+      "frames": 11,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 0.42,
+      "device": "0"
+    },
+    {
+      "video": "RangelineSMedicalDr_av_27_30_2.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        1,
+        3
+      ],
+      "frames": 32,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 1.19,
+      "device": "0"
+    },
+    {
+      "video": "RangelineSMedicalDr_av_36_18_3.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        7,
+        10
+      ],
+      "frames": 27,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 1.02,
+      "device": "0"
+    },
+    {
+      "video": "RangelineSMedicalDr_av_43_18_3.mp4",
+      "category": "C",
+      "event_window_seconds": [
+        6,
+        8
+      ],
+      "frames": 35,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 1.3,
+      "device": "0"
+    },
+    {
+      "video": "frames-000000_s3859_n421.mp4",
+      "category": "A",
+      "event_window_seconds": null,
+      "frames": 85,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 3.1,
+      "device": "0"
+    },
+    {
+      "video": "frames-000042_s2243_n364.mp4",
+      "category": "A",
+      "event_window_seconds": null,
+      "frames": 73,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 2.7,
+      "device": "0"
+    },
+    {
+      "video": "frames-000046_s4898_n538.mp4",
+      "category": "A",
+      "event_window_seconds": null,
+      "frames": 108,
+      "fps": 2.0,
+      "candidate_count_at_minimum_score": 0,
+      "candidate_in_event_window_count_at_minimum_score": 0,
+      "candidates": [],
+      "runtime_seconds": 3.89,
+      "device": "0"
+    }
+  ],
+  "train_calibrated_result": {
+    "threshold": 30,
+    "selection_rule": "highest F1 on fixed-seed 20C+20A official-train sample; ties choose lowest threshold",
+    "calibration_metrics": {
+      "threshold": 30,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 13,
+        "FN": 12,
+        "TN": 7
+      },
+      "precision": 0.38095238095238093,
+      "recall": 0.4,
+      "f1": 0.3902439024390244
+    },
+    "test_metrics_at_selected_threshold": {
+      "threshold": 30,
+      "confusion_matrix": {
+        "TP": 8,
+        "FP": 2,
+        "FN": 11,
+        "TN": 6
+      },
+      "precision": 0.8,
+      "recall": 0.42105263157894735,
+      "f1": 0.5517241379310345
+    },
+    "caveat": "Test split was previously explored under the original scoring; this is not a pristine blind test."
+  },
+  "motion_model": "linear"
+}

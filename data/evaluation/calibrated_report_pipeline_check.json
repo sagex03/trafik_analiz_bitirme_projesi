@@ -1,0 +1,16 @@
+{
+  "scope": "GPU software integration check; not physical calibration or risk accuracy",
+  "source": "data/raw/traffic_video4.mp4",
+  "source_sha256": "69c01154202fdfc4d722cd8109f4bf7065c92a10aec59952062586e8eb3f78b7",
+  "input_frames": 30,
+  "prediction_frames": 30,
+  "output_frames": 30,
+  "device": "NVIDIA GeForce RTX 2050",
+  "end_to_end_fps": 13.45996762205727,
+  "coordinate_configuration_roundtrip_equal": true,
+  "field_measurement_verified": false,
+  "test_road_dimensions_m": [
+    10,
+    100
+  ]
+}

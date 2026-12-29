@@ -1,0 +1,135 @@
+{
+  "dataset": "UTFPR vehicle-speed Set01_video01",
+  "frame_width": 1920,
+  "frame_height": 1080,
+  "source_video_sha256": "2e3de0435ad8a005df029a684a9f750f8c527b30878b41655324b10e7ad7f69a",
+  "source_image_sha256": "0f12e512ee81a2a66179618d929ab98994bbe2817da9b37dcbd03bf93e605028",
+  "fps": 30.15,
+  "fps_source": "Primary paper section VII-A; raw H264 timebase is not used",
+  "dimensions_source": "Primary paper section VI: inductive-loop markings form 4.8m x 2.0m rectangles",
+  "paper_url": "https://pessoal.dainf.ct.utfpr.edu.br/rminetto/projects/vehicle-speed/Paper_ITS_final.pdf",
+  "pixel_points_source": "Manually digitized outer colored polygons in official example-lanes.png; approximately 1-3 px precision",
+  "calibrations": [
+    {
+      "matrix": [
+        [
+          0.007770838412236277,
+          0.002942045818624433,
+          -2.231573732185531
+        ],
+        [
+          0.000896410685765239,
+          0.025298701576041204,
+          -1.455472150120827
+        ],
+        [
+          -0.0001235101440770747,
+          0.0009808481416027574,
+          1.0
+        ]
+      ],
+      "polygon": [
+        [
+          269.0,
+          48.0
+        ],
+        [
+          523.0,
+          39.0
+        ],
+        [
+          495.0,
+          268.0
+        ],
+        [
+          177.0,
+          291.0
+        ]
+      ],
+      "road_width_m": 2.0,
+      "road_length_m": 4.8
+    },
+    {
+      "matrix": [
+        [
+          0.00779677874053346,
+          -0.0,
+          -5.052312623865682
+        ],
+        [
+          0.000553204303801634,
+          0.02710701088628024,
+          -1.4969708460872293
+        ],
+        [
+          -0.00010029014558667451,
+          0.001207148533087818,
+          1.0
+        ]
+      ],
+      "polygon": [
+        [
+          648.0,
+          42.0
+        ],
+        [
+          893.0,
+          37.0
+        ],
+        [
+          957.0,
+          249.0
+        ],
+        [
+          648.0,
+          264.0
+        ]
+      ],
+      "road_width_m": 2.0,
+      "road_length_m": 4.8
+    },
+    {
+      "matrix": [
+        [
+          0.007157716786854187,
+          -0.0031812074608240826,
+          -7.174418126023514
+        ],
+        [
+          -0.000694314565410415,
+          0.024995324354774962,
+          -0.11872779068518179
+        ],
+        [
+          -0.00011656313878508183,
+          0.000966417803725294,
+          1.0
+        ]
+      ],
+      "polygon": [
+        [
+          1017.0,
+          33.0
+        ],
+        [
+          1269.0,
+          40.0
+        ],
+        [
+          1415.0,
+          251.0
+        ],
+        [
+          1113.0,
+          249.0
+        ]
+      ],
+      "road_width_m": 2.0,
+      "road_length_m": 4.8
+    }
+  ],
+  "source_dimensions_are_measured": true,
+  "user_camera_calibration_verified": false,
+  "cross_lane_distances_verified": false,
+  "note": "Each lane has its own origin. Do not combine these matrices into cross-lane pair distances."
+}

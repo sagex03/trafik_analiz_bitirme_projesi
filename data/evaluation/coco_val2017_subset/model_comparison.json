@@ -1,0 +1,90 @@
+{
+  "benchmark": "COCO 2017 val2017 stratified subset",
+  "metric": "Ultralytics COCO mAP@50, IoU=0.50",
+  "target_classes": {
+    "0": "person",
+    "2": "car",
+    "3": "motorcycle",
+    "5": "bus",
+    "7": "truck"
+  },
+  "image_count": 142,
+  "target_object_counts": {
+    "0": 465,
+    "2": 261,
+    "3": 79,
+    "5": 44,
+    "7": 66
+  },
+  "sampling_limitations": [
+    "This is a class-stratified general COCO validation subset, not a traffic-camera dataset.",
+    "COCO person is not pedestrian-only; motorcycle riders may be labeled as person separately.",
+    "The subset is for a controlled detector comparison and does not validate tracking or traffic-risk events."
+  ],
+  "results": [
+    {
+      "model": "YOLO26s",
+      "weights": "yolo26s.pt",
+      "device": "NVIDIA GeForce RTX 2050",
+      "images": 142,
+      "ground_truth_classes_coco_ids": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      "mAP50_project_classes": 0.721197,
+      "mAP50_95_project_classes": 0.540074,
+      "per_class_AP50_coco_id": {
+        "0": 0.778232,
+        "2": 0.689227,
+        "3": 0.726532,
+        "5": 0.822188,
+        "7": 0.589805
+      },
+      "mean_precision": 0.791196,
+      "mean_recall": 0.624482,
+      "inference_speed_ms_per_image": 11.8832,
+      "inference_fps": 84.152,
+      "speed_components_ms_per_image": {
+        "preprocess": 0.4108,
+        "inference": 11.8832,
+        "loss": 0.0011,
+        "postprocess": 0.689
+      }
+    },
+    {
+      "model": "RT-DETR-L",
+      "weights": "rtdetr-l.pt",
+      "device": "NVIDIA GeForce RTX 2050",
+      "images": 142,
+      "ground_truth_classes_coco_ids": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      "mAP50_project_classes": 0.748165,
+      "mAP50_95_project_classes": 0.563229,
+      "per_class_AP50_coco_id": {
+        "0": 0.797774,
+        "2": 0.726325,
+        "3": 0.761305,
+        "5": 0.836039,
+        "7": 0.619383
+      },
+      "mean_precision": 0.753202,
+      "mean_recall": 0.667749,
+      "inference_speed_ms_per_image": 57.7408,
+      "inference_fps": 17.319,
+      "speed_components_ms_per_image": {
+        "preprocess": 0.4827,
+        "inference": 57.7408,
+        "loss": 0.0011,
+        "postprocess": 0.1539
+      }
+    }
+  ]
+}

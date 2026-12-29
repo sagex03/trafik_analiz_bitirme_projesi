@@ -1,0 +1,348 @@
+{
+  "scope": "One sidewalk pedestrian (8 manually outlined frames, some partially occluded) and one green rider motorcycle (7 manually outlined frames). Comparison to same current 640 px software pipeline, IoU >= .50. No whole-scene precision claim.",
+  "video_sha256": "69c01154202fdfc4d722cd8109f4bf7065c92a10aec59952062586e8eb3f78b7",
+  "device": "NVIDIA GeForce RTX 2050",
+  "processed_frames": 938,
+  "targets": {
+    "person": {
+      "180": [
+        42,
+        680,
+        71,
+        745
+      ],
+      "240": [
+        93,
+        669,
+        116,
+        733
+      ],
+      "360": [
+        177,
+        639,
+        200,
+        689
+      ],
+      "420": [
+        193,
+        663,
+        212,
+        705
+      ],
+      "659": [
+        186,
+        638,
+        205,
+        669
+      ],
+      "779": [
+        222,
+        640,
+        241,
+        667
+      ],
+      "839": [
+        227,
+        637,
+        245,
+        669
+      ],
+      "899": [
+        221,
+        613,
+        242,
+        657
+      ]
+    },
+    "motorcycle": {
+      "797": [
+        1105,
+        815,
+        1152,
+        901
+      ],
+      "803": [
+        1082,
+        795,
+        1128,
+        878
+      ],
+      "809": [
+        1057,
+        770,
+        1105,
+        850
+      ],
+      "815": [
+        1030,
+        749,
+        1073,
+        823
+      ],
+      "821": [
+        1007,
+        732,
+        1052,
+        805
+      ],
+      "827": [
+        987,
+        715,
+        1032,
+        783
+      ],
+      "833": [
+        968,
+        700,
+        1010,
+        760
+      ]
+    }
+  },
+  "results": {
+    "person": {
+      "old": 0,
+      "new": 6,
+      "count": 8,
+      "new_details": [
+        {
+          "frame": 180,
+          "candidate": [
+            {
+              "iou": 0.953,
+              "class": "person",
+              "box": [
+                42.29,
+                680.7,
+                71.39,
+                745.9
+              ],
+              "confidence": 0.6191,
+              "id": "73"
+            }
+          ]
+        },
+        {
+          "frame": 240,
+          "candidate": [
+            {
+              "iou": 0.854,
+              "class": "person",
+              "box": [
+                91.66,
+                669.83,
+                117.31,
+                735.4
+              ],
+              "confidence": 0.7187,
+              "id": "73"
+            }
+          ]
+        },
+        {
+          "frame": 360,
+          "candidate": []
+        },
+        {
+          "frame": 420,
+          "candidate": []
+        },
+        {
+          "frame": 659,
+          "candidate": [
+            {
+              "iou": 0.794,
+              "class": "person",
+              "box": [
+                186.05,
+                638.31,
+                204.07,
+                674.96
+              ],
+              "confidence": 0.192,
+              "id": "169"
+            }
+          ]
+        },
+        {
+          "frame": 779,
+          "candidate": [
+            {
+              "iou": 0.76,
+              "class": "person",
+              "box": [
+                222.09,
+                639.46,
+                239.59,
+                662.69
+              ],
+              "confidence": 0.393,
+              "id": "169"
+            }
+          ]
+        },
+        {
+          "frame": 839,
+          "candidate": [
+            {
+              "iou": 0.834,
+              "class": "person",
+              "box": [
+                226.74,
+                636.36,
+                246.0,
+                665.94
+              ],
+              "confidence": 0.3272,
+              "id": "169"
+            }
+          ]
+        },
+        {
+          "frame": 899,
+          "candidate": [
+            {
+              "iou": 0.889,
+              "class": "person",
+              "box": [
+                220.85,
+                613.11,
+                242.15,
+                652.74
+              ],
+              "confidence": 0.3365,
+              "id": "169"
+            }
+          ]
+        }
+      ]
+    },
+    "motorcycle": {
+      "old": 0,
+      "new": 5,
+      "count": 7,
+      "new_details": [
+        {
+          "frame": 797,
+          "candidate": [
+            {
+              "iou": 0.908,
+              "class": "motorcycle",
+              "box": [
+                1103.88,
+                814.95,
+                1152.18,
+                907.11
+              ],
+              "confidence": 0.4872,
+              "id": "272"
+            }
+          ]
+        },
+        {
+          "frame": 803,
+          "candidate": [
+            {
+              "iou": 0.627,
+              "class": "motorcycle",
+              "box": [
+                1075.38,
+                788.68,
+                1118.55,
+                874.13
+              ],
+              "confidence": 0.5028,
+              "id": "272"
+            }
+          ]
+        },
+        {
+          "frame": 809,
+          "candidate": [
+            {
+              "iou": 0.538,
+              "class": "motorcycle",
+              "box": [
+                1047.72,
+                769.43,
+                1088.46,
+                848.52
+              ],
+              "confidence": 0.3655,
+              "id": "272"
+            }
+          ]
+        },
+        {
+          "frame": 815,
+          "candidate": [
+            {
+              "iou": 0.543,
+              "class": "motorcycle",
+              "box": [
+                1022.64,
+                745.44,
+                1063.48,
+                839.84
+              ],
+              "confidence": 0.1868,
+              "id": "272"
+            }
+          ]
+        },
+        {
+          "frame": 821,
+          "candidate": [
+            {
+              "iou": 0.517,
+              "class": "motorcycle",
+              "box": [
+                999.35,
+                729.63,
+                1041.82,
+                827.97
+              ],
+              "confidence": 0.1868,
+              "id": "272"
+            }
+          ]
+        },
+        {
+          "frame": 827,
+          "candidate": [
+            {
+              "iou": 0.427,
+              "class": "motorcycle",
+              "box": [
+                974.32,
+                717.74,
+                1022.99,
+                816.11
+              ],
+              "confidence": 0.1868,
+              "id": "272"
+            }
+          ]
+        },
+        {
+          "frame": 833,
+          "candidate": [
+            {
+              "iou": 0.373,
+              "class": "motorcycle",
+              "box": [
+                949.29,
+                703.41,
+                1008.95,
+                804.24
+              ],
+              "confidence": 0.1868,
+              "id": "272"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "seconds": 79.56344343300225
+}

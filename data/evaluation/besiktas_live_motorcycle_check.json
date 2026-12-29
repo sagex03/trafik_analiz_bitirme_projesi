@@ -1,0 +1,586 @@
+{
+  "source": "Besiktas Akcam live HLS",
+  "clip_sha256": "cdeced700e40e32ba0c7c2b6c11a015ae55fc881d6cef9b8415ef6f6fd3feec5",
+  "source_resolution": [
+    1920,
+    1080
+  ],
+  "clip_frames": 216,
+  "reviewed_frames": [
+    180,
+    215
+  ],
+  "scope": "One motorcycle in one night passage, not a fleet-wide precision/recall test",
+  "before": {
+    "local_replay_fps": 70.24,
+    "frame_counts": {
+      "absent": 17,
+      "person": 19
+    },
+    "frames": {
+      "180": null,
+      "181": null,
+      "182": null,
+      "183": null,
+      "184": null,
+      "185": null,
+      "186": null,
+      "187": null,
+      "188": null,
+      "189": null,
+      "190": null,
+      "191": null,
+      "192": null,
+      "193": null,
+      "194": null,
+      "195": null,
+      "196": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.696,
+          0.537,
+          0.728,
+          0.615
+        ],
+        "inferred": false
+      },
+      "197": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.702,
+          0.525,
+          0.733,
+          0.603
+        ],
+        "inferred": false
+      },
+      "198": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.704,
+          0.512,
+          0.741,
+          0.603
+        ],
+        "inferred": false
+      },
+      "199": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.712,
+          0.499,
+          0.745,
+          0.582
+        ],
+        "inferred": false
+      },
+      "200": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.716,
+          0.489,
+          0.749,
+          0.57
+        ],
+        "inferred": false
+      },
+      "201": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.722,
+          0.478,
+          0.752,
+          0.555
+        ],
+        "inferred": false
+      },
+      "202": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.726,
+          0.468,
+          0.754,
+          0.539
+        ],
+        "inferred": false
+      },
+      "203": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.731,
+          0.458,
+          0.759,
+          0.529
+        ],
+        "inferred": false
+      },
+      "204": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.737,
+          0.448,
+          0.764,
+          0.516
+        ],
+        "inferred": false
+      },
+      "205": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.74,
+          0.437,
+          0.769,
+          0.51
+        ],
+        "inferred": false
+      },
+      "206": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.744,
+          0.427,
+          0.771,
+          0.495
+        ],
+        "inferred": false
+      },
+      "207": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.747,
+          0.418,
+          0.776,
+          0.492
+        ],
+        "inferred": false
+      },
+      "208": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.75,
+          0.411,
+          0.779,
+          0.488
+        ],
+        "inferred": false
+      },
+      "209": null,
+      "210": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.758,
+          0.395,
+          0.786,
+          0.47
+        ],
+        "inferred": false
+      },
+      "211": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.763,
+          0.39,
+          0.788,
+          0.458
+        ],
+        "inferred": false
+      },
+      "212": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.767,
+          0.383,
+          0.791,
+          0.448
+        ],
+        "inferred": false
+      },
+      "213": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.77,
+          0.377,
+          0.794,
+          0.443
+        ],
+        "inferred": false
+      },
+      "214": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.774,
+          0.371,
+          0.798,
+          0.437
+        ],
+        "inferred": false
+      },
+      "215": {
+        "class": "person",
+        "id": 20,
+        "bbox": [
+          0.777,
+          0.366,
+          0.8,
+          0.429
+        ],
+        "inferred": false
+      }
+    }
+  },
+  "after": {
+    "local_replay_fps": 31.23,
+    "frame_counts": {
+      "person": 1,
+      "absent": 7,
+      "motorcycle": 8,
+      "motorcycle_supported_continuation": 20
+    },
+    "frames": {
+      "180": {
+        "class": "person",
+        "id": 7,
+        "bbox": [
+          0.472,
+          0.849,
+          0.558,
+          0.995
+        ],
+        "inferred": false
+      },
+      "181": null,
+      "182": null,
+      "183": null,
+      "184": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.557,
+          0.753,
+          0.625,
+          0.875
+        ],
+        "inferred": false
+      },
+      "185": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.572,
+          0.733,
+          0.637,
+          0.851
+        ],
+        "inferred": false
+      },
+      "186": null,
+      "187": null,
+      "188": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.615,
+          0.655,
+          0.68,
+          0.776
+        ],
+        "inferred": false
+      },
+      "189": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.628,
+          0.644,
+          0.687,
+          0.754
+        ],
+        "inferred": false
+      },
+      "190": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.642,
+          0.632,
+          0.693,
+          0.73
+        ],
+        "inferred": false
+      },
+      "191": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.652,
+          0.618,
+          0.7,
+          0.71
+        ],
+        "inferred": false
+      },
+      "192": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.661,
+          0.6,
+          0.708,
+          0.691
+        ],
+        "inferred": false
+      },
+      "193": null,
+      "194": null,
+      "195": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.687,
+          0.548,
+          0.73,
+          0.632
+        ],
+        "inferred": false
+      },
+      "196": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.695,
+          0.529,
+          0.739,
+          0.614
+        ],
+        "inferred": true
+      },
+      "197": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.702,
+          0.52,
+          0.739,
+          0.595
+        ],
+        "inferred": true
+      },
+      "198": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.707,
+          0.508,
+          0.743,
+          0.583
+        ],
+        "inferred": true
+      },
+      "199": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.711,
+          0.497,
+          0.749,
+          0.58
+        ],
+        "inferred": true
+      },
+      "200": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.716,
+          0.486,
+          0.753,
+          0.569
+        ],
+        "inferred": true
+      },
+      "201": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.721,
+          0.476,
+          0.755,
+          0.553
+        ],
+        "inferred": true
+      },
+      "202": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.727,
+          0.466,
+          0.758,
+          0.537
+        ],
+        "inferred": true
+      },
+      "203": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.731,
+          0.457,
+          0.761,
+          0.527
+        ],
+        "inferred": true
+      },
+      "204": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.735,
+          0.448,
+          0.764,
+          0.515
+        ],
+        "inferred": true
+      },
+      "205": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.739,
+          0.436,
+          0.77,
+          0.512
+        ],
+        "inferred": true
+      },
+      "206": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.74,
+          0.426,
+          0.775,
+          0.513
+        ],
+        "inferred": true
+      },
+      "207": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.747,
+          0.418,
+          0.777,
+          0.493
+        ],
+        "inferred": true
+      },
+      "208": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.751,
+          0.411,
+          0.78,
+          0.487
+        ],
+        "inferred": true
+      },
+      "209": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.756,
+          0.403,
+          0.782,
+          0.469
+        ],
+        "inferred": true
+      },
+      "210": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.76,
+          0.397,
+          0.785,
+          0.461
+        ],
+        "inferred": true
+      },
+      "211": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.764,
+          0.39,
+          0.788,
+          0.454
+        ],
+        "inferred": true
+      },
+      "212": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.767,
+          0.384,
+          0.791,
+          0.446
+        ],
+        "inferred": true
+      },
+      "213": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.77,
+          0.377,
+          0.796,
+          0.447
+        ],
+        "inferred": true
+      },
+      "214": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.774,
+          0.371,
+          0.798,
+          0.438
+        ],
+        "inferred": true
+      },
+      "215": {
+        "class": "motorcycle",
+        "id": 8,
+        "bbox": [
+          0.778,
+          0.366,
+          0.801,
+          0.43
+        ],
+        "inferred": true
+      }
+    }
+  }
+}
